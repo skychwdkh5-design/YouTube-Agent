@@ -1,0 +1,21 @@
+{
+ "key_id": "3d1939dcc111911e",
+ "rid": "529079a67123",
+ "status": "sent",
+ "created_at": 1795925678,
+ "expires_at": 1796530478,
+ "attempts": 1,
+ "request": {
+  "kind": "HUMAN_INTERVENTION_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Заново подключить доступ к YouTube для канала Orbital Atlas (вход в Google)",
+  "why_blocked": "Google отклоняет сохранённый доступ к каналу; новый вход может сделать только владелец аккаунта",
+  "recovery_attempted": "Ошибка не сетевая, повтор не помогает: token refresh failed: invalid_grant - the refresh token is dead: re-run the auth step (an app left in 'Testing' expires tokens after 7 days)",
+  "on_approve": "После нового входа загрузки, расписание и проверки релизов продолжатся сами",
+  "on_reject": "Загрузки, расписание и проверки релизов этого канала остаются на паузе",
+  "dedup_key": "OrbitalAtlas/youtube-oauth",
+  "link": "https://github.com/skychwdkh5-design/YouTube-Agent/actions/runs/46223911889"
+ },
+ "sent_at": 1795925678,
+ "message_id": 21
+}
