@@ -1,10 +1,10 @@
 {
  "key_id": "3d1939dcc111911e",
  "rid": "529079a67123",
- "status": "sent",
+ "status": "reminded",
  "created_at": 1795925678,
  "expires_at": 1796530478,
- "attempts": 1,
+ "attempts": 2,
  "request": {
   "kind": "HUMAN_INTERVENTION_REQUIRED",
   "project": "OrbitalAtlas",
@@ -17,5 +17,6 @@
   "link": "https://github.com/skychwdkh5-design/YouTube-Agent/actions/runs/46223911889"
  },
  "sent_at": 1795925678,
- "message_id": 21
+ "message_id": 21,
+ "reminded_at": 1795928026
 }
