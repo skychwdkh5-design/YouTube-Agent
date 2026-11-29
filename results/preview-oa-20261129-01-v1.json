@@ -1,9 +1,13 @@
 {
- "ok": false,
- "error": "token refresh failed: invalid_grant - the refresh token is dead: re-run the auth step (an app left in 'Testing' expires tokens after 7 days)",
- "error_kind": "auth",
+ "ok": true,
  "release": "oa-20261129-01",
- "op": "preview",
+ "version": 1,
  "video_sha256": "e05143e5706bfb6cb680220622c2725af5f65c0ad818add3172274e698847a42",
- "finished_at": "2026-11-29T04:14:37Z"
+ "video_id": "1skRl5Sqm7g",
+ "privacyStatus": "private",
+ "uploadStatus": "uploaded",
+ "processing": "processing",
+ "warnings": [],
+ "op": "preview",
+ "finished_at": "2026-11-29T04:53:08Z"
 }
