@@ -1,0 +1,20 @@
+{
+ "key_id": "003cf1bf9de04d50",
+ "rid": "c47ebf152702",
+ "status": "sent",
+ "created_at": 1795926800,
+ "expires_at": 1796531600,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 2FC08049 (Artemis II Astronauts Saw the Moon Get Hit, слот 30.11 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 30.11 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/2FC08049",
+  "link": "https://youtu.be/knW_fAwdR9c"
+ },
+ "sent_at": 1795926800,
+ "message_id": 22
+}
