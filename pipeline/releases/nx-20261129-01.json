@@ -1,0 +1,183 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-11-29T04:30:40Z",
+   "qc": "/home/user/work/nx_flash/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-11-29T04:30:40Z",
+   "video": "/home/user/work/nx_flash/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-11-29T03:04:28Z",
+   "script": "/home/user/work/nx_flash/script.md"
+  },
+  "voiced": {
+   "at": "2026-11-29T03:13:20Z",
+   "voice": "/home/user/work/nx_flash/voice/narration.wav",
+   "voice_sha256": "1da3fc356574f05cfb75e3734782de2afdabb5c35a9c3419f144409f41f0cad0"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-2fc08049",
+   "code": "2FC08049",
+   "expires_at": "2026-11-30T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGNjbffSWZ9FkB4BAivhsH8",
+   "release": "nx-20261129-01",
+   "shown_at": "2026-11-29T04:32:43Z",
+   "slot": "2026-11-30T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "5d0d5b5348f753dc3d62a5e855ca4ecf4f3f426e4a3be01a3af84526e7de4179",
+   "video_id": "knW_fAwdR9c"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-11-29T03:04:25Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-11-29T03:04:25Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-11-29"
+  },
+  {
+   "at": "2026-11-29T03:04:28Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-11-29T03:13:20Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-11-29T04:30:40Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-11-29T04:30:40Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-11-29T04:30:40Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "5d0d5b5348f7"
+  },
+  {
+   "at": "2026-11-29T04:30:42Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261129-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-11-29T04:32:37Z",
+   "event": "preview_ready",
+   "video_id": "knW_fAwdR9c"
+  },
+  {
+   "at": "2026-11-29T04:32:40Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
+  },
+  {
+   "at": "2026-11-29T04:32:43Z",
+   "card_id": "card-2fc08049",
+   "event": "card",
+   "slot": "2026-11-30T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261129-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-11-29T04:32:37Z",
+  "privacy": "private",
+  "url": "https://youtu.be/knW_fAwdR9c",
+  "version": 1,
+  "version_hash": "5d0d5b5348f753dc3d62a5e855ca4ecf4f3f426e4a3be01a3af84526e7de4179",
+  "video_id": "knW_fAwdR9c"
+ },
+ "production_day": "2026-11-29",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "During the April 6 2026 lunar flyby the Artemis II crew reported impact flashes (three, then four, then another); SER at JSC celebrated; flashes = meteoroid impacts; NASA-funded volunteer Impact Flash project (Ben Fernando, Los Alamos), 4-inch+ telescopes with video; moonquake link; 100+ audio recordings and ~11,500 images/videos to PDS.",
+  "id": "nx-artemis2-impact-flashes",
+  "media": [
+   {
+    "credit": "NASA Goddard",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), audio removed",
+    "url": "https://svs.gsfc.nasa.gov/15103"
+   },
+   {
+    "credit": "NASA",
+    "kind": "video",
+    "licence": "NASA public domain (SVS)",
+    "url": "https://svs.gsfc.nasa.gov/31385"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/15103",
+   "https://science.nasa.gov/get-involved/citizen-science/volunteers-help-nasa-astronauts-record-lunar-flashes/",
+   "https://science.nasa.gov/missions/artemis/artemis-2/nasas-artemis-ii-moon-mission-research-continues-on-earth/"
+  ],
+  "source": "NASA SVS 15103 crew audio transcript + NASA science articles; vidIQ not used",
+  "status": "candidate",
+  "title": "Artemis II Astronauts Saw the Moon Get Hit"
+ },
+ "updated_at": "2026-11-29T04:32:55Z",
+ "versions": [
+  {
+   "captions_sha256": "d42c9228cec595e8690d46956a3bf13d1f776dd7e18fb83f2a5916b7b8c669f4",
+   "created_at": "2026-11-29T04:30:40Z",
+   "description": "Artemis II impact flashes: on April 6, 2026, behind the Moon, the Artemis II crew saw flashes of light on the lunar surface, the bursts made when space rocks hit the Moon. Here is what Reid Wiseman and Jeremy Hansen reported, how Mission Control reacted, what the flashes tell scientists, and how amateur astronomers can help record them.\n\nIn this episode:\n0:00 Flashes behind the Moon\n0:24 \"Three impact flashes so far\"\n0:37 Houston erupts\n0:47 What makes a flash\n1:12 You can help\n1:31 What happens next\n\nSources:\n- NASA SVS, \"Artemis II Saw Impact Flashes on the Far Side of the Moon\": https://svs.gsfc.nasa.gov/15103\n- NASA Science, \"Volunteers Help NASA Astronauts Record Lunar Flashes\": https://science.nasa.gov/get-involved/citizen-science/volunteers-help-nasa-astronauts-record-lunar-flashes/\n- NASA Science, \"NASA's Artemis II Moon Mission Research Continues on Earth\": https://science.nasa.gov/missions/artemis/artemis-2/nasas-artemis-ii-moon-mission-research-continues-on-earth/\n\nFootage: NASA via the Scientific Visualization Studio (SVS 15103, SVS 31385), public domain; the original music was removed. NASA does not endorse this video. Launch shots are Artemis II launch footage used as mission B-roll; the lunar impact shot is a NASA animation. Diagrams: NEXORA.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Artemis2 #Moon #NASA #NEXORA",
+   "duration_s": 126.4,
+   "files": {
+    "captions": "/home/user/work/nx_flash/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_flash/out/cover_final.png",
+    "video": "/home/user/work/nx_flash/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "artemis 2 impact flashes",
+    "artemis ii moon flashes",
+    "lunar impact flash",
+    "Artemis II",
+    "Artemis 2",
+    "impact flashes",
+    "Moon",
+    "Reid Wiseman",
+    "Jeremy Hansen",
+    "Kelsey Young",
+    "NASA",
+    "meteoroid impact",
+    "moonquake",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "64dc66d723f2b2128e16edd9b0730306d6900129a0a2e1bee9c17d6209845035",
+   "title": "Artemis II Astronauts Saw the Moon Get Hit",
+   "version_hash": "5d0d5b5348f753dc3d62a5e855ca4ecf4f3f426e4a3be01a3af84526e7de4179",
+   "video_sha256": "189f580bdf14e8000ad73d771a70c028b3792ae8c824815e1f5c5d46eda65121"
+  }
+ ]
+}

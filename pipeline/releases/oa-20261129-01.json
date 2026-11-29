@@ -1,0 +1,130 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-11-29T04:13:47Z",
+   "qc": "/home/user/work/oa_nm/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-11-29T04:13:47Z",
+   "video": "/home/user/work/oa_nm/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-11-29T03:13:20Z",
+   "script": "/home/user/work/oa_nm/script.md"
+  },
+  "voiced": {
+   "at": "2026-11-29T03:13:20Z",
+   "voice": "/home/user/work/oa_nm/voice/narration.wav",
+   "voice_sha256": "c5be479a2375d638c20ef040759d4ef1104e62b08d42db5ce3ff80f88bbeb6df"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-11-29T02:50:42Z",
+ "events": [
+  {
+   "at": "2026-11-29T02:50:42Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-11-29"
+  },
+  {
+   "at": "2026-11-29T03:13:20Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-11-29T03:13:20Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-11-29T04:13:47Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-11-29T04:13:47Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-11-29T04:13:48Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "26eac6890dfd"
+  },
+  {
+   "at": "2026-11-29T04:13:53Z",
+   "branch": "pipeline-media/oa-20261129-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  }
+ ],
+ "id": "oa-20261129-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": null,
+ "production_day": "2026-11-29",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "preview_requested",
+ "test": false,
+ "topic": {
+  "angle": "New Mexico water rights need proof of use; Landsat thermal archive (since 1972) + evapotranspiration models (Fisher, NASA JPL, from 2015) -> New Mexico ET Reporting Tool, any parcel back to the 1980s; weeks of detective work cut; 100+ water managers trained; wildfire stress use.",
+  "id": "oa-nm-landsat-water-rights",
+  "media": [
+   {
+    "credit": "NASA Goddard / USGS Landsat",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), audio removed",
+    "url": "https://svs.gsfc.nasa.gov/15122"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/15122"
+  ],
+  "source": "NASA SVS 15122 (Nov 17 2026) narration transcript; vidIQ not used",
+  "status": "candidate",
+  "title": "A Satellite Can Tell If This Field Was Watered in 1989"
+ },
+ "updated_at": "2026-11-29T04:13:53Z",
+ "versions": [
+  {
+   "captions_sha256": "949f51b6d86e81cf578f39ceee51ebee7493cb62a0bdc00c7ffd0c977a1dc8af",
+   "created_at": "2026-11-29T04:13:48Z",
+   "description": "New Mexico water rights can hinge on one question: was this field actually watered, years ago? Today a satellite can answer it. Landsat's thermal archive, running back to the 1980s, lets the state's water office see how much water any parcel used, month by month. Here is how heat turns into a water record, and what it changed in one of the driest states in the U.S.\n\nIn this episode:\n0:00 Who keeps the water?\n0:17 Proving you used it\n0:29 Weeks of detective work\n0:39 The witness in orbit\n0:50 Reading heat as water\n1:05 Forty years, one tool\n1:25 What it changed\n1:39 Where the water went\n\nSources:\n- NASA Goddard, \"Pixels & Parcels - Managing New Mexico's Water with Landsat\": https://svs.gsfc.nasa.gov/15122\n\nFootage: NASA via the Scientific Visualization Studio (SVS 15122), public domain; its music was removed. NASA does not endorse this video. Aerials are B-roll from NASA's New Mexico water story (exact filming spots are not named); archive photos, Landsat and ET maps and the ET Reporting Tool screens are NASA visuals. Charts: Orbital Atlas.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#NewMexico #WaterRights #Landsat #NASA #OrbitalAtlas",
+   "duration_s": 127.4,
+   "files": {
+    "captions": "/home/user/work/oa_nm/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_nm/out/cover_final.png",
+    "video": "/home/user/work/oa_nm/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "new mexico water rights",
+    "landsat water use",
+    "evapotranspiration satellite",
+    "New Mexico water",
+    "Landsat",
+    "Landsat thermal",
+    "evapotranspiration",
+    "water rights",
+    "Rio Grande",
+    "NASA Earth",
+    "drought",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "e3591f3237a79c728d4a0280404e3c2bae9713aa8b026e3952595262a6003e62",
+   "title": "A Satellite Can Tell If This Field Was Watered in 1989",
+   "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
+   "video_sha256": "e05143e5706bfb6cb680220622c2725af5f65c0ad818add3172274e698847a42"
+  }
+ ]
+}
