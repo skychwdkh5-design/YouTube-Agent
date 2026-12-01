@@ -29,6 +29,20 @@
    "release": "oa-20261129-01",
    "shown_at": "2026-11-29T04:53:37Z",
    "slot": "2026-11-30T01:00:00Z",
+   "status": "void",
+   "version": 1,
+   "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
+   "video_id": "1skRl5Sqm7g",
+   "void_reason": "superseded by a newer card"
+  },
+  {
+   "card_id": "card-63fc3edc",
+   "code": "63FC3EDC",
+   "expires_at": "2026-12-02T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHDKzrec4ytxKeqpEC1nHbB",
+   "release": "oa-20261129-01",
+   "shown_at": "2026-12-01T04:02:26Z",
+   "slot": "2026-12-02T01:00:00Z",
    "status": "open",
    "version": 1,
    "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
@@ -97,6 +111,18 @@
    "event": "card",
    "slot": "2026-11-30T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-01T04:02:24Z",
+   "event": "endscreen_pick",
+   "video_id": "FzB622H_LH0"
+  },
+  {
+   "at": "2026-12-01T04:02:26Z",
+   "card_id": "card-63fc3edc",
+   "event": "card",
+   "slot": "2026-12-02T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261129-01",
@@ -137,7 +163,7 @@
   "status": "candidate",
   "title": "A Satellite Can Tell If This Field Was Watered in 1989"
  },
- "updated_at": "2026-11-29T04:53:37Z",
+ "updated_at": "2026-12-01T04:02:43Z",
  "versions": [
   {
    "captions_sha256": "949f51b6d86e81cf578f39ceee51ebee7493cb62a0bdc00c7ffd0c977a1dc8af",
