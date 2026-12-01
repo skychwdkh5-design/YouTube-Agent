@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "e88e1b86d881438ebd5824c4ce5b8301",
+  "approved_at": "2026-12-01T04:38:35Z",
+  "card_code": "63FC3EDC",
+  "card_id": "card-63fc3edc",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHDKzrec4ytxKeqpEC1nHbB",
+  "publish_at": "2026-12-02T01:00:00Z",
+  "release": "oa-20261129-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
+  "video_id": "1skRl5Sqm7g",
+  "video_sha256": "e05143e5706bfb6cb680220622c2725af5f65c0ad818add3172274e698847a42"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-11-29T04:13:47Z",
@@ -38,12 +56,20 @@
   {
    "card_id": "card-63fc3edc",
    "code": "63FC3EDC",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-01T04:38:35Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHDKzrec4ytxKeqpEC1nHbB",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-02T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHDKzrec4ytxKeqpEC1nHbB",
    "release": "oa-20261129-01",
    "shown_at": "2026-12-01T04:02:26Z",
    "slot": "2026-12-02T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
    "video_id": "1skRl5Sqm7g"
@@ -123,6 +149,24 @@
    "event": "card",
    "slot": "2026-12-02T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "e88e1b86d881438ebd5824c4ce5b8301",
+   "at": "2026-12-01T04:38:35Z",
+   "card_id": "card-63fc3edc",
+   "event": "approved"
+  },
+  {
+   "approval_id": "e88e1b86d881438ebd5824c4ce5b8301",
+   "at": "2026-12-01T04:38:35Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261129-01"
+  },
+  {
+   "at": "2026-12-01T04:39:08Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-02T01:00:00Z",
+   "video_id": "1skRl5Sqm7g"
   }
  ],
  "id": "oa-20261129-01",
@@ -141,9 +185,15 @@
   "video_id": "1skRl5Sqm7g"
  },
  "production_day": "2026-11-29",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-02T01:00:00Z",
+  "url": "https://youtu.be/1skRl5Sqm7g",
+  "verified_at": "2026-12-01T04:39:08Z",
+  "video_id": "1skRl5Sqm7g"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "New Mexico water rights need proof of use; Landsat thermal archive (since 1972) + evapotranspiration models (Fisher, NASA JPL, from 2015) -> New Mexico ET Reporting Tool, any parcel back to the 1980s; weeks of detective work cut; 100+ water managers trained; wildfire stress use.",
@@ -163,7 +213,7 @@
   "status": "candidate",
   "title": "A Satellite Can Tell If This Field Was Watered in 1989"
  },
- "updated_at": "2026-12-01T04:02:43Z",
+ "updated_at": "2026-12-01T04:39:08Z",
  "versions": [
   {
    "captions_sha256": "949f51b6d86e81cf578f39ceee51ebee7493cb62a0bdc00c7ffd0c977a1dc8af",

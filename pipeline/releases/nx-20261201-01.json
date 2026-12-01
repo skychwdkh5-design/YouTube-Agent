@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "371614f03f234c0483d79e28754fd3cc",
+  "approved_at": "2026-12-01T04:37:08Z",
+  "card_code": "2760559E",
+  "card_id": "card-2760559e",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd32AnA5ropvLCjiqUBaa2aa",
+  "publish_at": "2026-12-02T01:00:00Z",
+  "release": "nx-20261201-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "eae9738df4097c8c7e9b1fc2935ac6a14eb99932eed1addd9f42e5deb0729127",
+  "video_id": "SjUCpPGw9_0",
+  "video_sha256": "6ee5997681233d6c9a631ff83c8e506c0de77a0ec580113ee1127dc93dfb633a"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-01T04:17:29Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-2760559e",
    "code": "2760559E",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-01T04:37:08Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd32AnA5ropvLCjiqUBaa2aa",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-02T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd32AnA5ropvLCjiqUBaa2aa",
    "release": "nx-20261201-01",
    "shown_at": "2026-12-01T04:19:30Z",
    "slot": "2026-12-02T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "eae9738df4097c8c7e9b1fc2935ac6a14eb99932eed1addd9f42e5deb0729127",
    "video_id": "SjUCpPGw9_0"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-02T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "371614f03f234c0483d79e28754fd3cc",
+   "at": "2026-12-01T04:37:08Z",
+   "card_id": "card-2760559e",
+   "event": "approved"
+  },
+  {
+   "approval_id": "371614f03f234c0483d79e28754fd3cc",
+   "at": "2026-12-01T04:37:08Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-01T04:38:28Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-02T01:00:00Z",
+   "video_id": "SjUCpPGw9_0"
   }
  ],
  "id": "nx-20261201-01",
@@ -115,9 +159,15 @@
   "video_id": "SjUCpPGw9_0"
  },
  "production_day": "2026-12-01",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-02T01:00:00Z",
+  "url": "https://youtu.be/SjUCpPGw9_0",
+  "verified_at": "2026-12-01T04:38:28Z",
+  "video_id": "SjUCpPGw9_0"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA-funded Nationwide Eclipse Ballooning Project (since 2014): student engineering teams fly self-built payloads to ~100,000 ft; atmospheric teams launch NWS-type weather balloons hourly around eclipses; cosmic rays, ozone, Moon's shadow; 2019 first measurement of eclipse-driven atmospheric gravity waves.",
@@ -137,7 +187,7 @@
   "status": "candidate",
   "title": "Students Flew Cameras 100,000 Feet Up to Watch an Eclipse"
  },
- "updated_at": "2026-12-01T04:19:52Z",
+ "updated_at": "2026-12-01T04:38:35Z",
  "versions": [
   {
    "captions_sha256": "c37058fe44d74ba029e723f55c239cb339ba236056b3b127d75e53eada2749ea",
