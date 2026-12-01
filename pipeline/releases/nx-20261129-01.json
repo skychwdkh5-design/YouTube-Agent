@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "f4ccc4ab3690492aac2dd36635efe7c1",
+  "approved_at": "2026-11-29T04:50:29Z",
+  "card_code": "2FC08049",
+  "card_id": "card-2fc08049",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGNjbffSWZ9FkB4BAivhsH8",
+  "publish_at": "2026-11-30T01:00:00Z",
+  "release": "nx-20261129-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "5d0d5b5348f753dc3d62a5e855ca4ecf4f3f426e4a3be01a3af84526e7de4179",
+  "video_id": "knW_fAwdR9c",
+  "video_sha256": "189f580bdf14e8000ad73d771a70c028b3792ae8c824815e1f5c5d46eda65121"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-11-29T04:30:40Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-2fc08049",
    "code": "2FC08049",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-11-29T04:50:29Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGNjbffSWZ9FkB4BAivhsH8",
+    "source": "decision_card"
+   },
    "expires_at": "2026-11-30T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGNjbffSWZ9FkB4BAivhsH8",
    "release": "nx-20261129-01",
    "shown_at": "2026-11-29T04:32:43Z",
    "slot": "2026-11-30T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "5d0d5b5348f753dc3d62a5e855ca4ecf4f3f426e4a3be01a3af84526e7de4179",
    "video_id": "knW_fAwdR9c"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-11-30T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "f4ccc4ab3690492aac2dd36635efe7c1",
+   "at": "2026-11-29T04:50:29Z",
+   "card_id": "card-2fc08049",
+   "event": "approved"
+  },
+  {
+   "approval_id": "f4ccc4ab3690492aac2dd36635efe7c1",
+   "at": "2026-11-29T04:50:29Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-11-29T04:51:47Z",
+   "event": "scheduled",
+   "publish_at": "2026-11-30T01:00:00Z",
+   "video_id": "knW_fAwdR9c"
   }
  ],
  "id": "nx-20261129-01",
@@ -115,9 +159,15 @@
   "video_id": "knW_fAwdR9c"
  },
  "production_day": "2026-11-29",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-11-30T01:00:00Z",
+  "url": "https://youtu.be/knW_fAwdR9c",
+  "verified_at": "2026-11-29T04:51:47Z",
+  "video_id": "knW_fAwdR9c"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "During the April 6 2026 lunar flyby the Artemis II crew reported impact flashes (three, then four, then another); SER at JSC celebrated; flashes = meteoroid impacts; NASA-funded volunteer Impact Flash project (Ben Fernando, Los Alamos), 4-inch+ telescopes with video; moonquake link; 100+ audio recordings and ~11,500 images/videos to PDS.",
@@ -145,7 +195,7 @@
   "status": "candidate",
   "title": "Artemis II Astronauts Saw the Moon Get Hit"
  },
- "updated_at": "2026-11-29T04:32:55Z",
+ "updated_at": "2026-11-29T04:51:47Z",
  "versions": [
   {
    "captions_sha256": "d42c9228cec595e8690d46956a3bf13d1f776dd7e18fb83f2a5916b7b8c669f4",

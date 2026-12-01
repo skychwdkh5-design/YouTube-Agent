@@ -20,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-ff0b0b5b",
+   "code": "FF0B0B5B",
+   "expires_at": "2026-11-30T00:30:00Z",
+   "message_id": null,
+   "release": "oa-20261129-01",
+   "shown_at": "2026-11-29T04:53:37Z",
+   "slot": "2026-11-30T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
+   "video_id": "1skRl5Sqm7g"
+  }
+ ],
  "channel": "oa",
  "created_at": "2026-11-29T02:50:42Z",
+ "endscreen": {
+  "title": "This Alaska Lake Is Leaking Gas You Can Set on Fire",
+  "video_id": "FzB622H_LH0",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-11-29T02:50:42Z",
@@ -61,6 +80,23 @@
    "branch": "pipeline-media/oa-20261129-01-v1",
    "confirm": true,
    "event": "preview_requested"
+  },
+  {
+   "at": "2026-11-29T04:53:17Z",
+   "event": "preview_ready",
+   "video_id": "1skRl5Sqm7g"
+  },
+  {
+   "at": "2026-11-29T04:53:35Z",
+   "event": "endscreen_pick",
+   "video_id": "FzB622H_LH0"
+  },
+  {
+   "at": "2026-11-29T04:53:37Z",
+   "card_id": "card-ff0b0b5b",
+   "event": "card",
+   "slot": "2026-11-30T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261129-01",
@@ -70,11 +106,18 @@
   "contains_synthetic_media": true,
   "made_for_kids": false
  },
- "preview": null,
+ "preview": {
+  "at": "2026-11-29T04:53:17Z",
+  "privacy": "private",
+  "url": "https://youtu.be/1skRl5Sqm7g",
+  "version": 1,
+  "version_hash": "26eac6890dfd50d99a13bba54ab512148e7942dcf65d48f8ac6eb6aded9b6d39",
+  "video_id": "1skRl5Sqm7g"
+ },
  "production_day": "2026-11-29",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "preview_requested",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "New Mexico water rights need proof of use; Landsat thermal archive (since 1972) + evapotranspiration models (Fisher, NASA JPL, from 2015) -> New Mexico ET Reporting Tool, any parcel back to the 1980s; weeks of detective work cut; 100+ water managers trained; wildfire stress use.",
@@ -94,7 +137,7 @@
   "status": "candidate",
   "title": "A Satellite Can Tell If This Field Was Watered in 1989"
  },
- "updated_at": "2026-11-29T04:13:53Z",
+ "updated_at": "2026-11-29T04:53:37Z",
  "versions": [
   {
    "captions_sha256": "949f51b6d86e81cf578f39ceee51ebee7493cb62a0bdc00c7ffd0c977a1dc8af",
