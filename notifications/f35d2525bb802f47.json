@@ -1,0 +1,20 @@
+{
+ "key_id": "f35d2525bb802f47",
+ "rid": "975971678ce4",
+ "status": "sent",
+ "created_at": 1796098803,
+ "expires_at": 1796703603,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 2760559E (Students Flew Cameras 100,000 Feet Up to Watch an Eclipse, слот 02.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 02.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/2760559E",
+  "link": "https://youtu.be/SjUCpPGw9_0"
+ },
+ "sent_at": 1796098803,
+ "message_id": 25
+}
