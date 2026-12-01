@@ -1,0 +1,173 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-01T04:17:29Z",
+   "qc": "/home/user/work/nx_nebp/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-01T04:17:29Z",
+   "video": "/home/user/work/nx_nebp/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-01T04:05:07Z",
+   "script": "/home/user/work/nx_nebp/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-01T04:05:13Z",
+   "voice": "/home/user/work/nx_nebp/voice/narration.wav",
+   "voice_sha256": "7d71d968cc2b0306ff4f39115fde83ce33017a875e08a9773d424357f600e43c"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-2760559e",
+   "code": "2760559E",
+   "expires_at": "2026-12-02T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd32AnA5ropvLCjiqUBaa2aa",
+   "release": "nx-20261201-01",
+   "shown_at": "2026-12-01T04:19:30Z",
+   "slot": "2026-12-02T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "eae9738df4097c8c7e9b1fc2935ac6a14eb99932eed1addd9f42e5deb0729127",
+   "video_id": "SjUCpPGw9_0"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-01T04:05:03Z",
+ "endscreen": {
+  "title": "This Drone Flew With a 3D-Printed Engine",
+  "video_id": "i-LBD6Y1_pc",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-01T04:05:03Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-01"
+  },
+  {
+   "at": "2026-12-01T04:05:07Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-01T04:05:13Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-01T04:17:29Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-01T04:17:29Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-01T04:17:30Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "eae9738df409"
+  },
+  {
+   "at": "2026-12-01T04:17:30Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261201-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-01T04:19:27Z",
+   "event": "preview_ready",
+   "video_id": "SjUCpPGw9_0"
+  },
+  {
+   "at": "2026-12-01T04:19:28Z",
+   "event": "endscreen_pick",
+   "video_id": "i-LBD6Y1_pc"
+  },
+  {
+   "at": "2026-12-01T04:19:30Z",
+   "card_id": "card-2760559e",
+   "event": "card",
+   "slot": "2026-12-02T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261201-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-01T04:19:27Z",
+  "privacy": "private",
+  "url": "https://youtu.be/SjUCpPGw9_0",
+  "version": 1,
+  "version_hash": "eae9738df4097c8c7e9b1fc2935ac6a14eb99932eed1addd9f42e5deb0729127",
+  "video_id": "SjUCpPGw9_0"
+ },
+ "production_day": "2026-12-01",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA-funded Nationwide Eclipse Ballooning Project (since 2014): student engineering teams fly self-built payloads to ~100,000 ft; atmospheric teams launch NWS-type weather balloons hourly around eclipses; cosmic rays, ozone, Moon's shadow; 2019 first measurement of eclipse-driven atmospheric gravity waves.",
+  "id": "nx-nebp-student-eclipse-balloons",
+  "media": [
+   {
+    "credit": "NASA Goddard",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), audio removed",
+    "url": "https://svs.gsfc.nasa.gov/15063"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/15063"
+  ],
+  "source": "NASA SVS 15063 page + narration transcript; vidIQ not used",
+  "status": "candidate",
+  "title": "Students Flew Cameras 100,000 Feet Up to Watch an Eclipse"
+ },
+ "updated_at": "2026-12-01T04:19:52Z",
+ "versions": [
+  {
+   "captions_sha256": "c37058fe44d74ba029e723f55c239cb339ba236056b3b127d75e53eada2749ea",
+   "created_at": "2026-12-01T04:17:30Z",
+   "description": "The Nationwide Eclipse Ballooning Project sends student-built cameras and sensors on high-altitude balloons about 100,000 feet into the stratosphere to study total solar eclipses. Here is how NASA-funded college and high school teams build the payloads, launch weather balloons every hour, and made a historic first: measuring eclipse-driven atmospheric gravity waves.\n\nIn this episode:\n0:00 A camera at 100,000 feet\n0:18 Two ways in\n0:36 Into the stratosphere, and why\n1:04 A historic first\n1:17 Education and real science\n\nSources:\n- NASA SVS, \"Nationwide Eclipse Ballooning Project\": https://svs.gsfc.nasa.gov/15063\n- NASA Science, \"NASA Science Soars During August Total Solar Eclipse\": https://science.nasa.gov/science-research/heliophysics/nasa-science-soars-during-august-total-solar-eclipse/\n\nFootage: NASA via the Scientific Visualization Studio (SVS 15063), public domain; the original audio was removed. NASA does not endorse this video. Shots are labelled as project footage; NASA does not name the eclipse or site of each one. Diagrams: NEXORA.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#EclipseBallooning #SolarEclipse #NASA #NEXORA",
+   "duration_s": 114.5,
+   "files": {
+    "captions": "/home/user/work/nx_nebp/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_nebp/out/cover_final.png",
+    "video": "/home/user/work/nx_nebp/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "eclipse ballooning project",
+    "high altitude balloon eclipse",
+    "weather balloon stratosphere camera",
+    "Nationwide Eclipse Ballooning Project",
+    "NEBP",
+    "solar eclipse",
+    "stratosphere",
+    "atmospheric gravity waves",
+    "high altitude balloon",
+    "student science",
+    "NASA",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "d1d54be6151e0873424bf541f98386cf4bc25027ce3614df9dfbbe9cfe0f9bc7",
+   "title": "Students Flew Cameras 100,000 Feet Up to Watch an Eclipse",
+   "version_hash": "eae9738df4097c8c7e9b1fc2935ac6a14eb99932eed1addd9f42e5deb0729127",
+   "video_sha256": "6ee5997681233d6c9a631ff83c8e506c0de77a0ec580113ee1127dc93dfb633a"
+  }
+ ]
+}
