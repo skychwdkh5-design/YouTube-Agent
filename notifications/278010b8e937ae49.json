@@ -1,0 +1,20 @@
+{
+ "key_id": "278010b8e937ae49",
+ "rid": "ce79e5d1f103",
+ "status": "sent",
+ "created_at": 1796097775,
+ "expires_at": 1796702575,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 63FC3EDC (A Satellite Can Tell If This Field Was Watered in 1989, слот 02.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 02.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/63FC3EDC",
+  "link": "https://youtu.be/1skRl5Sqm7g"
+ },
+ "sent_at": 1796097775,
+ "message_id": 24
+}
