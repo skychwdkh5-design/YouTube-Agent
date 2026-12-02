@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "6c8069f951ca4df38eb00b46647c658d",
+  "approved_at": "2026-12-02T04:21:19Z",
+  "card_code": "E99DA597",
+  "card_id": "card-e99da597",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNbti7Ymww6YrQd5Bt4MvPk",
+  "publish_at": "2026-12-03T01:00:00Z",
+  "release": "oa-20261202-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "4e8fefe275ee457f1a0021b82ee46a7d187a29f1ca00861266ad6070cf57f8f5",
+  "video_id": "W8Qa6fM6y6I",
+  "video_sha256": "5b2d57fe61f7d3bac54b6366602cd233d08309b7874deaa84824ef23097a64fd"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-02T03:11:47Z",
@@ -45,12 +63,20 @@
   {
    "card_id": "card-e99da597",
    "code": "E99DA597",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-02T04:21:19Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNbti7Ymww6YrQd5Bt4MvPk",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-03T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNbti7Ymww6YrQd5Bt4MvPk",
    "release": "oa-20261202-01",
    "shown_at": "2026-12-02T03:54:53Z",
    "slot": "2026-12-03T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "4e8fefe275ee457f1a0021b82ee46a7d187a29f1ca00861266ad6070cf57f8f5",
    "video_id": "W8Qa6fM6y6I"
@@ -137,6 +163,24 @@
    "event": "card",
    "slot": "2026-12-03T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "6c8069f951ca4df38eb00b46647c658d",
+   "at": "2026-12-02T04:21:19Z",
+   "card_id": "card-e99da597",
+   "event": "approved"
+  },
+  {
+   "approval_id": "6c8069f951ca4df38eb00b46647c658d",
+   "at": "2026-12-02T04:21:20Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261202-01"
+  },
+  {
+   "at": "2026-12-02T04:21:58Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-03T01:00:00Z",
+   "video_id": "W8Qa6fM6y6I"
   }
  ],
  "id": "oa-20261202-01",
@@ -155,9 +199,15 @@
   "video_id": "W8Qa6fM6y6I"
  },
  "production_day": "2026-12-02",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-03T01:00:00Z",
+  "url": "https://youtu.be/W8Qa6fM6y6I",
+  "verified_at": "2026-12-02T04:21:58Z",
+  "video_id": "W8Qa6fM6y6I"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "First whole-biome Landsat study (224,000 images, 1984-2020, 30 m pixels; NASA + terraPulse, checked with NASA airborne lidar): boreal tree cover's median latitude moved 0.43 deg north (~60 km / 37 mi) 1985-2020, area +844,000 km2 (+12%), denser at most latitudes, small losses at the southern edge; impacts on fire fuel, industry, wildlife, carbon; permafrost thaw; 'slow canary in the coal mine'.",
@@ -177,7 +227,7 @@
   "status": "candidate",
   "title": "Earth's Biggest Forest Is Moving North. Satellites Caught It."
  },
- "updated_at": "2026-12-02T03:55:05Z",
+ "updated_at": "2026-12-02T04:21:58Z",
  "versions": [
   {
    "captions_sha256": "426b6a4dacdbd90fc01d8e07d1c74ec67e9f5d256d1568943b3eb8008b353f7a",
