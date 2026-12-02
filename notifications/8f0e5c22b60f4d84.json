@@ -1,0 +1,20 @@
+{
+ "key_id": "8f0e5c22b60f4d84",
+ "rid": "fef60b03b406",
+ "status": "sent",
+ "created_at": 1796181256,
+ "expires_at": 1796786056,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 5DB8E40D (Earth's Biggest Forest Is Moving North. Satellites Caught It., слот 03.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 03.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/5DB8E40D",
+  "link": "https://youtu.be/W8Qa6fM6y6I"
+ },
+ "sent_at": 1796181256,
+ "message_id": 26
+}
