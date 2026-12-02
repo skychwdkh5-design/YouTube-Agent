@@ -1,25 +1,123 @@
 {
  "approval": null,
- "artifacts": {},
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-02T03:23:27Z",
+   "qc": "/home/user/work/nx_storie/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-02T03:23:27Z",
+   "video": "/home/user/work/nx_storie/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-02T03:23:27Z",
+   "script": "/home/user/work/nx_storie/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-02T03:23:27Z",
+   "voice": "/home/user/work/nx_storie/voice/narration.wav",
+   "voice_sha256": "e5c313f3e40e2b84f00ea0f918333b7ff77b8a9f81873d91798073eb8bb61e97"
+  }
+ },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-621ee1cb",
+   "code": "621EE1CB",
+   "expires_at": "2026-12-03T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDmkNWF9hz6bEmc32zi7MiD",
+   "release": "nx-20261202-01",
+   "shown_at": "2026-12-02T03:25:40Z",
+   "slot": "2026-12-03T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "de0e1b1e8984711820c9a2bc6c660c126daba8918b75147776e0e51772da66ed",
+   "video_id": "e3_U4gcEmkI"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-02T02:55:16Z",
+ "endscreen": {
+  "title": "NASA Launched to Mars at the Wrong Time. Then Earth Slingshot It.",
+  "video_id": "XVaFDuNG4VI",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-02T02:55:16Z",
    "channel": "nx",
    "event": "created",
    "production_day": "2026-12-02"
+  },
+  {
+   "at": "2026-12-02T03:23:27Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-02T03:23:27Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-02T03:23:27Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-02T03:23:27Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-02T03:23:28Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "de0e1b1e8984"
+  },
+  {
+   "at": "2026-12-02T03:23:32Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261202-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-02T03:25:38Z",
+   "event": "preview_ready",
+   "video_id": "e3_U4gcEmkI"
+  },
+  {
+   "at": "2026-12-02T03:25:38Z",
+   "event": "endscreen_pick",
+   "video_id": "XVaFDuNG4VI"
+  },
+  {
+   "at": "2026-12-02T03:25:40Z",
+   "card_id": "card-621ee1cb",
+   "event": "card",
+   "slot": "2026-12-03T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261202-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-02T03:25:38Z",
+  "privacy": "private",
+  "url": "https://youtu.be/e3_U4gcEmkI",
+  "version": 1,
+  "version_hash": "de0e1b1e8984711820c9a2bc6c660c126daba8918b75147776e0e51772da66ed",
+  "video_id": "e3_U4gcEmkI"
+ },
  "production_day": "2026-12-02",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "planned",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "STORIE (Storm Time O+ Ring current Imaging Evolution), NASA Goddard, launched May 15 2026 on SpaceX CRS-34 (STP-H11, Space Force + NASA), robotically installed outside Columbus; images energetic neutral atoms from the ring current inside-out; hunts O+ (atmosphere vs solar wind); full picture ~every 90 min, six-month mission; space-weather impacts (induced currents, satellite charging, drag). Footage: Goddard thermal-vacuum test + KSC launch.",
@@ -48,6 +146,38 @@
   "status": "candidate",
   "title": "NASA Put an Instrument on the Space Station That Looks Away From Earth"
  },
- "updated_at": "2026-12-02T02:55:16Z",
- "versions": []
+ "updated_at": "2026-12-02T03:25:58Z",
+ "versions": [
+  {
+   "captions_sha256": "13dd16af93eea26bd0f86197e603afe362985ba695df23128d27f30f07c5a63c",
+   "created_at": "2026-12-02T03:23:28Z",
+   "description": "Earth's ring current is an invisible, doughnut-shaped swarm of charged particles trapped by our planet's magnetic field, and it shapes how solar storms hit satellites and power grids. NASA's STORIE instrument, launched in May 2026 and mounted outside the International Space Station, images it from the inside out by catching energetic neutral atoms that escape, building a full picture about every 90 minutes.\n\nIn this episode:\n0:00 Looking the other way\n0:19 When a solar storm hits\n0:35 You can't photograph it\n0:47 The escape trick\n1:02 Hunting for oxygen\n1:12 Launch\n1:22 From the inside out\n1:33 Waterfall or raindrops?\n\nSources:\n- NASA Science, \"NASA's STORIE Mission to Tell Tale of Earth's Ring Current\" (May 1, 2026): https://science.nasa.gov/science-research/heliophysics/nasas-storie-mission-to-tell-tale-of-earths-ring-current/\n- NASA Goddard, STORIE thermal vacuum test: https://svs.gsfc.nasa.gov/14874\n- NASA, STORIE launch and install: https://svs.gsfc.nasa.gov/15043\n\nFootage: NASA Goddard (SVS 14874) and NASA/KSC CRS-34 launch video (SVS 15043), public domain. NASA does not endorse this video. Ring-current graphics are NEXORA illustrations of what NASA describes, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#RingCurrent #SpaceWeather #STORIE #NASA #NEXORA",
+   "duration_s": 122.8,
+   "files": {
+    "captions": "/home/user/work/nx_storie/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_storie/out/cover_final.png",
+    "video": "/home/user/work/nx_storie/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "earth ring current",
+    "nasa storie mission",
+    "space weather solar storm",
+    "ring current",
+    "STORIE",
+    "space weather",
+    "solar storm",
+    "geomagnetic storm",
+    "International Space Station",
+    "energetic neutral atoms",
+    "NASA Goddard",
+    "magnetosphere",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "b7855a7d3c302b5b046a6446bcb8ce6bb374f6ac8f2c9a0a55472fbd353c1329",
+   "title": "NASA Is Mapping an Invisible Ring Around Earth Every 90 Minutes",
+   "version_hash": "de0e1b1e8984711820c9a2bc6c660c126daba8918b75147776e0e51772da66ed",
+   "video_sha256": "cc05dc2706463012a1f549263b39404b97a4b82cd98207fd12451d49b41361e2"
+  }
+ ]
 }
