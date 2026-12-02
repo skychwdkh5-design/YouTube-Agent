@@ -1,0 +1,53 @@
+{
+ "approval": null,
+ "artifacts": {},
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-02T02:55:16Z",
+ "events": [
+  {
+   "at": "2026-12-02T02:55:16Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-02"
+  }
+ ],
+ "id": "nx-20261202-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-02",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "planned",
+ "test": false,
+ "topic": {
+  "angle": "STORIE (Storm Time O+ Ring current Imaging Evolution), NASA Goddard, launched May 15 2026 on SpaceX CRS-34 (STP-H11, Space Force + NASA), robotically installed outside Columbus; images energetic neutral atoms from the ring current inside-out; hunts O+ (atmosphere vs solar wind); full picture ~every 90 min, six-month mission; space-weather impacts (induced currents, satellite charging, drag). Footage: Goddard thermal-vacuum test + KSC launch.",
+  "id": "nx-storie-ring-current",
+  "media": [
+   {
+    "credit": "NASA Goddard / Lacey Young, Beth Anthony (eMITS)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS)",
+    "url": "https://svs.gsfc.nasa.gov/14874"
+   },
+   {
+    "credit": "NASA/KSC",
+    "kind": "video",
+    "licence": "NASA public domain (KSC)",
+    "url": "https://svs.gsfc.nasa.gov/15043"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasas-storie-mission-to-tell-tale-of-earths-ring-current/",
+   "https://svs.gsfc.nasa.gov/14874",
+   "https://svs.gsfc.nasa.gov/15043",
+   "https://svs.gsfc.nasa.gov/15011"
+  ],
+  "source": "NASA Science article (May 1 2026) + SVS pages; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Put an Instrument on the Space Station That Looks Away From Earth"
+ },
+ "updated_at": "2026-12-02T02:55:16Z",
+ "versions": []
+}
