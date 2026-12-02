@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "a5cd0906d3d64a74b04dc8e2fb4e2c0d",
+  "approved_at": "2026-12-02T03:50:30Z",
+  "card_code": "621EE1CB",
+  "card_id": "card-621ee1cb",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDmkNWF9hz6bEmc32zi7MiD",
+  "publish_at": "2026-12-03T01:00:00Z",
+  "release": "nx-20261202-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "valid",
+  "test": false,
+  "version": 1,
+  "version_hash": "de0e1b1e8984711820c9a2bc6c660c126daba8918b75147776e0e51772da66ed",
+  "video_id": "e3_U4gcEmkI",
+  "video_sha256": "cc05dc2706463012a1f549263b39404b97a4b82cd98207fd12451d49b41361e2"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-02T03:23:27Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-621ee1cb",
    "code": "621EE1CB",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-02T03:50:30Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDmkNWF9hz6bEmc32zi7MiD",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-03T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDmkNWF9hz6bEmc32zi7MiD",
    "release": "nx-20261202-01",
    "shown_at": "2026-12-02T03:25:40Z",
    "slot": "2026-12-03T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "de0e1b1e8984711820c9a2bc6c660c126daba8918b75147776e0e51772da66ed",
    "video_id": "e3_U4gcEmkI"
@@ -97,6 +123,18 @@
    "event": "card",
    "slot": "2026-12-03T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "a5cd0906d3d64a74b04dc8e2fb4e2c0d",
+   "at": "2026-12-02T03:50:30Z",
+   "card_id": "card-621ee1cb",
+   "event": "approved"
+  },
+  {
+   "approval_id": "a5cd0906d3d64a74b04dc8e2fb4e2c0d",
+   "at": "2026-12-02T03:50:31Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
   }
  ],
  "id": "nx-20261202-01",
@@ -117,7 +155,7 @@
  "production_day": "2026-12-02",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "schedule_requested",
  "test": false,
  "topic": {
   "angle": "STORIE (Storm Time O+ Ring current Imaging Evolution), NASA Goddard, launched May 15 2026 on SpaceX CRS-34 (STP-H11, Space Force + NASA), robotically installed outside Columbus; images energetic neutral atoms from the ring current inside-out; hunts O+ (atmosphere vs solar wind); full picture ~every 90 min, six-month mission; space-weather impacts (induced currents, satellite charging, drag). Footage: Goddard thermal-vacuum test + KSC launch.",
@@ -146,7 +184,7 @@
   "status": "candidate",
   "title": "NASA Put an Instrument on the Space Station That Looks Away From Earth"
  },
- "updated_at": "2026-12-02T03:25:58Z",
+ "updated_at": "2026-12-02T03:50:44Z",
  "versions": [
   {
    "captions_sha256": "13dd16af93eea26bd0f86197e603afe362985ba695df23128d27f30f07c5a63c",

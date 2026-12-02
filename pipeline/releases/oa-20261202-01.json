@@ -24,15 +24,30 @@
   {
    "card_id": "card-5db8e40d",
    "code": "5DB8E40D",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-02T03:50:44Z",
+    "choice": "changes",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDLXCW3hjGLVePZdNF9m27Y",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-03T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDLXCW3hjGLVePZdNF9m27Y",
    "release": "oa-20261202-01",
    "shown_at": "2026-12-02T03:13:44Z",
    "slot": "2026-12-03T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "4e8fefe275ee457f1a0021b82ee46a7d187a29f1ca00861266ad6070cf57f8f5",
    "video_id": "W8Qa6fM6y6I"
+  }
+ ],
+ "change_requests": [
+  {
+   "at": "2026-12-02T03:50:44Z",
+   "card_id": "card-5db8e40d",
+   "comment": ""
   }
  ],
  "channel": "oa",
@@ -97,6 +112,11 @@
    "event": "card",
    "slot": "2026-12-03T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-02T03:50:44Z",
+   "card_id": "card-5db8e40d",
+   "event": "changes_requested"
   }
  ],
  "id": "oa-20261202-01",
@@ -117,7 +137,7 @@
  "production_day": "2026-12-02",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "needs_changes",
  "test": false,
  "topic": {
   "angle": "First whole-biome Landsat study (224,000 images, 1984-2020, 30 m pixels; NASA + terraPulse, checked with NASA airborne lidar): boreal tree cover's median latitude moved 0.43 deg north (~60 km / 37 mi) 1985-2020, area +844,000 km2 (+12%), denser at most latitudes, small losses at the southern edge; impacts on fire fuel, industry, wildlife, carbon; permafrost thaw; 'slow canary in the coal mine'.",
@@ -137,7 +157,7 @@
   "status": "candidate",
   "title": "Earth's Biggest Forest Is Moving North. Satellites Caught It."
  },
- "updated_at": "2026-12-02T03:13:58Z",
+ "updated_at": "2026-12-02T03:50:44Z",
  "versions": [
   {
    "captions_sha256": "426b6a4dacdbd90fc01d8e07d1c74ec67e9f5d256d1568943b3eb8008b353f7a",
