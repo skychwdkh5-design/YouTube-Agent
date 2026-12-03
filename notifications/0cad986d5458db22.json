@@ -1,7 +1,7 @@
 {
  "key_id": "0cad986d5458db22",
  "rid": "a26d7db63f25",
- "status": "reminded",
+ "status": "resolved",
  "created_at": 1796283643,
  "expires_at": 1796888443,
  "attempts": 2,
@@ -17,5 +17,7 @@
  },
  "sent_at": 1796283643,
  "message_id": 31,
- "reminded_at": 1796285579
+ "reminded_at": 1796285579,
+ "closed_at": 1796309219,
+ "resolved_by": "auto:resolve"
 }
