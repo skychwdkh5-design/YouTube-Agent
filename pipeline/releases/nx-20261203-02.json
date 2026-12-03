@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "1129f30f8f72451789d97a589a63c701",
+  "approved_at": "2026-12-03T07:41:21Z",
+  "card_code": "03711690",
+  "card_id": "card-03711690",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd63Fc2VgvNHKcbemHvTpDYA",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "release": "nx-20261203-02",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "valid",
+  "test": false,
+  "version": 1,
+  "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
+  "video_id": "cqWR9fe3vBw",
+  "video_sha256": "75ce22cd25f3ddadfa63394eb89f1ff1159473bb290950fa9b49f35b0f540b24"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-03T07:37:11Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-03711690",
    "code": "03711690",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-03T07:41:21Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd63Fc2VgvNHKcbemHvTpDYA",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-04T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd63Fc2VgvNHKcbemHvTpDYA",
    "release": "nx-20261203-02",
    "shown_at": "2026-12-03T07:39:49Z",
    "slot": "2026-12-04T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
    "video_id": "cqWR9fe3vBw"
@@ -97,6 +123,12 @@
    "event": "card",
    "slot": "2026-12-04T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "1129f30f8f72451789d97a589a63c701",
+   "at": "2026-12-03T07:41:21Z",
+   "card_id": "card-03711690",
+   "event": "approved"
   }
  ],
  "id": "nx-20261203-02",
@@ -117,7 +149,7 @@
  "production_day": "2026-12-03",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "approved",
  "test": false,
  "topic": {
   "angle": "v2 of nx-20261203-01 (owner cancelled v1 for its cover on 03.12); IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
@@ -152,7 +184,7 @@
   "status": "candidate",
   "title": "This NASA Probe Stares at the Sun So We Don't Have To"
  },
- "updated_at": "2026-12-03T07:40:17Z",
+ "updated_at": "2026-12-03T07:41:21Z",
  "versions": [
   {
    "captions_sha256": "b13772abcd4110e47272f0259e2ceb32c2c01b4caf90ebfd19baf47b89061c47",

@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "29e370497c3b40dc984feb3036ca5616",
+  "approved_at": "2026-12-03T07:41:12Z",
+  "card_code": "41E10825",
+  "card_id": "card-41e10825",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9tgFFHve9xsFV3fa8fvpsc",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "release": "oa-20261203-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 2,
+  "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
+  "video_id": "DUq0xd5eYXY",
+  "video_sha256": "8e8058365844148b8b271f0a2638130da9e9c6ddec3df96dc93d753122c317f0"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-03T03:26:03Z",
@@ -45,12 +63,20 @@
   {
    "card_id": "card-41e10825",
    "code": "41E10825",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-03T07:41:12Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9tgFFHve9xsFV3fa8fvpsc",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-04T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9tgFFHve9xsFV3fa8fvpsc",
    "release": "oa-20261203-01",
    "shown_at": "2026-12-03T07:39:49Z",
    "slot": "2026-12-04T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 2,
    "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
    "video_id": "DUq0xd5eYXY"
@@ -159,6 +185,24 @@
    "event": "card",
    "slot": "2026-12-04T01:00:00Z",
    "version": 2
+  },
+  {
+   "approval_id": "29e370497c3b40dc984feb3036ca5616",
+   "at": "2026-12-03T07:41:12Z",
+   "card_id": "card-41e10825",
+   "event": "approved"
+  },
+  {
+   "approval_id": "29e370497c3b40dc984feb3036ca5616",
+   "at": "2026-12-03T07:41:12Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261203-01"
+  },
+  {
+   "at": "2026-12-03T07:41:52Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-04T01:00:00Z",
+   "video_id": "DUq0xd5eYXY"
   }
  ],
  "id": "oa-20261203-01",
@@ -177,9 +221,15 @@
   "video_id": "DUq0xd5eYXY"
  },
  "production_day": "2026-12-03",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "url": "https://youtu.be/DUq0xd5eYXY",
+  "verified_at": "2026-12-03T07:41:52Z",
+  "video_id": "DUq0xd5eYXY"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "PACE-PAX validation campaign, California, Sept 2024: ER-2 (60-70k ft, airborne PACE-like instruments), Twin Otter (0-3 km, in-situ intake, spirals), NOAA R/V Shearwater (in-water optics, plankton); coordinated with PACE overpasses, trifecta overflight; 17 Twin Otter + 13 ER-2 flights, 15 ship days, 16 PACE days, 7 EarthCARE days.",
@@ -199,7 +249,7 @@
   "status": "candidate",
   "title": "NASA Flew 30 Missions Under One Satellite to Check Its Work"
  },
- "updated_at": "2026-12-03T07:40:17Z",
+ "updated_at": "2026-12-03T07:41:52Z",
  "versions": [
   {
    "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
