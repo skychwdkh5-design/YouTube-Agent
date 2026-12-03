@@ -1,25 +1,123 @@
 {
  "approval": null,
- "artifacts": {},
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-03T03:36:48Z",
+   "qc": "/home/user/work/nx_imap/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-03T03:36:48Z",
+   "video": "/home/user/work/nx_imap/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-03T03:36:48Z",
+   "script": "/home/user/work/nx_imap/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-03T03:36:48Z",
+   "voice": "/home/user/work/nx_imap/voice/narration.wav",
+   "voice_sha256": "9e6c475ebadb5f7859195fa36f1b6f2e46b65532601873b86374c7a964311ddb"
+  }
+ },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-cc21ca59",
+   "code": "CC21CA59",
+   "expires_at": "2026-12-04T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPvYM2PEq7nNYxnYodYNWih",
+   "release": "nx-20261203-01",
+   "shown_at": "2026-12-03T03:39:39Z",
+   "slot": "2026-12-04T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "a4d63b289a17e161a5d4aa96ace8ccabc27cf1531df126866eabc653a18bfa66",
+   "video_id": "aMN37fay8Ak"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-03T03:21:14Z",
+ "endscreen": {
+  "title": "NASA Is Mapping an Invisible Ring Around Earth Every 90 Minutes",
+  "video_id": "e3_U4gcEmkI",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-03T03:21:14Z",
    "channel": "nx",
    "event": "created",
    "production_day": "2026-12-03"
+  },
+  {
+   "at": "2026-12-03T03:36:48Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-03T03:36:48Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-03T03:36:48Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-03T03:36:48Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-03T03:36:48Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "a4d63b289a17"
+  },
+  {
+   "at": "2026-12-03T03:36:50Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261203-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-03T03:39:37Z",
+   "event": "preview_ready",
+   "video_id": "aMN37fay8Ak"
+  },
+  {
+   "at": "2026-12-03T03:39:37Z",
+   "event": "endscreen_pick",
+   "video_id": "e3_U4gcEmkI"
+  },
+  {
+   "at": "2026-12-03T03:39:39Z",
+   "card_id": "card-cc21ca59",
+   "event": "card",
+   "slot": "2026-12-04T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261203-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-03T03:39:37Z",
+  "privacy": "private",
+  "url": "https://youtu.be/aMN37fay8Ak",
+  "version": 1,
+  "version_hash": "a4d63b289a17e161a5d4aa96ace8ccabc27cf1531df126866eabc653a18bfa66",
+  "video_id": "aMN37fay8Ak"
+ },
  "production_day": "2026-12-03",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "planned",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
@@ -54,6 +152,38 @@
   "status": "candidate",
   "title": "NASA Parked a Probe a Million Miles Away to Map the Edge of the Solar System"
  },
- "updated_at": "2026-12-03T03:21:14Z",
- "versions": []
+ "updated_at": "2026-12-03T03:39:59Z",
+ "versions": [
+  {
+   "captions_sha256": "aedc95d497e5414ef16cb85f74cc982e6f87e46bab45d1dc262a97ddb6647e63",
+   "created_at": "2026-12-03T03:36:48Z",
+   "description": "NASA's IMAP mission, the Interstellar Mapping and Acceleration Probe, is mapping the heliosphere: the bubble the Sun's wind blows around our solar system, whose closest edge is about 11 billion miles away. From Lagrange point L1, about a million miles from Earth, IMAP maps the edge, collects interstellar dust and gives roughly 30 to 40 minutes of warning before solar wind blasts reach Earth.\n\nIn this episode:\n0:00 A bubble around the solar system\n0:25 Meet IMAP\n0:42 Florida and the nose cone\n0:52 Launch to L1\n1:06 Three jobs\n1:26 Watch next\n\nSources:\n- NASA Goddard, IMAP science overview: https://svs.gsfc.nasa.gov/14895\n- NASA Marshall, IMAP thermal vacuum testing: https://svs.gsfc.nasa.gov/14816\n- NASA, IMAP launch views and Kennedy B-roll: https://svs.gsfc.nasa.gov/14904 and https://svs.gsfc.nasa.gov/14921\n- NASA IMAP mission page: https://science.nasa.gov/mission/imap/\n\nFootage: NASA Marshall (SVS 14816), NASA/KSC launch views and LC-39A timelapse (SVS 14904), NASA/Glenn Benson Kennedy B-roll (SVS 14921), public domain. NASA does not endorse this video. Heliosphere, L1 and warning graphics are NEXORA illustrations of what NASA describes, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#IMAP #Heliosphere #SpaceWeather #NASA #NEXORA",
+   "duration_s": 114.9,
+   "files": {
+    "captions": "/home/user/work/nx_imap/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_imap/out/cover_final.png",
+    "video": "/home/user/work/nx_imap/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa imap mission",
+    "heliosphere edge of the solar system",
+    "lagrange point l1 space weather",
+    "IMAP",
+    "Interstellar Mapping and Acceleration Probe",
+    "heliosphere",
+    "edge of the solar system",
+    "solar wind",
+    "space weather",
+    "interstellar dust",
+    "Lagrange point L1",
+    "Voyager",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "28686514624f9e842c2554882625494e11f171821fa45b3aceb3fe7edf2c143b",
+   "title": "Our Solar System Lives in a Bubble. NASA Just Started Mapping It.",
+   "version_hash": "a4d63b289a17e161a5d4aa96ace8ccabc27cf1531df126866eabc653a18bfa66",
+   "video_sha256": "aa8e37d27656108f8edc53216ee1aa6ad8689c93df1df388204375075ffbc065"
+  }
+ ]
 }
