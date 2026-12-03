@@ -1,0 +1,40 @@
+{
+ "op": "preview",
+ "release": "oa-20261203-01",
+ "channel": "oa",
+ "channel_id": "UC2QxQJhUe9Q5NMRNb6M9ddw",
+ "version": 2,
+ "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
+ "video_sha256": "8e8058365844148b8b271f0a2638130da9e9c6ddec3df96dc93d753122c317f0",
+ "title": "NASA Flew 30 Times Just to Check a Satellite's Homework",
+ "description": "How do you know a satellite is seeing the ocean right? NASA's PACE satellite measures ocean color and the tiny particles in the air, and in September 2024 the PACE-PAX team checked it over California with the high-flying ER-2, a Twin Otter and the NOAA research vessel Shearwater, all timed to PACE overpasses: 17 Twin Otter flights, 13 ER-2 flights and 15 days at sea.\n\nIn this episode:\n0:00 Two planes and a ship\n0:11 What PACE sees\n0:24 Why California\n0:36 Layer one: the ER-2\n0:53 Layer two: the Twin Otter\n1:07 Layer three: the ship\n1:18 The trifecta\n1:31 The final tally\n\nSources:\n- NASA Goddard, \"PACE Scientists Take to the Sea and Air (and Really High Air)\": https://svs.gsfc.nasa.gov/14723\n\nFootage: NASA B-roll via the Scientific Visualization Studio (SVS 14723), public domain; no audio used. NASA does not endorse this video. Aerials from the Twin Otter are California B-roll; exact spots are not named. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#PACE #NASA #ER2 #California #OrbitalAtlas",
+ "tags": [
+  "nasa pace satellite",
+  "er-2 high altitude plane",
+  "satellite calibration validation",
+  "PACE",
+  "PACE-PAX",
+  "ER-2",
+  "Twin Otter",
+  "ocean color",
+  "aerosols",
+  "NOAA Shearwater",
+  "NASA Earth",
+  "California coast",
+  "Orbital Atlas"
+ ],
+ "thumbnail_sha256": "6bae1df021b6e56fe58b29034e4d5ef920aead7983a40bde7ef782b4e3a52cf4",
+ "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
+ "files": {
+  "captions": "/home/user/work/oa_pace/captions/captions.srt",
+  "thumbnail": "/home/user/work/oa_pace/out/cover_final.png",
+  "video": "/home/user/work/oa_pace/out/final.mp4"
+ },
+ "category_id": "28",
+ "default_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": true,
+ "marker_tag": "pipeline-oa-20261203-01-v2",
+ "confirm": true,
+ "name": "preview-oa-20261203-01-v2"
+}
