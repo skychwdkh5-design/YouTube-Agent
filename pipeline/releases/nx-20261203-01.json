@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "5e62c4acadff4b82a550320754a5cffd",
+  "approved_at": "2026-12-03T03:40:49Z",
+  "card_code": "CC21CA59",
+  "card_id": "card-cc21ca59",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPvYM2PEq7nNYxnYodYNWih",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "release": "nx-20261203-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a4d63b289a17e161a5d4aa96ace8ccabc27cf1531df126866eabc653a18bfa66",
+  "video_id": "aMN37fay8Ak",
+  "video_sha256": "aa8e37d27656108f8edc53216ee1aa6ad8689c93df1df388204375075ffbc065"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-03T03:36:48Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-cc21ca59",
    "code": "CC21CA59",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-03T03:40:49Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPvYM2PEq7nNYxnYodYNWih",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-04T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPvYM2PEq7nNYxnYodYNWih",
    "release": "nx-20261203-01",
    "shown_at": "2026-12-03T03:39:39Z",
    "slot": "2026-12-04T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a4d63b289a17e161a5d4aa96ace8ccabc27cf1531df126866eabc653a18bfa66",
    "video_id": "aMN37fay8Ak"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-04T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "5e62c4acadff4b82a550320754a5cffd",
+   "at": "2026-12-03T03:40:49Z",
+   "card_id": "card-cc21ca59",
+   "event": "approved"
+  },
+  {
+   "approval_id": "5e62c4acadff4b82a550320754a5cffd",
+   "at": "2026-12-03T03:40:50Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-03T03:41:57Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-04T01:00:00Z",
+   "video_id": "aMN37fay8Ak"
   }
  ],
  "id": "nx-20261203-01",
@@ -115,9 +159,15 @@
   "video_id": "aMN37fay8Ak"
  },
  "production_day": "2026-12-03",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "url": "https://youtu.be/aMN37fay8Ak",
+  "verified_at": "2026-12-03T03:41:57Z",
+  "video_id": "aMN37fay8Ak"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
@@ -152,7 +202,7 @@
   "status": "candidate",
   "title": "NASA Parked a Probe a Million Miles Away to Map the Edge of the Solar System"
  },
- "updated_at": "2026-12-03T03:39:59Z",
+ "updated_at": "2026-12-03T03:42:26Z",
  "versions": [
   {
    "captions_sha256": "aedc95d497e5414ef16cb85f74cc982e6f87e46bab45d1dc262a97ddb6647e63",

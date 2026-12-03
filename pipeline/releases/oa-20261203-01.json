@@ -24,15 +24,30 @@
   {
    "card_id": "card-6be55845",
    "code": "6BE55845",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-03T03:42:26Z",
+    "choice": "changes",
+    "comment": "обложки не цепляют, переделать",
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdMe2tPXgVRYtrYkwdmiDwFC",
+    "source": "chat"
+   },
    "expires_at": "2026-12-04T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd3Hd34o2SvuLSR3MN9FqAmt",
    "release": "oa-20261203-01",
    "shown_at": "2026-12-03T03:28:13Z",
    "slot": "2026-12-04T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
    "video_id": "-9QDIj2E73o"
+  }
+ ],
+ "change_requests": [
+  {
+   "at": "2026-12-03T03:42:26Z",
+   "card_id": "card-6be55845",
+   "comment": "обложки не цепляют, переделать"
   }
  ],
  "channel": "oa",
@@ -97,6 +112,11 @@
    "event": "card",
    "slot": "2026-12-04T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-03T03:42:26Z",
+   "card_id": "card-6be55845",
+   "event": "changes_requested"
   }
  ],
  "id": "oa-20261203-01",
@@ -117,7 +137,7 @@
  "production_day": "2026-12-03",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "needs_changes",
  "test": false,
  "topic": {
   "angle": "PACE-PAX validation campaign, California, Sept 2024: ER-2 (60-70k ft, airborne PACE-like instruments), Twin Otter (0-3 km, in-situ intake, spirals), NOAA R/V Shearwater (in-water optics, plankton); coordinated with PACE overpasses, trifecta overflight; 17 Twin Otter + 13 ER-2 flights, 15 ship days, 16 PACE days, 7 EarthCARE days.",
@@ -137,7 +157,7 @@
   "status": "candidate",
   "title": "NASA Flew 30 Missions Under One Satellite to Check Its Work"
  },
- "updated_at": "2026-12-03T03:28:26Z",
+ "updated_at": "2026-12-03T03:42:26Z",
  "versions": [
   {
    "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
