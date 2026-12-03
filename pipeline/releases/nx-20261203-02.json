@@ -11,7 +11,7 @@
   "release": "nx-20261203-02",
   "single_use": true,
   "source": "decision_card",
-  "status": "valid",
+  "status": "used",
   "test": false,
   "version": 1,
   "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
@@ -129,6 +129,18 @@
    "at": "2026-12-03T07:41:21Z",
    "card_id": "card-03711690",
    "event": "approved"
+  },
+  {
+   "approval_id": "1129f30f8f72451789d97a589a63c701",
+   "at": "2026-12-03T14:44:37Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-03T14:46:25Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-04T01:00:00Z",
+   "video_id": "cqWR9fe3vBw"
   }
  ],
  "id": "nx-20261203-02",
@@ -147,9 +159,15 @@
   "video_id": "cqWR9fe3vBw"
  },
  "production_day": "2026-12-03",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-04T01:00:00Z",
+  "url": "https://youtu.be/cqWR9fe3vBw",
+  "verified_at": "2026-12-03T14:46:25Z",
+  "video_id": "cqWR9fe3vBw"
+ },
  "schema": "pipeline-release/1",
- "stage": "approved",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "v2 of nx-20261203-01 (owner cancelled v1 for its cover on 03.12); IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
@@ -184,7 +202,7 @@
   "status": "candidate",
   "title": "This NASA Probe Stares at the Sun So We Don't Have To"
  },
- "updated_at": "2026-12-03T07:41:21Z",
+ "updated_at": "2026-12-03T14:46:25Z",
  "versions": [
   {
    "captions_sha256": "b13772abcd4110e47272f0259e2ceb32c2c01b4caf90ebfd19baf47b89061c47",
