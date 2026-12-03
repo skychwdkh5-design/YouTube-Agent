@@ -41,6 +41,19 @@
    "version": 1,
    "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
    "video_id": "-9QDIj2E73o"
+  },
+  {
+   "card_id": "card-41e10825",
+   "code": "41E10825",
+   "expires_at": "2026-12-04T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9tgFFHve9xsFV3fa8fvpsc",
+   "release": "oa-20261203-01",
+   "shown_at": "2026-12-03T07:39:49Z",
+   "slot": "2026-12-04T01:00:00Z",
+   "status": "open",
+   "version": 2,
+   "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
+   "video_id": "DUq0xd5eYXY"
   }
  ],
  "change_requests": [
@@ -117,6 +130,35 @@
    "at": "2026-12-03T03:42:26Z",
    "card_id": "card-6be55845",
    "event": "changes_requested"
+  },
+  {
+   "at": "2026-12-03T07:36:44Z",
+   "event": "version",
+   "n": 2,
+   "version_hash": "451280165c62"
+  },
+  {
+   "at": "2026-12-03T07:36:52Z",
+   "branch": "pipeline-media/oa-20261203-01-v2",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-03T07:39:39Z",
+   "event": "preview_ready",
+   "video_id": "DUq0xd5eYXY"
+  },
+  {
+   "at": "2026-12-03T07:39:49Z",
+   "event": "endscreen_pick",
+   "video_id": "W8Qa6fM6y6I"
+  },
+  {
+   "at": "2026-12-03T07:39:49Z",
+   "card_id": "card-41e10825",
+   "event": "card",
+   "slot": "2026-12-04T01:00:00Z",
+   "version": 2
   }
  ],
  "id": "oa-20261203-01",
@@ -127,17 +169,17 @@
   "made_for_kids": false
  },
  "preview": {
-  "at": "2026-12-03T03:28:09Z",
+  "at": "2026-12-03T07:39:39Z",
   "privacy": "private",
-  "url": "https://youtu.be/-9QDIj2E73o",
-  "version": 1,
-  "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
-  "video_id": "-9QDIj2E73o"
+  "url": "https://youtu.be/DUq0xd5eYXY",
+  "version": 2,
+  "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
+  "video_id": "DUq0xd5eYXY"
  },
  "production_day": "2026-12-03",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "needs_changes",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "PACE-PAX validation campaign, California, Sept 2024: ER-2 (60-70k ft, airborne PACE-like instruments), Twin Otter (0-3 km, in-situ intake, spirals), NOAA R/V Shearwater (in-water optics, plankton); coordinated with PACE overpasses, trifecta overflight; 17 Twin Otter + 13 ER-2 flights, 15 ship days, 16 PACE days, 7 EarthCARE days.",
@@ -157,7 +199,7 @@
   "status": "candidate",
   "title": "NASA Flew 30 Missions Under One Satellite to Check Its Work"
  },
- "updated_at": "2026-12-03T03:42:26Z",
+ "updated_at": "2026-12-03T07:40:17Z",
  "versions": [
   {
    "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
@@ -189,6 +231,37 @@
    "title": "To Check One Satellite, NASA Made 30 Flights Over California",
    "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
    "video_sha256": "afef90a4273a0ef78db51258ff22236e447fe21893fa0ff42c53d19f2cba6750"
+  },
+  {
+   "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
+   "created_at": "2026-12-03T07:36:44Z",
+   "description": "How do you know a satellite is seeing the ocean right? NASA's PACE satellite measures ocean color and the tiny particles in the air, and in September 2024 the PACE-PAX team checked it over California with the high-flying ER-2, a Twin Otter and the NOAA research vessel Shearwater, all timed to PACE overpasses: 17 Twin Otter flights, 13 ER-2 flights and 15 days at sea.\n\nIn this episode:\n0:00 Two planes and a ship\n0:11 What PACE sees\n0:24 Why California\n0:36 Layer one: the ER-2\n0:53 Layer two: the Twin Otter\n1:07 Layer three: the ship\n1:18 The trifecta\n1:31 The final tally\n\nSources:\n- NASA Goddard, \"PACE Scientists Take to the Sea and Air (and Really High Air)\": https://svs.gsfc.nasa.gov/14723\n\nFootage: NASA B-roll via the Scientific Visualization Studio (SVS 14723), public domain; no audio used. NASA does not endorse this video. Aerials from the Twin Otter are California B-roll; exact spots are not named. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#PACE #NASA #ER2 #California #OrbitalAtlas",
+   "duration_s": 124.8,
+   "files": {
+    "captions": "/home/user/work/oa_pace/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_pace/out/cover_final.png",
+    "video": "/home/user/work/oa_pace/out/final.mp4"
+   },
+   "n": 2,
+   "tags": [
+    "nasa pace satellite",
+    "er-2 high altitude plane",
+    "satellite calibration validation",
+    "PACE",
+    "PACE-PAX",
+    "ER-2",
+    "Twin Otter",
+    "ocean color",
+    "aerosols",
+    "NOAA Shearwater",
+    "NASA Earth",
+    "California coast",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "6bae1df021b6e56fe58b29034e4d5ef920aead7983a40bde7ef782b4e3a52cf4",
+   "title": "NASA Flew 30 Times Just to Check a Satellite's Homework",
+   "version_hash": "451280165c623ea41e376cbe0bd7bab3c2f5597342163dbc91ead75f80961328",
+   "video_sha256": "8e8058365844148b8b271f0a2638130da9e9c6ddec3df96dc93d753122c317f0"
   }
  ]
 }

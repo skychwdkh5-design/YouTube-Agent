@@ -1,0 +1,188 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-03T07:37:11Z",
+   "qc": "/home/user/work/nx_imap/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-03T07:37:11Z",
+   "video": "/home/user/work/nx_imap/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-03T07:37:11Z",
+   "script": "/home/user/work/nx_imap/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-03T07:37:11Z",
+   "voice": "/home/user/work/nx_imap/voice/narration.wav",
+   "voice_sha256": "ee8f9ebc3fc863873defe1555a1031c59aaafb7b711a640e59bd790ad8e0d20e"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-03711690",
+   "code": "03711690",
+   "expires_at": "2026-12-04T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd63Fc2VgvNHKcbemHvTpDYA",
+   "release": "nx-20261203-02",
+   "shown_at": "2026-12-03T07:39:49Z",
+   "slot": "2026-12-04T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
+   "video_id": "cqWR9fe3vBw"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-03T07:37:05Z",
+ "endscreen": {
+  "title": "NASA Is Mapping an Invisible Ring Around Earth Every 90 Minutes",
+  "video_id": "e3_U4gcEmkI",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-03T07:37:05Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-03"
+  },
+  {
+   "at": "2026-12-03T07:37:11Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-03T07:37:11Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-03T07:37:11Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-03T07:37:11Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-03T07:37:11Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "5542310da437"
+  },
+  {
+   "at": "2026-12-03T07:37:17Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261203-02.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-03T07:39:39Z",
+   "event": "preview_ready",
+   "video_id": "cqWR9fe3vBw"
+  },
+  {
+   "at": "2026-12-03T07:39:49Z",
+   "event": "endscreen_pick",
+   "video_id": "e3_U4gcEmkI"
+  },
+  {
+   "at": "2026-12-03T07:39:49Z",
+   "card_id": "card-03711690",
+   "event": "card",
+   "slot": "2026-12-04T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261203-02",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-03T07:39:39Z",
+  "privacy": "private",
+  "url": "https://youtu.be/cqWR9fe3vBw",
+  "version": 1,
+  "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
+  "video_id": "cqWR9fe3vBw"
+ },
+ "production_day": "2026-12-03",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "v2 of nx-20261203-01 (owner cancelled v1 for its cover on 03.12); IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
+  "id": "nx-imap-heliosphere-l1-v2",
+  "media": [
+   {
+    "credit": "NASA/Glenn Benson",
+    "kind": "video",
+    "licence": "NASA public domain (KSC B-roll, NASA photographers)",
+    "url": "https://svs.gsfc.nasa.gov/14921"
+   },
+   {
+    "credit": "NASA Marshall",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14816"
+   },
+   {
+    "credit": "NASA/KSC",
+    "kind": "video",
+    "licence": "NASA public domain (KSC launch views)",
+    "url": "https://svs.gsfc.nasa.gov/14904"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/14895",
+   "https://svs.gsfc.nasa.gov/14957",
+   "https://svs.gsfc.nasa.gov/14904",
+   "https://svs.gsfc.nasa.gov/14816"
+  ],
+  "source": "NASA SVS pages + IMAP science overview transcript; vidIQ not used",
+  "status": "candidate",
+  "title": "This NASA Probe Stares at the Sun So We Don't Have To"
+ },
+ "updated_at": "2026-12-03T07:40:17Z",
+ "versions": [
+  {
+   "captions_sha256": "b13772abcd4110e47272f0259e2ceb32c2c01b4caf90ebfd19baf47b89061c47",
+   "created_at": "2026-12-03T07:37:11Z",
+   "description": "NASA's IMAP mission, the Interstellar Mapping and Acceleration Probe, watches the Sun from Lagrange point L1, about a million miles from Earth, and gives roughly 30 to 40 minutes of warning before solar wind blasts reach us. It also maps the heliosphere, the bubble around our solar system, and collects interstellar dust.\n\nIn this episode:\n0:00 Staring at the Sun\n0:12 A bubble around the solar system\n0:24 Meet IMAP\n0:39 Florida and the nose cone\n0:49 Launch to L1\n1:02 Three jobs\n1:22 Watch next\n\nSources:\n- NASA Goddard, IMAP science overview: https://svs.gsfc.nasa.gov/14895\n- NASA Marshall, IMAP thermal vacuum testing: https://svs.gsfc.nasa.gov/14816\n- NASA, IMAP launch views and Kennedy B-roll: https://svs.gsfc.nasa.gov/14904 and https://svs.gsfc.nasa.gov/14921\n- NASA SDO Sun imagery: https://svs.gsfc.nasa.gov/14973\n- NASA IMAP mission page: https://science.nasa.gov/mission/imap/\n\nFootage: NASA Marshall (SVS 14816), NASA/KSC launch views and LC-39A timelapse (SVS 14904), NASA/Glenn Benson Kennedy B-roll (SVS 14921), public domain. NASA does not endorse this video. Sun image: NASA SDO (SVS 14973). Heliosphere, L1 and warning graphics are NEXORA illustrations of what NASA describes, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#IMAP #Heliosphere #SpaceWeather #NASA #NEXORA",
+   "duration_s": 110.6,
+   "files": {
+    "captions": "/home/user/work/nx_imap/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_imap/out/cover_final.png",
+    "video": "/home/user/work/nx_imap/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa imap mission",
+    "solar storm warning",
+    "heliosphere edge of the solar system",
+    "IMAP",
+    "Interstellar Mapping and Acceleration Probe",
+    "heliosphere",
+    "solar wind",
+    "space weather",
+    "Lagrange point L1",
+    "interstellar dust",
+    "NASA",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "33d3be4bd4f65f92795eea9dfd65abf330f064079276597d3a0db32f2bab534f",
+   "title": "This NASA Probe Stares at the Sun So We Don't Have To",
+   "version_hash": "5542310da437c4b2a229ab1cd62157764ffbfe2e51cdc2a629cea771a004241f",
+   "video_sha256": "75ce22cd25f3ddadfa63394eb89f1ff1159473bb290950fa9b49f35b0f540b24"
+  }
+ ]
+}
