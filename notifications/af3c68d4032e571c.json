@@ -1,0 +1,20 @@
+{
+ "key_id": "af3c68d4032e571c",
+ "rid": "069d24fc6635",
+ "status": "sent",
+ "created_at": 1796269217,
+ "expires_at": 1796874017,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке CC21CA59 (Our Solar System Lives in a Bubble. NASA Just Started Mapping It., слот 04.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 04.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/CC21CA59",
+  "link": "https://youtu.be/aMN37fay8Ak"
+ },
+ "sent_at": 1796269217,
+ "message_id": 30
+}
