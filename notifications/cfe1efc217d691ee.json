@@ -1,0 +1,20 @@
+{
+ "key_id": "cfe1efc217d691ee",
+ "rid": "4773474d6562",
+ "status": "sent",
+ "created_at": 1796268526,
+ "expires_at": 1796873326,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 6BE55845 (To Check One Satellite, NASA Made 30 Flights Over California, слот 04.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 04.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/6BE55845",
+  "link": "https://youtu.be/-9QDIj2E73o"
+ },
+ "sent_at": 1796268526,
+ "message_id": 29
+}
