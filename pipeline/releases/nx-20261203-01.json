@@ -1,0 +1,59 @@
+{
+ "approval": null,
+ "artifacts": {},
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-03T03:21:14Z",
+ "events": [
+  {
+   "at": "2026-12-03T03:21:14Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-03"
+  }
+ ],
+ "id": "nx-20261203-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-03",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "planned",
+ "test": false,
+ "topic": {
+  "angle": "IMAP: heliosphere bubble (closest edge ~11 billion miles, only Voyagers crossed), 10 instruments, 28-day TVAC at Marshall (-148 F), KSC processing (solar array, blanket closeout, encapsulation with Carruthers + SWFO-L1), launch Sept 24 2025 Falcon 9 LC-39A, arrived L1 Jan 10 2026; ENA maps, ~200 interstellar dust grains in 2 years, solar wind 30-40 min warning.",
+  "id": "nx-imap-heliosphere-l1",
+  "media": [
+   {
+    "credit": "NASA/Glenn Benson",
+    "kind": "video",
+    "licence": "NASA public domain (KSC B-roll, NASA photographers)",
+    "url": "https://svs.gsfc.nasa.gov/14921"
+   },
+   {
+    "credit": "NASA Marshall",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14816"
+   },
+   {
+    "credit": "NASA/KSC",
+    "kind": "video",
+    "licence": "NASA public domain (KSC launch views)",
+    "url": "https://svs.gsfc.nasa.gov/14904"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/14895",
+   "https://svs.gsfc.nasa.gov/14957",
+   "https://svs.gsfc.nasa.gov/14904",
+   "https://svs.gsfc.nasa.gov/14816"
+  ],
+  "source": "NASA SVS pages + IMAP science overview transcript; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Parked a Probe a Million Miles Away to Map the Edge of the Solar System"
+ },
+ "updated_at": "2026-12-03T03:21:14Z",
+ "versions": []
+}

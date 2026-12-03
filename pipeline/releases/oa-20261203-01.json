@@ -1,0 +1,174 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-03T03:26:03Z",
+   "qc": "/home/user/work/oa_pace/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-03T03:26:03Z",
+   "video": "/home/user/work/oa_pace/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-03T03:26:03Z",
+   "script": "/home/user/work/oa_pace/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-03T03:26:03Z",
+   "voice": "/home/user/work/oa_pace/voice/narration.wav",
+   "voice_sha256": "3f5031f683e50f60890dfc35b38bfb96272bd66dab7a50ab8908e04493e7ce80"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-6be55845",
+   "code": "6BE55845",
+   "expires_at": "2026-12-04T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd3Hd34o2SvuLSR3MN9FqAmt",
+   "release": "oa-20261203-01",
+   "shown_at": "2026-12-03T03:28:13Z",
+   "slot": "2026-12-04T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
+   "video_id": "-9QDIj2E73o"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-03T03:13:36Z",
+ "endscreen": {
+  "title": "Earth's Biggest Forest Is Moving North. Satellites Caught It.",
+  "video_id": "W8Qa6fM6y6I",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-03T03:13:36Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-03"
+  },
+  {
+   "at": "2026-12-03T03:26:03Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-03T03:26:03Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-03T03:26:03Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-03T03:26:03Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-03T03:26:03Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "9e8212ba16b4"
+  },
+  {
+   "at": "2026-12-03T03:26:07Z",
+   "branch": "pipeline-media/oa-20261203-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-03T03:28:09Z",
+   "event": "preview_ready",
+   "video_id": "-9QDIj2E73o"
+  },
+  {
+   "at": "2026-12-03T03:28:09Z",
+   "event": "endscreen_pick",
+   "video_id": "W8Qa6fM6y6I"
+  },
+  {
+   "at": "2026-12-03T03:28:13Z",
+   "card_id": "card-6be55845",
+   "event": "card",
+   "slot": "2026-12-04T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261203-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-03T03:28:09Z",
+  "privacy": "private",
+  "url": "https://youtu.be/-9QDIj2E73o",
+  "version": 1,
+  "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
+  "video_id": "-9QDIj2E73o"
+ },
+ "production_day": "2026-12-03",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "PACE-PAX validation campaign, California, Sept 2024: ER-2 (60-70k ft, airborne PACE-like instruments), Twin Otter (0-3 km, in-situ intake, spirals), NOAA R/V Shearwater (in-water optics, plankton); coordinated with PACE overpasses, trifecta overflight; 17 Twin Otter + 13 ER-2 flights, 15 ship days, 16 PACE days, 7 EarthCARE days.",
+  "id": "oa-pace-pax-california",
+  "media": [
+   {
+    "credit": "NASA Goddard (eMITS videographers)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll), audio removed",
+    "url": "https://svs.gsfc.nasa.gov/14723"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/14723"
+  ],
+  "source": "NASA SVS 14723 narration transcript (Dec 2024); vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Flew 30 Missions Under One Satellite to Check Its Work"
+ },
+ "updated_at": "2026-12-03T03:28:26Z",
+ "versions": [
+  {
+   "captions_sha256": "2b0221752e0c59242a47e226323fde048e24976545fed5a4b913460c0e8f9720",
+   "created_at": "2026-12-03T03:26:03Z",
+   "description": "How do you know a satellite is seeing the ocean right? NASA's PACE satellite measures ocean color and the tiny particles in the air, and in September 2024 the PACE-PAX team checked it over California with the high-flying ER-2, a Twin Otter and the NOAA research vessel Shearwater, all timed to PACE overpasses: 17 Twin Otter flights, 13 ER-2 flights and 15 days at sea.\n\nIn this episode:\n0:00 Two planes and a ship\n0:11 What PACE sees\n0:24 Why California\n0:36 Layer one: the ER-2\n0:53 Layer two: the Twin Otter\n1:07 Layer three: the ship\n1:18 The trifecta\n1:31 The final tally\n\nSources:\n- NASA Goddard, \"PACE Scientists Take to the Sea and Air (and Really High Air)\": https://svs.gsfc.nasa.gov/14723\n\nFootage: NASA B-roll via the Scientific Visualization Studio (SVS 14723), public domain; no audio used. NASA does not endorse this video. Aerials from the Twin Otter are California B-roll; exact spots are not named. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#PACE #NASA #ER2 #California #OrbitalAtlas",
+   "duration_s": 124.8,
+   "files": {
+    "captions": "/home/user/work/oa_pace/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_pace/out/cover_final.png",
+    "video": "/home/user/work/oa_pace/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa pace satellite",
+    "er-2 high altitude plane",
+    "satellite calibration validation",
+    "PACE",
+    "PACE-PAX",
+    "ER-2",
+    "Twin Otter",
+    "ocean color",
+    "aerosols",
+    "NOAA Shearwater",
+    "NASA Earth",
+    "California coast",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "1298bacd1f6cf6f4ee0280ccc61476e87d1212dd866fdeeb6ea3c1f42eae2015",
+   "title": "To Check One Satellite, NASA Made 30 Flights Over California",
+   "version_hash": "9e8212ba16b48637f01f5497fe781fcab808cc13853abeca26ada67ffd65bac2",
+   "video_sha256": "afef90a4273a0ef78db51258ff22236e447fe21893fa0ff42c53d19f2cba6750"
+  }
+ ]
+}
