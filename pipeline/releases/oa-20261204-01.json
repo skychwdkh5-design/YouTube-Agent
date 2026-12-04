@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "7f96b2f1385e449eac321e60da0e798d",
+  "approved_at": "2026-12-04T04:25:41Z",
+  "card_code": "91214F7D",
+  "card_id": "card-91214f7d",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdMuLEe1Y6KgcvPtPoytwL61",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "release": "oa-20261204-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d25ac9d35f744e4f504e289f32259fcbb22155ce70b829b1e7f933b5f5bd4bd0",
+  "video_id": "FUYxlLfayqA",
+  "video_sha256": "4d21a19a8d0b7ef503fab5dc9ba4a788f578398e20423983694d7358df3a0da7"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-04T03:48:48Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-91214f7d",
    "code": "91214F7D",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-04T04:25:41Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdMuLEe1Y6KgcvPtPoytwL61",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-05T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdMuLEe1Y6KgcvPtPoytwL61",
    "release": "oa-20261204-01",
    "shown_at": "2026-12-04T03:50:35Z",
    "slot": "2026-12-05T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "d25ac9d35f744e4f504e289f32259fcbb22155ce70b829b1e7f933b5f5bd4bd0",
    "video_id": "FUYxlLfayqA"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-05T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "7f96b2f1385e449eac321e60da0e798d",
+   "at": "2026-12-04T04:25:41Z",
+   "card_id": "card-91214f7d",
+   "event": "approved"
+  },
+  {
+   "approval_id": "7f96b2f1385e449eac321e60da0e798d",
+   "at": "2026-12-04T04:25:42Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261204-01"
+  },
+  {
+   "at": "2026-12-04T04:26:12Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-05T01:00:00Z",
+   "video_id": "FUYxlLfayqA"
   }
  ],
  "id": "oa-20261204-01",
@@ -115,9 +159,15 @@
   "video_id": "FUYxlLfayqA"
  },
  "production_day": "2026-12-04",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "url": "https://youtu.be/FUYxlLfayqA",
+  "verified_at": "2026-12-04T04:26:12Z",
+  "video_id": "FUYxlLfayqA"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA FarmFlux (EVS-4, 2026-2029 campaigns; led by Goddard with Colorado State and Boston University): agriculture is the single largest US source of ammonia, methane and nitrous oxide; rural ground monitors sparse. King Air (Dynamic Aviation A200) integrated Sept 2026 in Bridgewater, Virginia; more than a dozen sensors (ozone, methane, ammonia, particulates); low-altitude flights near Amarillo, Texas, Oct 22-Nov 2 2026 downwind of animal feeding operations; NASA P-3 over cropland in the Midwest and California's Central Valley Mar-Jul 2027; data feed air quality models and new satellite applications.",
@@ -141,7 +191,7 @@
   "status": "candidate",
   "title": "This NASA Plane Flies Low to Sniff America's Farms"
  },
- "updated_at": "2026-12-04T03:50:58Z",
+ "updated_at": "2026-12-04T04:26:12Z",
  "versions": [
   {
    "captions_sha256": "f00f25dcd70facb62e85b31be31797e1303999ef47bf1c815438c979d269e27b",

@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "0857f8aefda74483ac074a420c2f96b8",
+  "approved_at": "2026-12-04T04:25:42Z",
+  "card_code": "FE3C6EF1",
+  "card_id": "card-fe3c6ef1",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdVBDpWLLzKBBmskZ2T5joi1",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "release": "nx-20261204-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "0d74bd36390291379bb52c4d2f7053bca097757a191b27c201e5c1e03ef6dfc6",
+  "video_id": "KgDZC03VYwc",
+  "video_sha256": "08fff5851d222ad7f137b7020e16fcff6794b64524753b653c2f738dd6e2aae2"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-04T03:41:18Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-fe3c6ef1",
    "code": "FE3C6EF1",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-04T04:25:42Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdVBDpWLLzKBBmskZ2T5joi1",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-05T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdVBDpWLLzKBBmskZ2T5joi1",
    "release": "nx-20261204-01",
    "shown_at": "2026-12-04T03:50:35Z",
    "slot": "2026-12-05T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "0d74bd36390291379bb52c4d2f7053bca097757a191b27c201e5c1e03ef6dfc6",
    "video_id": "KgDZC03VYwc"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-05T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "0857f8aefda74483ac074a420c2f96b8",
+   "at": "2026-12-04T04:25:42Z",
+   "card_id": "card-fe3c6ef1",
+   "event": "approved"
+  },
+  {
+   "approval_id": "0857f8aefda74483ac074a420c2f96b8",
+   "at": "2026-12-04T04:25:54Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-04T04:27:14Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-05T01:00:00Z",
+   "video_id": "KgDZC03VYwc"
   }
  ],
  "id": "nx-20261204-01",
@@ -115,9 +159,15 @@
   "video_id": "KgDZC03VYwc"
  },
  "production_day": "2026-12-04",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-05T01:00:00Z",
+  "url": "https://youtu.be/KgDZC03VYwc",
+  "verified_at": "2026-12-04T04:27:14Z",
+  "video_id": "KgDZC03VYwc"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Artemis II (April 2026), first crewed flight around the Moon in 50+ years: the crew picked the first images to send down; Earthrise among them. Moon horizon shows hills sharply (no real atmosphere, only an exosphere); Earth's thin atmosphere visible. Crew fascinated by the terminator (day-night line): craters dozens of miles across, mountains several miles high; Reid Wiseman: 'impossibly rugged'. Low-angle light similar to the lunar south pole where Artemis plans to land; nearly permanent shadow, very cold, traps ice, possible resource. Photos 'taken with intention' by people, not robotic imagers.",
@@ -144,7 +194,7 @@
   "status": "candidate",
   "title": "Why NASA Scientists Can't Stop Looking at This Artemis II Photo"
  },
- "updated_at": "2026-12-04T03:50:58Z",
+ "updated_at": "2026-12-04T04:27:14Z",
  "versions": [
   {
    "captions_sha256": "010ee2948e5248c206f4f4a3e948988a7f623a52d34b7e9e212422580e30f235",
