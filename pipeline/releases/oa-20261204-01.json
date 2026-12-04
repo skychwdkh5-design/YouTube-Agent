@@ -1,0 +1,179 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-04T03:48:48Z",
+   "qc": "/home/user/work/oa_farm/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-04T03:48:48Z",
+   "video": "/home/user/work/oa_farm/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-04T03:10:09Z",
+   "script": "/home/user/work/oa_farm/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-04T03:10:09Z",
+   "voice": "/home/user/work/oa_farm/voice/narration.wav",
+   "voice_sha256": "5c901bff3609dc5c17cf9f403749a71c4e001ee8af899cb6aec08b61675b0409"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-91214f7d",
+   "code": "91214F7D",
+   "expires_at": "2026-12-05T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdMuLEe1Y6KgcvPtPoytwL61",
+   "release": "oa-20261204-01",
+   "shown_at": "2026-12-04T03:50:35Z",
+   "slot": "2026-12-05T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "d25ac9d35f744e4f504e289f32259fcbb22155ce70b829b1e7f933b5f5bd4bd0",
+   "video_id": "FUYxlLfayqA"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-04T03:09:49Z",
+ "endscreen": {
+  "title": "Earth's Biggest Forest Is Moving North. Satellites Caught It.",
+  "video_id": "W8Qa6fM6y6I",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-04T03:09:49Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-04"
+  },
+  {
+   "at": "2026-12-04T03:10:09Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-04T03:10:09Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-04T03:48:48Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-04T03:48:48Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-04T03:48:48Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "d25ac9d35f74"
+  },
+  {
+   "at": "2026-12-04T03:48:48Z",
+   "branch": "pipeline-media/oa-20261204-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-04T03:49:43Z",
+   "event": "preview_ready",
+   "video_id": "FUYxlLfayqA"
+  },
+  {
+   "at": "2026-12-04T03:50:25Z",
+   "event": "endscreen_pick",
+   "video_id": "W8Qa6fM6y6I"
+  },
+  {
+   "at": "2026-12-04T03:50:35Z",
+   "card_id": "card-91214f7d",
+   "event": "card",
+   "slot": "2026-12-05T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261204-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-04T03:49:43Z",
+  "privacy": "private",
+  "url": "https://youtu.be/FUYxlLfayqA",
+  "version": 1,
+  "version_hash": "d25ac9d35f744e4f504e289f32259fcbb22155ce70b829b1e7f933b5f5bd4bd0",
+  "video_id": "FUYxlLfayqA"
+ },
+ "production_day": "2026-12-04",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA FarmFlux (EVS-4, 2026-2029 campaigns; led by Goddard with Colorado State and Boston University): agriculture is the single largest US source of ammonia, methane and nitrous oxide; rural ground monitors sparse. King Air (Dynamic Aviation A200) integrated Sept 2026 in Bridgewater, Virginia; more than a dozen sensors (ozone, methane, ammonia, particulates); low-altitude flights near Amarillo, Texas, Oct 22-Nov 2 2026 downwind of animal feeding operations; NASA P-3 over cropland in the Midwest and California's Central Valley Mar-Jul 2027; data feed air quality models and new satellite applications.",
+  "id": "oa-farmflux-king-air",
+  "media": [
+   {
+    "credit": "NASA Goddard: FarmFlux aircraft integration B-roll, Bridgewater, Virginia (SVS 15106)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll), audio removed",
+    "url": "https://svs.gsfc.nasa.gov/15106"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/mission/evs-4/farm-flux/",
+   "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
+   "https://science.nasa.gov/mission/evs-4/",
+   "https://science.nasa.gov/earth/new-nasa-earth-missions-gear-up-to-start-science-flights/",
+   "https://svs.gsfc.nasa.gov/15106"
+  ],
+  "source": "NASA FarmFlux mission page, NASA Texas flights release (Nov 17 2026 update), EVS-4 page, SVS 15106; vidIQ not used",
+  "status": "candidate",
+  "title": "This NASA Plane Flies Low to Sniff America's Farms"
+ },
+ "updated_at": "2026-12-04T03:50:58Z",
+ "versions": [
+  {
+   "captions_sha256": "f00f25dcd70facb62e85b31be31797e1303999ef47bf1c815438c979d269e27b",
+   "created_at": "2026-12-04T03:48:48Z",
+   "description": "Why is a NASA plane flying low over farms? It's measuring farm emissions. NASA says agriculture is the single largest source of ammonia, methane and nitrous oxide in the United States, but rural ground monitors are sparse. FarmFlux puts more than a dozen sensors on a King Air that flew low near Amarillo, Texas, from Oct. 22 to Nov. 2, 2026, and a NASA P-3 will follow over Midwest and California cropland in 2027.\n\nIn this episode:\n0:00 The plane that sniffs farms\n0:10 Agriculture's three gases\n0:28 What FarmFlux is\n0:42 Inside the King Air\n0:55 First flights in Texas\n1:10 Next: the P-3 Orion\n1:23 Why use a plane\n\nSources:\n- NASA, FarmFlux mission page: https://science.nasa.gov/mission/evs-4/farm-flux/\n- NASA, \"NASA to Conduct Low-Altitude Flights over Texas Farmland\": https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/\n- NASA, Earth Venture Suborbital-4: https://science.nasa.gov/mission/evs-4/\n- NASA Goddard SVS 15106 (FarmFlux aircraft integration B-roll): https://svs.gsfc.nasa.gov/15106\n\nFootage: NASA B-roll of the King Air's integration and test flight in Bridgewater, Virginia (September 2026), public domain; no audio used. It is not footage of the Texas science flights. NASA does not endorse this video. Maps: U.S. Census state boundaries via us-atlas; flight paths and regions are illustrative. Graphics: Orbital Atlas illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#FarmFlux #NASA #Agriculture #AirQuality #OrbitalAtlas",
+   "duration_s": 121.9,
+   "files": {
+    "captions": "/home/user/work/oa_farm/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_farm/out/cover_final.png",
+    "video": "/home/user/work/oa_farm/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa plane farm emissions",
+    "nasa farmflux",
+    "agriculture methane ammonia emissions",
+    "FarmFlux",
+    "NASA King Air",
+    "farm emissions",
+    "ammonia",
+    "methane",
+    "nitrous oxide",
+    "air quality",
+    "Texas Panhandle",
+    "NASA P-3 Orion",
+    "NASA Earth",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "ad66511e516c5e859f9e7993f06d5dbf08e73f455d311d0ae047c4ae1b998b71",
+   "title": "This NASA Plane Flies Low to Sniff America's Farms",
+   "version_hash": "d25ac9d35f744e4f504e289f32259fcbb22155ce70b829b1e7f933b5f5bd4bd0",
+   "video_sha256": "4d21a19a8d0b7ef503fab5dc9ba4a788f578398e20423983694d7358df3a0da7"
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-04T03:41:18Z",
+   "qc": "/home/user/work/nx_earthrise/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-04T03:41:18Z",
+   "video": "/home/user/work/nx_earthrise/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-04T03:10:09Z",
+   "script": "/home/user/work/nx_earthrise/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-04T03:10:09Z",
+   "voice": "/home/user/work/nx_earthrise/voice/narration.wav",
+   "voice_sha256": "7df69bf371b9f89a0f0e3029e17437a5edb34ee07bdb87a67a1744140498385f"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-fe3c6ef1",
+   "code": "FE3C6EF1",
+   "expires_at": "2026-12-05T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdVBDpWLLzKBBmskZ2T5joi1",
+   "release": "nx-20261204-01",
+   "shown_at": "2026-12-04T03:50:35Z",
+   "slot": "2026-12-05T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "0d74bd36390291379bb52c4d2f7053bca097757a191b27c201e5c1e03ef6dfc6",
+   "video_id": "KgDZC03VYwc"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-04T03:09:49Z",
+ "endscreen": {
+  "title": "Artemis II Astronauts Saw the Moon Get Hit",
+  "video_id": "knW_fAwdR9c",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-04T03:09:49Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-04"
+  },
+  {
+   "at": "2026-12-04T03:10:09Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-04T03:10:09Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-04T03:41:18Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-04T03:41:18Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-04T03:41:19Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "0d74bd363902"
+  },
+  {
+   "at": "2026-12-04T03:41:25Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261204-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-04T03:49:36Z",
+   "event": "preview_ready",
+   "video_id": "KgDZC03VYwc"
+  },
+  {
+   "at": "2026-12-04T03:50:25Z",
+   "event": "endscreen_pick",
+   "video_id": "knW_fAwdR9c"
+  },
+  {
+   "at": "2026-12-04T03:50:35Z",
+   "card_id": "card-fe3c6ef1",
+   "event": "card",
+   "slot": "2026-12-05T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261204-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-04T03:49:36Z",
+  "privacy": "private",
+  "url": "https://youtu.be/KgDZC03VYwc",
+  "version": 1,
+  "version_hash": "0d74bd36390291379bb52c4d2f7053bca097757a191b27c201e5c1e03ef6dfc6",
+  "video_id": "KgDZC03VYwc"
+ },
+ "production_day": "2026-12-04",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Artemis II (April 2026), first crewed flight around the Moon in 50+ years: the crew picked the first images to send down; Earthrise among them. Moon horizon shows hills sharply (no real atmosphere, only an exosphere); Earth's thin atmosphere visible. Crew fascinated by the terminator (day-night line): craters dozens of miles across, mountains several miles high; Reid Wiseman: 'impossibly rugged'. Low-angle light similar to the lunar south pole where Artemis plans to land; nearly permanent shadow, very cold, traps ice, possible resource. Photos 'taken with intention' by people, not robotic imagers.",
+  "id": "nx-artemis2-earthrise-terminator",
+  "media": [
+   {
+    "credit": "NASA Goddard: Artemis II - Earthrise (SVS 15110)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), visuals only, audio and music removed",
+    "url": "https://svs.gsfc.nasa.gov/15110"
+   },
+   {
+    "credit": "NASA Goddard: Artemis II and the Moon's Terminator (SVS 15105)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), visuals only, audio and music removed",
+    "url": "https://svs.gsfc.nasa.gov/15105"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/15110",
+   "https://svs.gsfc.nasa.gov/15105"
+  ],
+  "source": "NASA SVS 15110 and 15105 films and their caption transcripts; vidIQ not used",
+  "status": "candidate",
+  "title": "Why NASA Scientists Can't Stop Looking at This Artemis II Photo"
+ },
+ "updated_at": "2026-12-04T03:50:58Z",
+ "versions": [
+  {
+   "captions_sha256": "010ee2948e5248c206f4f4a3e948988a7f623a52d34b7e9e212422580e30f235",
+   "created_at": "2026-12-04T03:41:19Z",
+   "description": "The Artemis II Earthrise photo: four astronauts saw the Earth rise over the Moon, and NASA's scientists say this crew photo shows far more than a pretty view. The Moon's horizon is sharp because there's almost no atmosphere; Earth's thin atmosphere glows at its edge. Then the crew kept staring at the lunar terminator, where low sunlight makes craters and mountains pop out, light much like what future crews will see near the Moon's south pole.\n\nIn this episode:\n0:00 The Earthrise photo\n0:10 Artemis II\n0:22 What scientists see\n0:39 The terminator\n0:57 Why low light matters\n1:14 Taken by people\n\nSources:\n- NASA Goddard, \"Artemis II - Earthrise\": https://svs.gsfc.nasa.gov/15110\n- NASA Goddard, \"Artemis II and the Moon's Terminator: Why It Matters for Science\": https://svs.gsfc.nasa.gov/15105\n\nFootage: NASA videos via the Scientific Visualization Studio (SVS 15110, 15105), public domain; visuals only, their music and interview audio removed. Some lunar views are NASA visualizations or photos, not live video; one Earth shot is from the Space Station and is labelled. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#ArtemisII #Earthrise #NASA #Moon #NEXORA",
+   "duration_s": 103.2,
+   "files": {
+    "captions": "/home/user/work/nx_earthrise/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_earthrise/out/cover_final.png",
+    "video": "/home/user/work/nx_earthrise/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "artemis 2 earthrise photo",
+    "artemis ii moon photos",
+    "moon terminator artemis",
+    "Artemis II",
+    "Earthrise",
+    "lunar terminator",
+    "Reid Wiseman",
+    "Victor Glover",
+    "Moon south pole",
+    "NASA",
+    "Orion spacecraft",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "da286c9327a20f2f5cd7d94b16c1ac132e0d734f8275287f991018dcc0adf210",
+   "title": "Why NASA Scientists Can't Stop Looking at This Artemis II Photo",
+   "version_hash": "0d74bd36390291379bb52c4d2f7053bca097757a191b27c201e5c1e03ef6dfc6",
+   "video_sha256": "08fff5851d222ad7f137b7020e16fcff6794b64524753b653c2f738dd6e2aae2"
+  }
+ ]
+}
