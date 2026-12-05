@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-05T03:24:48Z",
+   "qc": "/home/user/work/oa_mend/out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-05T03:24:48Z",
+   "video": "/home/user/work/oa_mend/out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-05T02:59:28Z",
+   "script": "/home/user/work/oa_mend/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-05T02:59:28Z",
+   "voice": "/home/user/work/oa_mend/voice/narration.voice.json",
+   "voice_sha256": "f17345085ecf469dc65aa6decee4677e2a2de60c2fe2215152f2c91e583d8b8c"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-194a9a77",
+   "code": "194A9A77",
+   "expires_at": "2026-12-06T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7yGSJd38WZfzrzMfA95Z64",
+   "release": "oa-20261205-01",
+   "shown_at": "2026-12-05T03:26:01Z",
+   "slot": "2026-12-06T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "a75f968c8d07792bf347c48e60e8717c4a0ddfae293c8a207235b7590601340a",
+   "video_id": "P6o80X6RR00"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-05T02:59:07Z",
+ "endscreen": {
+  "title": "This NASA Plane Flies Low to Sniff America's Farms",
+  "video_id": "FUYxlLfayqA",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-05T02:59:07Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-05"
+  },
+  {
+   "at": "2026-12-05T02:59:28Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-05T02:59:28Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-05T03:24:48Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-05T03:24:48Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-05T03:24:48Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "a75f968c8d07"
+  },
+  {
+   "at": "2026-12-05T03:24:51Z",
+   "branch": "pipeline-media/oa-20261205-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-05T03:25:55Z",
+   "event": "preview_ready",
+   "video_id": "P6o80X6RR00"
+  },
+  {
+   "at": "2026-12-05T03:26:00Z",
+   "event": "endscreen_pick",
+   "video_id": "FUYxlLfayqA"
+  },
+  {
+   "at": "2026-12-05T03:26:01Z",
+   "card_id": "card-194a9a77",
+   "event": "card",
+   "slot": "2026-12-06T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261205-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-05T03:25:55Z",
+  "privacy": "private",
+  "url": "https://youtu.be/P6o80X6RR00",
+  "version": 1,
+  "version_hash": "a75f968c8d07792bf347c48e60e8717c4a0ddfae293c8a207235b7590601340a",
+  "video_id": "P6o80X6RR00"
+ },
+ "production_day": "2026-12-05",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Operation IceBridge Alaska (University of Alaska Fairbanks, Chris Larsen, 11 summers): small single-engine planes fly low over glaciers; a laser bounces off the surface to map height, radar measures thickness; more than 150 flights in Alaska. Mendenhall Glacier next to Juneau, Alaska's capital: Landsat 1986-2024 shows about a mile of retreat and up to 2,000 ft of thinning; the Juneau Icefield lost 63 of 1,050 glaciers and 10% of its ice 2005-2019. Alaska glaciers lose roughly 75 billion tons of ice a year, adding to sea level rise; thickest ice measured about 4,900 ft in the Bagley Ice Valley.",
+  "id": "oa-icebridge-alaska-mendenhall",
+  "media": [
+   {
+    "credit": "NASA Goddard: Flying Alaska's Glaciers with Operation IceBridge (SVS 13660)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), visuals only, audio and music removed",
+    "url": "https://svs.gsfc.nasa.gov/13660"
+   },
+   {
+    "credit": "NASA Earth Observatory/SVS: The Retreat of Alaska's Mendenhall Glacier, Landsat (SVS 15030)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS), Landsat imagery",
+    "url": "https://svs.gsfc.nasa.gov/15030"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/15030",
+   "https://svs.gsfc.nasa.gov/13660",
+   "https://blogs.nasa.gov/earthexpeditions/"
+  ],
+  "source": "NASA SVS 15030 and 13660, NASA Earth Expeditions blog (IceBridge Alaska, 2020); vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Flew Small Planes Low Over Alaska's Melting Glaciers"
+ },
+ "updated_at": "2026-12-05T03:26:12Z",
+ "versions": [
+  {
+   "captions_sha256": "e2e1426736186513057d3588383f05eae4d2d54203f2d575539b933a663881ff",
+   "created_at": "2026-12-05T03:24:48Z",
+   "description": "NASA flew small planes low over Alaska's melting glaciers to measure how much ice is disappearing. Landsat shows Mendenhall Glacier, next to Juneau, pulled back about a mile from 1986 to 2024 and thinned by up to 2,000 feet in places, while Operation IceBridge Alaska used a laser and radar to measure glacier height and thickness.\n\nIn this episode:\n0:00 Flying low over Alaska's ice\n0:10 Mendenhall Glacier pulls back a mile\n0:25 The Juneau Icefield shrinks\n0:41 How the planes measure ice\n0:59 Eleven summers, 150+ flights\n1:09 75 billion tons a year\n\nSources:\n- NASA SVS 15030, The Retreat of Alaska's Mendenhall Glacier: https://svs.gsfc.nasa.gov/15030\n- NASA SVS 13660, Flying Alaska's Glaciers with Operation IceBridge: https://svs.gsfc.nasa.gov/13660\n- NASA Earth Expeditions blog, Operation IceBridge Alaska: https://blogs.nasa.gov/earthexpeditions/\n\nFootage: NASA Operation IceBridge Alaska film (SVS 13660), public domain, music removed. It shows Alaska glaciers in general, not specifically Mendenhall. Landsat images of Mendenhall: NASA/USGS (SVS 15030). NASA does not endorse this video. Graphics: Orbital Atlas illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#AlaskaGlaciers #MendenhallGlacier #NASA #ClimateChange #OrbitalAtlas",
+   "duration_s": 108.5,
+   "files": {
+    "captions": "/home/user/work/oa_mend/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_mend/out/cover_final.png",
+    "video": "/home/user/work/oa_mend/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "alaska glaciers melting",
+    "mendenhall glacier retreat",
+    "nasa operation icebridge alaska",
+    "Mendenhall Glacier",
+    "Juneau Icefield",
+    "Operation IceBridge",
+    "glacier retreat",
+    "Landsat",
+    "sea level rise",
+    "Alaska",
+    "NASA Earth",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "a3bb7318862470be0fcf0a8baae3cde79de53611a6b9dbe680ed875c09399457",
+   "title": "NASA Flew Small Planes Low Over Alaska's Melting Glaciers",
+   "version_hash": "a75f968c8d07792bf347c48e60e8717c4a0ddfae293c8a207235b7590601340a",
+   "video_sha256": "49067cd44010068955a45d036e2cd86dbd42b9b94c0aa155c0759f448a28fbc3"
+  }
+ ]
+}
