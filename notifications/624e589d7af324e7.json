@@ -1,0 +1,20 @@
+{
+ "key_id": "624e589d7af324e7",
+ "rid": "500fb36cb633",
+ "status": "sent",
+ "created_at": 1796702638,
+ "expires_at": 1797307438,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 77E3CEBB (NASA Launched a Rocket Into the Dark Holes of the Northern Lights, слот 09.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 09.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/77E3CEBB",
+  "link": "https://youtu.be/iHglKgRr6BA"
+ },
+ "sent_at": 1796702638,
+ "message_id": 42
+}
