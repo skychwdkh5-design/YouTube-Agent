@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "7a4e03d7142b4b7486c3248808705671",
+  "approved_at": "2026-12-08T17:39:39Z",
+  "card_code": "F9E72091",
+  "card_id": "card-f9e72091",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdXSuiRS9VbMwnYWzRcyV6fk",
+  "publish_at": "2026-12-09T01:00:00Z",
+  "release": "oa-20261208-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "7f28ee388839e7875c21b8efa66b95fb302ca102f50ea8ec2bb71ec8f2b5880e",
+  "video_id": "wYjQ-lpe-64",
+  "video_sha256": "0c5b16fb822cc7d5d4a7622891d539aa6195eafeaca32685e905684a9d9fafe4"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-08T04:24:55Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-f9e72091",
    "code": "F9E72091",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-08T17:39:39Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdXSuiRS9VbMwnYWzRcyV6fk",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-09T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdXSuiRS9VbMwnYWzRcyV6fk",
    "release": "oa-20261208-01",
    "shown_at": "2026-12-08T04:26:02Z",
    "slot": "2026-12-09T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "7f28ee388839e7875c21b8efa66b95fb302ca102f50ea8ec2bb71ec8f2b5880e",
    "video_id": "wYjQ-lpe-64"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-09T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "7a4e03d7142b4b7486c3248808705671",
+   "at": "2026-12-08T17:39:39Z",
+   "card_id": "card-f9e72091",
+   "event": "approved"
+  },
+  {
+   "approval_id": "7a4e03d7142b4b7486c3248808705671",
+   "at": "2026-12-08T17:39:47Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261208-01"
+  },
+  {
+   "at": "2026-12-08T17:40:27Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-09T01:00:00Z",
+   "video_id": "wYjQ-lpe-64"
   }
  ],
  "id": "oa-20261208-01",
@@ -115,9 +159,15 @@
   "video_id": "wYjQ-lpe-64"
  },
  "production_day": "2026-12-08",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-09T01:00:00Z",
+  "url": "https://youtu.be/wYjQ-lpe-64",
+  "verified_at": "2026-12-08T17:40:27Z",
+  "video_id": "wYjQ-lpe-64"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA Goddard-led GEODES team (Geophysical Exploration of the Dynamics and Evolution of the Solar System) uses Lava Beds National Monument (north slope of Medicine Lake volcano, highest concentration of lava tube caves in North America per USGS) as a lunar analog: mapped 3 lava tubes (Valentine, Hercules Leg, Golden Dome) for wall fractures in visible and thermal imagery; GPR over Skull and Valentine caves resolved ceilings, widths validated with lidar; 2024 active-source seismic experiment (University of Maryland) to image lava tubes.",
@@ -141,7 +191,7 @@
   "status": "candidate",
   "title": "NASA Is Exploring California's Lava Caves to Find Safe Caves on the Moon"
  },
- "updated_at": "2026-12-08T05:14:58Z",
+ "updated_at": "2026-12-08T17:40:27Z",
  "versions": [
   {
    "captions_sha256": "595fbe95cbaa22bed642e4b3d9cf8b655a8f0f4c47218b26f90ddf5dfbc42a10",
