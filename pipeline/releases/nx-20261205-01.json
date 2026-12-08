@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "57d68a48a7ec451a95f995e49011159f",
+  "approved_at": "2026-12-08T05:14:58Z",
+  "card_code": "77E3CEBB",
+  "card_id": "card-77e3cebb",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd81dLNd1Gik1sA22BRRyq8U",
+  "publish_at": "2026-12-09T01:00:00Z",
+  "release": "nx-20261205-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "3794a54b6e95f6b3fca02e1c1deeff0186feafb0e137ed71c2b14c9de06e3f26",
+  "video_id": "iHglKgRr6BA",
+  "video_sha256": "b9df3b7209bc5a824085345ac5670670a19a47ea08f6d095a1d324d4c783d5b7"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-05T03:24:48Z",
@@ -38,12 +56,20 @@
   {
    "card_id": "card-77e3cebb",
    "code": "77E3CEBB",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-08T05:14:58Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd81dLNd1Gik1sA22BRRyq8U",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-09T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd81dLNd1Gik1sA22BRRyq8U",
    "release": "nx-20261205-01",
    "shown_at": "2026-12-08T04:03:25Z",
    "slot": "2026-12-09T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "3794a54b6e95f6b3fca02e1c1deeff0186feafb0e137ed71c2b14c9de06e3f26",
    "video_id": "iHglKgRr6BA"
@@ -118,6 +144,24 @@
    "event": "card",
    "slot": "2026-12-09T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "57d68a48a7ec451a95f995e49011159f",
+   "at": "2026-12-08T05:14:58Z",
+   "card_id": "card-77e3cebb",
+   "event": "approved"
+  },
+  {
+   "approval_id": "57d68a48a7ec451a95f995e49011159f",
+   "at": "2026-12-08T05:14:59Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-08T05:16:33Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-09T01:00:00Z",
+   "video_id": "iHglKgRr6BA"
   }
  ],
  "id": "nx-20261205-01",
@@ -136,9 +180,15 @@
   "video_id": "iHglKgRr6BA"
  },
  "production_day": "2026-12-05",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-09T01:00:00Z",
+  "url": "https://youtu.be/iHglKgRr6BA",
+  "verified_at": "2026-12-08T05:16:33Z",
+  "video_id": "iHglKgRr6BA"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "BADASS (Black and Diffuse Aurora Science Surveyor), PI Marilia Samara, NASA Goddard: black auroras are dark patches and stripes inside an aurora, possibly where electrons go upward and escape to space, while the visible aurora is made by electrons streaming down. Instruments tested at Goddard (incl. vacuum chamber), sounding rocket ~15 min flight. 2025 attempt did not fly (no black aurora). Black Brant IX launched Feb 9 2026, 3:29 a.m. AKST, from Poker Flat Research Range near Fairbanks, peak ~224 mi (360 km), alongside GNEISS; all instruments performed as expected and returned high-quality data.",
@@ -171,7 +221,7 @@
   "status": "candidate",
   "title": "NASA Launched a Rocket Into the Dark Holes of the Northern Lights"
  },
- "updated_at": "2026-12-08T04:03:42Z",
+ "updated_at": "2026-12-08T05:16:33Z",
  "versions": [
   {
    "captions_sha256": "322187ce7d2c0479e2ba1f26ba4f4d288c85afda51da5a2007341a48008b8ecd",
