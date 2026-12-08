@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "a682bfbf7a8d45e0b85d2934cb857fd0",
+  "approved_at": "2026-12-05T04:35:05Z",
+  "card_code": "194A9A77",
+  "card_id": "card-194a9a77",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7yGSJd38WZfzrzMfA95Z64",
+  "publish_at": "2026-12-06T01:00:00Z",
+  "release": "oa-20261205-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a75f968c8d07792bf347c48e60e8717c4a0ddfae293c8a207235b7590601340a",
+  "video_id": "P6o80X6RR00",
+  "video_sha256": "49067cd44010068955a45d036e2cd86dbd42b9b94c0aa155c0759f448a28fbc3"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-05T03:24:48Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-194a9a77",
    "code": "194A9A77",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-05T04:35:05Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7yGSJd38WZfzrzMfA95Z64",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-06T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7yGSJd38WZfzrzMfA95Z64",
    "release": "oa-20261205-01",
    "shown_at": "2026-12-05T03:26:01Z",
    "slot": "2026-12-06T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a75f968c8d07792bf347c48e60e8717c4a0ddfae293c8a207235b7590601340a",
    "video_id": "P6o80X6RR00"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-06T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "a682bfbf7a8d45e0b85d2934cb857fd0",
+   "at": "2026-12-05T04:35:05Z",
+   "card_id": "card-194a9a77",
+   "event": "approved"
+  },
+  {
+   "approval_id": "a682bfbf7a8d45e0b85d2934cb857fd0",
+   "at": "2026-12-05T04:35:05Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261205-01"
+  },
+  {
+   "at": "2026-12-08T04:02:43Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-06T01:00:00Z",
+   "video_id": "P6o80X6RR00"
   }
  ],
  "id": "oa-20261205-01",
@@ -115,9 +159,15 @@
   "video_id": "P6o80X6RR00"
  },
  "production_day": "2026-12-05",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-06T01:00:00Z",
+  "url": "https://youtu.be/P6o80X6RR00",
+  "verified_at": "2026-12-08T04:02:43Z",
+  "video_id": "P6o80X6RR00"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Operation IceBridge Alaska (University of Alaska Fairbanks, Chris Larsen, 11 summers): small single-engine planes fly low over glaciers; a laser bounces off the surface to map height, radar measures thickness; more than 150 flights in Alaska. Mendenhall Glacier next to Juneau, Alaska's capital: Landsat 1986-2024 shows about a mile of retreat and up to 2,000 ft of thinning; the Juneau Icefield lost 63 of 1,050 glaciers and 10% of its ice 2005-2019. Alaska glaciers lose roughly 75 billion tons of ice a year, adding to sea level rise; thickest ice measured about 4,900 ft in the Bagley Ice Valley.",
@@ -145,7 +195,7 @@
   "status": "candidate",
   "title": "NASA Flew Small Planes Low Over Alaska's Melting Glaciers"
  },
- "updated_at": "2026-12-05T03:26:12Z",
+ "updated_at": "2026-12-08T04:02:43Z",
  "versions": [
   {
    "captions_sha256": "e2e1426736186513057d3588383f05eae4d2d54203f2d575539b933a663881ff",
