@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "cea109f56fc1406493dfc5a86c6814c9",
+  "approved_at": "2026-12-09T03:40:29Z",
+  "card_code": "D2FE0635",
+  "card_id": "card-d2fe0635",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5PsZMQggiVbvDdwyynkY5N",
+  "publish_at": "2026-12-10T01:00:00Z",
+  "release": "nx-20261209-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "f21a6b42603045257497d417785cc71d764ecebe71d9f580aba04b0f8550cabf",
+  "video_id": "glCILx48eis",
+  "video_sha256": "b0bb2f6d42824adc4d55c9ab9c418f2b565380a6c6e64859cf12f6a15e40c61c"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-09T02:58:14Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-d2fe0635",
    "code": "D2FE0635",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-09T03:40:29Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5PsZMQggiVbvDdwyynkY5N",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-10T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5PsZMQggiVbvDdwyynkY5N",
    "release": "nx-20261209-01",
    "shown_at": "2026-12-09T03:02:41Z",
    "slot": "2026-12-10T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "f21a6b42603045257497d417785cc71d764ecebe71d9f580aba04b0f8550cabf",
    "video_id": "glCILx48eis"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-10T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "cea109f56fc1406493dfc5a86c6814c9",
+   "at": "2026-12-09T03:40:29Z",
+   "card_id": "card-d2fe0635",
+   "event": "approved"
+  },
+  {
+   "approval_id": "cea109f56fc1406493dfc5a86c6814c9",
+   "at": "2026-12-09T03:40:30Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-09T03:42:18Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-10T01:00:00Z",
+   "video_id": "glCILx48eis"
   }
  ],
  "id": "nx-20261209-01",
@@ -115,9 +159,15 @@
   "video_id": "glCILx48eis"
  },
  "production_day": "2026-12-09",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-10T01:00:00Z",
+  "url": "https://youtu.be/glCILx48eis",
+  "verified_at": "2026-12-09T03:42:18Z",
+  "video_id": "glCILx48eis"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "TRACERS (Tandem Reconnection and Cusp Electrodynamics Reconnaissance Satellites): twin spacecraft through the polar cusps (funnel-shaped openings) to study magnetic reconnection (auroras, communications, power grids); led by University of Iowa; former PI Craig Kletzing died 2023, two guitar picks flown; TVAC at Millennium Space Systems; fly less than two minutes apart; ~3,000 measurements first year; launched July 23 2025 from Vandenberg; Dec 2025: SV1 battery not functioning properly, needs sunlight, science retargeted from northern to southern cusp; both collecting tandem measurements.",
@@ -153,7 +203,7 @@
   "status": "candidate",
   "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield"
  },
- "updated_at": "2026-12-09T03:02:57Z",
+ "updated_at": "2026-12-09T03:42:18Z",
  "versions": [
   {
    "captions_sha256": "5c6dd3bd4a03f94345b92f57a32b78c166d7cbc03d8622ac341b5185f0901df5",
