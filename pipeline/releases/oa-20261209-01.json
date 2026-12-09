@@ -1,0 +1,66 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-09T02:53:53Z",
+   "script": "/home/user/work/oa_wallops/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-09T02:53:53Z",
+   "voice": "/home/user/work/oa_wallops/voice/narration.voice.json",
+   "voice_sha256": "9c75da35d3cdd4fa4df6fee7bd69ac36cc26fb95730b68d68a19627b2f428ba5"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-12-09T02:53:33Z",
+ "events": [
+  {
+   "at": "2026-12-09T02:53:33Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-09"
+  },
+  {
+   "at": "2026-12-09T02:53:53Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-09T02:53:53Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "oa-20261209-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-09",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Wallops Island (Virginia barrier island) hosts NASA, U.S. Navy and Virginia Spaceport Authority (MARS) assets; NASA shoreline program: 2010 SRIPP PEIS 50-year plan (seawall extension, ~3.2 million cubic yards of sand from Unnamed Shoal A); 2012 first renourishment, then Superstorm Sandy damaged it; 2019 SERP EA ~1.1 million cubic yards from north Wallops beach + offshore breakwaters; Final EA Sept 8 2026 for next 7 years: sand along 15,000 ft of beach, up to 6 breakwaters, seawall repair/extension; pre-2010 seawall had little or no protective beach, storm waves broke directly on the rocks.",
+  "id": "oa-wallops-island-shoreline",
+  "media": [
+   {
+    "credit": "NASA: Wallops Flight Facility B-roll (SVS 14832)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll)",
+    "url": "https://svs.gsfc.nasa.gov/14832"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/goddard/memd/nepa/shoreline",
+   "https://svs.gsfc.nasa.gov/14832",
+   "https://www.boem.gov/Press11262013/"
+  ],
+  "source": "NASA Wallops shoreline (NEPA) page, SRIPP EIS, BOEM 2013 release, SVS 14832; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Launches Rockets From an Island the Ocean Is Washing Away"
+ },
+ "updated_at": "2026-12-09T02:53:53Z",
+ "versions": []
+}

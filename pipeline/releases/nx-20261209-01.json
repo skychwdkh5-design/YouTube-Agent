@@ -1,0 +1,189 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-09T02:58:14Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-09T02:58:14Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-09T02:45:41Z",
+   "script": "/home/user/work/nx_tracers/script.md"
+  },
+  "voiced": {
+   "at": "2026-12-09T02:45:41Z",
+   "voice": "/home/user/work/nx_tracers/voice/narration.voice.json",
+   "voice_sha256": "0b247c33b3960179161831651a423f49aea1d81aeb1d1076998e5e8ae7da0edc"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-d2fe0635",
+   "code": "D2FE0635",
+   "expires_at": "2026-12-10T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5PsZMQggiVbvDdwyynkY5N",
+   "release": "nx-20261209-01",
+   "shown_at": "2026-12-09T03:02:41Z",
+   "slot": "2026-12-10T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "f21a6b42603045257497d417785cc71d764ecebe71d9f580aba04b0f8550cabf",
+   "video_id": "glCILx48eis"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-09T02:45:30Z",
+ "endscreen": {
+  "title": "NASA Drove a Space Telescope Through Baltimore at 2 MPH",
+  "video_id": "-j32j-dedFw",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-09T02:45:30Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-09"
+  },
+  {
+   "at": "2026-12-09T02:45:41Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-09T02:45:41Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-09T02:58:14Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-09T02:58:14Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-09T02:58:14Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "f21a6b426030"
+  },
+  {
+   "at": "2026-12-09T02:58:17Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261209-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-09T03:02:33Z",
+   "event": "preview_ready",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2026-12-09T03:02:37Z",
+   "event": "endscreen_pick",
+   "video_id": "-j32j-dedFw"
+  },
+  {
+   "at": "2026-12-09T03:02:41Z",
+   "card_id": "card-d2fe0635",
+   "event": "card",
+   "slot": "2026-12-10T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261209-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-09T03:02:33Z",
+  "privacy": "private",
+  "url": "https://youtu.be/glCILx48eis",
+  "version": 1,
+  "version_hash": "f21a6b42603045257497d417785cc71d764ecebe71d9f580aba04b0f8550cabf",
+  "video_id": "glCILx48eis"
+ },
+ "production_day": "2026-12-09",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "TRACERS (Tandem Reconnection and Cusp Electrodynamics Reconnaissance Satellites): twin spacecraft through the polar cusps (funnel-shaped openings) to study magnetic reconnection (auroras, communications, power grids); led by University of Iowa; former PI Craig Kletzing died 2023, two guitar picks flown; TVAC at Millennium Space Systems; fly less than two minutes apart; ~3,000 measurements first year; launched July 23 2025 from Vandenberg; Dec 2025: SV1 battery not functioning properly, needs sunlight, science retargeted from northern to southern cusp; both collecting tandem measurements.",
+  "id": "nx-tracers-cusp-twins",
+  "media": [
+   {
+    "credit": "NASA: TRACERS Thermal Vacuum Testing at Millennium Space Systems (SVS 14829)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll)",
+    "url": "https://svs.gsfc.nasa.gov/14829"
+   },
+   {
+    "credit": "NASA: TRACERS Instrument Development & Testing at the University of Iowa (SVS 14827)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll)",
+    "url": "https://svs.gsfc.nasa.gov/14827"
+   },
+   {
+    "credit": "NASA: TRACERS Spacecraft Beauty Passes, University of Iowa (SVS 14805)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS B-roll)",
+    "url": "https://svs.gsfc.nasa.gov/14805"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/14862",
+   "https://svs.gsfc.nasa.gov/5555",
+   "https://science.nasa.gov/blogs/tracers/2025/12/12/nasas-tracers-spacecraft-begin-preliminary-science-data-collection/",
+   "https://svs.gsfc.nasa.gov/14876",
+   "https://www.swri.org/press-release/tracers-phase-b-heliophysics-magnetic-fields-aci"
+  ],
+  "source": "NASA SVS 14862 script, 5555, 14876 caption, NASA TRACERS blog Dec 12 2025, SwRI; launch broadcast footage NOT used (SpaceX); vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield"
+ },
+ "updated_at": "2026-12-09T03:02:57Z",
+ "versions": [
+  {
+   "captions_sha256": "5c6dd3bd4a03f94345b92f57a32b78c166d7cbc03d8622ac341b5185f0901df5",
+   "created_at": "2026-12-09T02:58:14Z",
+   "description": "NASA sent twin satellites through the holes in Earth's magnetic shield, the polar cusps, to study magnetic reconnection. TRACERS launched on July 23, 2025, from Vandenberg, but Space Vehicle 1's battery stopped working properly, so NASA moved the science to the southern cusp, where both twins collect tandem measurements.\n\nIn this episode:\n0:00 Two satellites, one battery problem\n0:12 The holes in Earth's shield\n0:22 Magnetic reconnection\n0:32 Built in Iowa\n0:48 Thermal vacuum test\n0:58 Why fly two\n1:08 Launch\n1:18 Plan B in orbit\n\nSources:\n- NASA SVS 14862, NASA's TRACERS Studies Magnetic Explosions Above Earth: https://svs.gsfc.nasa.gov/14862\n- NASA SVS 5555, TRACERS through Earth's Polar Cusps: https://svs.gsfc.nasa.gov/5555\n- NASA TRACERS blog, Dec. 12, 2025: https://science.nasa.gov/blogs/tracers/2025/12/12/nasas-tracers-spacecraft-begin-preliminary-science-data-collection/\n- NASA SVS 14876 (launch details): https://svs.gsfc.nasa.gov/14876\n- NASA SVS 14829, 14827, 14805 (testing B-roll and animation): https://svs.gsfc.nasa.gov/14829\n\nFootage: NASA B-roll of the TRACERS spacecraft and instruments at Millennium Space Systems and the University of Iowa, public domain; the orbit shot is a NASA animation. No launch footage is used. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#TRACERS #NASA #SpaceWeather #MagneticField #NEXORA",
+   "duration_s": 115.5,
+   "files": {
+    "captions": "/home/user/work/nx_tracers/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_tracers/out/cover_final.png",
+    "video": "/home/user/work/nx_tracers/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa tracers mission",
+    "holes in earth's magnetic field",
+    "polar cusp magnetic reconnection",
+    "TRACERS",
+    "magnetic reconnection",
+    "polar cusp",
+    "space weather",
+    "Earth's magnetic field",
+    "University of Iowa",
+    "NASA Heliophysics",
+    "aurora",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "02523da185eb20b6f1aee9873a9526babae6b754108bd5a67ca4a85a542742bd",
+   "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield",
+   "version_hash": "f21a6b42603045257497d417785cc71d764ecebe71d9f580aba04b0f8550cabf",
+   "video_sha256": "b0bb2f6d42824adc4d55c9ab9c418f2b565380a6c6e64859cf12f6a15e40c61c"
+  }
+ ]
+}
