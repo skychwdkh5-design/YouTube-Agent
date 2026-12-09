@@ -1,0 +1,20 @@
+{
+ "key_id": "a7fde284bf4095c0",
+ "rid": "f748f5f57ad1",
+ "status": "sent",
+ "created_at": 1796785391,
+ "expires_at": 1797390191,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке D2FE0635 (NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield, слот 10.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 10.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/D2FE0635",
+  "link": "https://youtu.be/glCILx48eis"
+ },
+ "sent_at": 1796785391,
+ "message_id": 44
+}
