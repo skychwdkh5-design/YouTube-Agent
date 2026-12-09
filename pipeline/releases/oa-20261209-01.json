@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-09T03:06:24Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-09T03:06:24Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-09T02:53:53Z",
    "script": "/home/user/work/oa_wallops/script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-6c306f3e",
+   "code": "6C306F3E",
+   "expires_at": "2026-12-10T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKJWRsxAWbh2NXbd2m63krM",
+   "release": "oa-20261209-01",
+   "shown_at": "2026-12-09T03:07:12Z",
+   "slot": "2026-12-10T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "258fc6f14d6a77f6fe8d51fa9cad59f011c0bc0940b514630a327bcaff852135",
+   "video_id": "bKatbxPLG0w"
+  }
+ ],
  "channel": "oa",
  "created_at": "2026-12-09T02:53:33Z",
+ "endscreen": {
+  "title": "Louisiana Lost Land the Size of Rhode Island. One Corner Is Growing.",
+  "video_id": "QiAmU1QWeok",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-09T02:53:33Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-09T02:53:53Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-09T03:06:24Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-09T03:06:24Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-09T03:06:24Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "258fc6f14d6a"
+  },
+  {
+   "at": "2026-12-09T03:06:25Z",
+   "branch": "pipeline-media/oa-20261209-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-09T03:07:11Z",
+   "event": "preview_ready",
+   "video_id": "bKatbxPLG0w"
+  },
+  {
+   "at": "2026-12-09T03:07:12Z",
+   "event": "endscreen_pick",
+   "video_id": "QiAmU1QWeok"
+  },
+  {
+   "at": "2026-12-09T03:07:12Z",
+   "card_id": "card-6c306f3e",
+   "event": "card",
+   "slot": "2026-12-10T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261209-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-09T03:07:11Z",
+  "privacy": "private",
+  "url": "https://youtu.be/bKatbxPLG0w",
+  "version": 1,
+  "version_hash": "258fc6f14d6a77f6fe8d51fa9cad59f011c0bc0940b514630a327bcaff852135",
+  "video_id": "bKatbxPLG0w"
+ },
  "production_day": "2026-12-09",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Wallops Island (Virginia barrier island) hosts NASA, U.S. Navy and Virginia Spaceport Authority (MARS) assets; NASA shoreline program: 2010 SRIPP PEIS 50-year plan (seawall extension, ~3.2 million cubic yards of sand from Unnamed Shoal A); 2012 first renourishment, then Superstorm Sandy damaged it; 2019 SERP EA ~1.1 million cubic yards from north Wallops beach + offshore breakwaters; Final EA Sept 8 2026 for next 7 years: sand along 15,000 ft of beach, up to 6 breakwaters, seawall repair/extension; pre-2010 seawall had little or no protective beach, storm waves broke directly on the rocks.",
@@ -61,6 +139,38 @@
   "status": "candidate",
   "title": "NASA Launches Rockets From an Island the Ocean Is Washing Away"
  },
- "updated_at": "2026-12-09T02:53:53Z",
- "versions": []
+ "updated_at": "2026-12-09T03:07:28Z",
+ "versions": [
+  {
+   "captions_sha256": "6c0d714fc09e287194615e768d0e8c469c2ea84c9379f06a0294a4f351d2b1dc",
+   "created_at": "2026-12-09T03:06:24Z",
+   "description": "Wallops Island erosion is a real problem for NASA: the Wallops Flight Facility launches rockets from a barrier island on the coast of Virginia, and the Atlantic keeps carrying its beach away. NASA approved a 50-year plan in 2010 to extend the seawall and pump in about 3.2 million cubic yards of sand, rebuilt the beach after Superstorm Sandy, added breakwaters in 2019, and in September 2026 finalized a new seven-year plan for 15,000 feet of beach.\n\nIn this episode:\n0:00 Rockets on a barrier island\n0:18 Why the island moves\n0:31 NASA's 50-year plan\n0:42 Sandy and the second rebuild\n1:00 The 2026 plan\n1:12 A rebuild that never stops\n\nSources:\n- NASA Wallops, Shoreline Enhancement and Restoration Project: https://www.nasa.gov/wallops/shoreline-enhancement-and-restoration-project/\n- NASA Goddard SVS 14832 (Wallops Flight Facility B-roll): https://svs.gsfc.nasa.gov/14832\n\nFootage: NASA B-roll of Wallops Flight Facility, public domain; no audio used. NASA does not endorse this video. Graphics: Orbital Atlas illustrations; maps and layouts are illustrative.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#WallopsIsland #NASA #CoastalErosion #Virginia #OrbitalAtlas",
+   "duration_s": 100.8,
+   "files": {
+    "captions": "/home/user/work/oa_wallops/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_wallops/out/cover_final.png",
+    "video": "/home/user/work/oa_wallops/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "wallops island erosion",
+    "nasa wallops island",
+    "barrier island erosion",
+    "Wallops Flight Facility",
+    "NASA Wallops",
+    "coastal erosion",
+    "beach renourishment",
+    "seawall",
+    "breakwaters",
+    "Superstorm Sandy",
+    "Virginia Spaceport",
+    "rocket launch site",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "fc02deff94b782d671d9343795d2a61ece16a41c98a4bf95a76df2841512c154",
+   "title": "NASA Launches Rockets From an Island the Ocean Is Washing Away",
+   "version_hash": "258fc6f14d6a77f6fe8d51fa9cad59f011c0bc0940b514630a327bcaff852135",
+   "video_sha256": "1d5eb53679f26d261c2919db72cff821dc0a5eeaf3efd2654175d0681d2fbd1a"
+  }
+ ]
 }
