@@ -1,0 +1,90 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-10T02:57:38Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-10T02:57:42Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "a06b10e3931eb5b5c6c7bd589124ff3b4606cebd31ca3faca07c0dc22a3e1c7d"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-10T02:57:32Z",
+ "events": [
+  {
+   "at": "2026-12-10T02:57:32Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-10"
+  },
+  {
+   "at": "2026-12-10T02:57:38Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-10T02:57:42Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261210-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-10",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "NASA PUNCH: four suitcase-sized satellites in polar LEO near the terminator, one camera each, a single virtual instrument with 90-degree field of view; launched March 11, 2025. Before PUNCH, CMEs only seen over one-fifth of the Sun-Earth distance; PUNCH tracks nearly to Earth with an image every four minutes. Test on the May 31, 2025 CME: 12 h after launch from the Sun the model predicted arrival 8 h later, accurate to within half an hour, 10x better than current methods (5-hour window). DeForest quote: steam engine to modern internal combustion engine. Footage: SVS 14765 assembly/testing, KSC footage of arrival at Vandenberg SFB, lift to work stand, solar array deployment test (Jan 2025). Launch footage NOT used (SpaceX).",
+  "id": "nx-punch-cme-forecast",
+  "media": [
+   {
+    "credit": "NASA: PUNCH assembly and testing (SVS 14765)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14765"
+   },
+   {
+    "credit": "NASA/KSC: PUNCH arrival at Vandenberg SFB (SVS 14767)",
+    "kind": "video",
+    "licence": "NASA public domain (KSC)",
+    "url": "https://svs.gsfc.nasa.gov/14767"
+   },
+   {
+    "credit": "NASA/KSC: PUNCH test operations at Vandenberg SFB (SVS 14770)",
+    "kind": "video",
+    "licence": "NASA public domain (KSC)",
+    "url": "https://svs.gsfc.nasa.gov/14770"
+   },
+   {
+    "credit": "NASA/KSC: PUNCH solar array deployment test (SVS 14768)",
+    "kind": "video",
+    "licence": "NASA public domain (KSC)",
+    "url": "https://svs.gsfc.nasa.gov/14768"
+   },
+   {
+    "credit": "NASA/PUNCH/SwRI: CME images (SVS 31381)",
+    "kind": "video",
+    "licence": "NASA/PUNCH/SwRI imagery, NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/31381"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/",
+   "https://science.nasa.gov/mission/punch/",
+   "https://svs.gsfc.nasa.gov/14765"
+  ],
+  "source": "NASA Science article Aug 4 2026, PUNCH mission page, SVS pages; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes"
+ },
+ "updated_at": "2026-12-10T02:57:42Z",
+ "versions": []
+}

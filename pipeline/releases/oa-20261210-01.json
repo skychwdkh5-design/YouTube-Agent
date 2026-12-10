@@ -1,0 +1,175 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-10T03:29:14Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-10T03:29:14Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-10T02:50:41Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-10T02:50:49Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "5c165ff61b61ed0478446f900a92c979e7ffd8a4cc4521086883312c9c2b7424"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-63570bf2",
+   "code": "63570BF2",
+   "expires_at": "2026-12-11T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKfNYjSHEwVCk1xSJd3Bkbt",
+   "release": "oa-20261210-01",
+   "shown_at": "2026-12-10T03:29:57Z",
+   "slot": "2026-12-11T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
+   "video_id": "GZ54IB6StM4"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-10T02:50:38Z",
+ "endscreen": {
+  "title": "Earth's Biggest Forest Is Moving North. Satellites Caught It.",
+  "video_id": "W8Qa6fM6y6I",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-10T02:50:38Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-10"
+  },
+  {
+   "at": "2026-12-10T02:50:41Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-10T02:50:49Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-10T03:29:14Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-10T03:29:14Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-10T03:29:15Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "5ed3e2633cf7"
+  },
+  {
+   "at": "2026-12-10T03:29:15Z",
+   "branch": "pipeline-media/oa-20261210-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-10T03:29:57Z",
+   "event": "preview_ready",
+   "video_id": "GZ54IB6StM4"
+  },
+  {
+   "at": "2026-12-10T03:29:57Z",
+   "event": "endscreen_pick",
+   "video_id": "W8Qa6fM6y6I"
+  },
+  {
+   "at": "2026-12-10T03:29:57Z",
+   "card_id": "card-63570bf2",
+   "event": "card",
+   "slot": "2026-12-11T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261210-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-10T03:29:57Z",
+  "privacy": "private",
+  "url": "https://youtu.be/GZ54IB6StM4",
+  "version": 1,
+  "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
+  "video_id": "GZ54IB6StM4"
+ },
+ "production_day": "2026-12-10",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA Endurance suborbital rocket from Ny-Alesund, Svalbard (Norwegian archipelago a few hundred miles from the North Pole, northernmost rocket range in the world; only range where you can fly through the polar wind). Polar wind seen by spacecraft since late 1960s: cold particles at supersonic speeds escaping above the poles. Ambipolar electric field hypothesised 60+ years ago; electrons light, ions >=1,836 times heavier; field starts ~150 mi (250 km). Team began inventing instrument in 2016; named after Shackleton's ship. Launch May 11 2022, apogee 477.23 mi (768.03 km), splashdown 19 min later in Greenland Sea; 0.55 V change across 322-mile altitude range, 'about as strong as a watch battery'. Nature paper Aug 28 2024. SVS calls it Earth's third global energy field.",
+  "id": "oa-endurance-svalbard-ambipolar",
+  "media": [
+   {
+    "credit": "NASA Goddard: Discovering Earth's Third Global Energy Field (SVS 14628)",
+    "kind": "video",
+    "licence": "NASA public domain (SVS produced video; visuals only, no audio)",
+    "url": "https://svs.gsfc.nasa.gov/14628"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasa-discovers-long-sought-global-electric-field-on-earth/",
+   "https://svs.gsfc.nasa.gov/14628"
+  ],
+  "source": "NASA Science article Aug 28 2024 + SVS 14628; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Launched a Rocket From the Arctic and Found Earth's Hidden Electric Field"
+ },
+ "updated_at": "2026-12-10T03:30:17Z",
+ "versions": [
+  {
+   "captions_sha256": "553a803e0f5ec9def26c5961fe1059ef894bafe5dec8c5744e7f76ef350d99b5",
+   "created_at": "2026-12-10T03:29:15Z",
+   "description": "Earth's ambipolar electric field was predicted more than 60 years ago and never measured, until NASA's Endurance rocket flew through the polar wind from Svalbard, Norway, home of the northernmost rocket range in the world. On May 11, 2022, Endurance climbed to 477 miles and measured a change of just 0.55 volts, about a watch battery, which is enough to explain why particles stream out of our atmosphere above the poles.\n\nIn this episode:\n0:00 A rocket from the top of the world\n0:12 The polar wind\n0:27 A field no one could measure\n0:43 Building Endurance\n0:59 Launch and the result\n1:17 Earth's third global energy field\n\nSources:\n- NASA Science, \"NASA Discovers a Long-Sought Global Electric Field on Earth\" (Aug. 28, 2024): https://science.nasa.gov/science-research/heliophysics/nasa-discovers-long-sought-global-electric-field-on-earth/\n- NASA Goddard SVS 14628, Discovering Earth's Third Global Energy Field: https://svs.gsfc.nasa.gov/14628\n- Collinson et al., Nature (2024)\n\nFootage: NASA Endurance mission footage from SVS 14628, public domain; visuals only, no original audio. NASA does not endorse this video. Map: Natural Earth via world-atlas. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#AmbipolarField #NASA #Svalbard #Arctic #OrbitalAtlas",
+   "duration_s": 109.0,
+   "files": {
+    "captions": "/home/user/work/oa_endurance/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_endurance/out/cover_final.png",
+    "video": "/home/user/work/oa_endurance/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "earth ambipolar electric field",
+    "nasa endurance rocket svalbard",
+    "polar wind earth",
+    "ambipolar electric field",
+    "Endurance rocket",
+    "Svalbard",
+    "Ny-Alesund",
+    "northernmost rocket range",
+    "polar wind",
+    "ionosphere",
+    "sounding rocket",
+    "NASA heliophysics",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "3f635829458eb63f126903166486716611960cd907bcc703365cb03b3095b3f7",
+   "title": "NASA Launched a Rocket From the Arctic and Found Earth's Hidden Electric Field",
+   "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
+   "video_sha256": "cafda9256972a66e32944b09746d4b55cdfacc90bfc91f2bf67439ebbe703a6e"
+  }
+ ]
+}
