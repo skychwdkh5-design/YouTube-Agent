@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-10T03:35:47Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-10T03:35:47Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-10T02:57:38Z",
    "script": "script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-505a2260",
+   "code": "505A2260",
+   "expires_at": "2026-12-11T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7FQVcpantF5HTnYq7oyBHV",
+   "release": "nx-20261210-01",
+   "shown_at": "2026-12-10T03:38:08Z",
+   "slot": "2026-12-11T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
+   "video_id": "5y20ZABrbPk"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-10T02:57:32Z",
+ "endscreen": {
+  "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield",
+  "video_id": "glCILx48eis",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-10T02:57:32Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-10T02:57:42Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-10T03:35:47Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-10T03:35:47Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-10T03:35:47Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "02ef08edfa50"
+  },
+  {
+   "at": "2026-12-10T03:35:48Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261210-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-10T03:38:04Z",
+   "event": "preview_ready",
+   "video_id": "5y20ZABrbPk"
+  },
+  {
+   "at": "2026-12-10T03:38:08Z",
+   "event": "endscreen_pick",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2026-12-10T03:38:08Z",
+   "card_id": "card-505a2260",
+   "event": "card",
+   "slot": "2026-12-11T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261210-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-10T03:38:04Z",
+  "privacy": "private",
+  "url": "https://youtu.be/5y20ZABrbPk",
+  "version": 1,
+  "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
+  "video_id": "5y20ZABrbPk"
+ },
  "production_day": "2026-12-10",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "NASA PUNCH: four suitcase-sized satellites in polar LEO near the terminator, one camera each, a single virtual instrument with 90-degree field of view; launched March 11, 2025. Before PUNCH, CMEs only seen over one-fifth of the Sun-Earth distance; PUNCH tracks nearly to Earth with an image every four minutes. Test on the May 31, 2025 CME: 12 h after launch from the Sun the model predicted arrival 8 h later, accurate to within half an hour, 10x better than current methods (5-hour window). DeForest quote: steam engine to modern internal combustion engine. Footage: SVS 14765 assembly/testing, KSC footage of arrival at Vandenberg SFB, lift to work stand, solar array deployment test (Jan 2025). Launch footage NOT used (SpaceX).",
@@ -85,6 +163,36 @@
   "status": "candidate",
   "title": "NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes"
  },
- "updated_at": "2026-12-10T02:57:42Z",
- "versions": []
+ "updated_at": "2026-12-10T03:38:25Z",
+ "versions": [
+  {
+   "captions_sha256": "25f9f422077d883ce45dd8857eb95799029107f668a4ff7984bff5000e7ae1e9",
+   "created_at": "2026-12-10T03:35:47Z",
+   "description": "NASA's PUNCH mission uses four suitcase-sized satellites to predict solar storms: in a first test on the May 31, 2025 coronal mass ejection, a model fed with PUNCH images predicted the storm's near-Earth arrival eight hours ahead, accurate to within 30 minutes, about ten times better than the 5-hour window of current methods.\n\nIn this episode:\n0:00 Four suitcase-sized satellites\n0:14 Solar storms\n0:24 The blind spot\n0:34 How PUNCH sees\n0:48 The test\n0:58 Thirty minutes\n\nSources:\n- NASA, \"NASA's PUNCH Sharpens Solar Storm Forecasting in First Test\" (Aug. 4, 2026): https://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/\n- NASA PUNCH mission page: https://science.nasa.gov/mission/punch/\n- NASA SVS 31381, PUNCH images of eruptions from the Sun: https://svs.gsfc.nasa.gov/31381\n- NASA SVS 14765, 14767, 14768, 14770 (PUNCH assembly, arrival and testing B-roll): https://svs.gsfc.nasa.gov/14765\n\nFootage: NASA and NASA Kennedy B-roll of the real PUNCH spacecraft, public domain; no launch footage is used. The CME images are real PUNCH data from Oct.-Nov. 2025, not the May 31 storm. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#PUNCH #NASA #SpaceWeather #SolarStorm #NEXORA",
+   "duration_s": 94.9,
+   "files": {
+    "captions": "/home/user/work/nx_punch/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_punch/out/cover_final.png",
+    "video": "/home/user/work/nx_punch/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa punch mission",
+    "solar storm forecast",
+    "coronal mass ejection prediction",
+    "PUNCH",
+    "coronal mass ejection",
+    "space weather",
+    "solar wind",
+    "Southwest Research Institute",
+    "Vandenberg",
+    "NASA Heliophysics",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "22bdb239258f78bd540872896109c59237b2047d457e4e00efbb47def09ec02f",
+   "title": "NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes",
+   "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
+   "video_sha256": "82483356fdd9544f0870a0c60badf1c7a64172d9d9e4b1bafb7256a323449be1"
+  }
+ ]
 }
