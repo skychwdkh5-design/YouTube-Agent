@@ -29,6 +29,20 @@
    "release": "oa-20261210-01",
    "shown_at": "2026-12-10T03:29:57Z",
    "slot": "2026-12-11T01:00:00Z",
+   "status": "void",
+   "version": 1,
+   "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
+   "video_id": "GZ54IB6StM4",
+   "void_reason": "superseded by a newer card"
+  },
+  {
+   "card_id": "card-09a1ea9b",
+   "code": "09A1EA9B",
+   "expires_at": "2026-12-12T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGWnpRCdJP7wTVD6Pqininy",
+   "release": "oa-20261210-01",
+   "shown_at": "2026-12-11T02:42:18Z",
+   "slot": "2026-12-12T01:00:00Z",
    "status": "open",
    "version": 1,
    "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
@@ -97,6 +111,13 @@
    "event": "card",
    "slot": "2026-12-11T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-11T02:42:18Z",
+   "card_id": "card-09a1ea9b",
+   "event": "card",
+   "slot": "2026-12-12T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261210-01",
@@ -138,7 +159,7 @@
   "status": "candidate",
   "title": "NASA Launched a Rocket From the Arctic and Found Earth's Hidden Electric Field"
  },
- "updated_at": "2026-12-10T03:30:17Z",
+ "updated_at": "2026-12-11T02:42:45Z",
  "versions": [
   {
    "captions_sha256": "553a803e0f5ec9def26c5961fe1059ef894bafe5dec8c5744e7f76ef350d99b5",

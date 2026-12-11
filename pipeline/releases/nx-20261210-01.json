@@ -29,6 +29,20 @@
    "release": "nx-20261210-01",
    "shown_at": "2026-12-10T03:38:08Z",
    "slot": "2026-12-11T01:00:00Z",
+   "status": "void",
+   "version": 1,
+   "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
+   "video_id": "5y20ZABrbPk",
+   "void_reason": "superseded by a newer card"
+  },
+  {
+   "card_id": "card-38380761",
+   "code": "38380761",
+   "expires_at": "2026-12-12T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdWsjWx6rnR3YJk8aPxzx5jM",
+   "release": "nx-20261210-01",
+   "shown_at": "2026-12-11T02:42:18Z",
+   "slot": "2026-12-12T01:00:00Z",
    "status": "open",
    "version": 1,
    "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
@@ -97,6 +111,13 @@
    "event": "card",
    "slot": "2026-12-11T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-11T02:42:18Z",
+   "card_id": "card-38380761",
+   "event": "card",
+   "slot": "2026-12-12T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261210-01",
@@ -163,7 +184,7 @@
   "status": "candidate",
   "title": "NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes"
  },
- "updated_at": "2026-12-10T03:38:25Z",
+ "updated_at": "2026-12-11T02:42:45Z",
  "versions": [
   {
    "captions_sha256": "25f9f422077d883ce45dd8857eb95799029107f668a4ff7984bff5000e7ae1e9",
