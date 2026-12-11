@@ -1,0 +1,20 @@
+{
+ "key_id": "0fa201c22c0966a4",
+ "rid": "0c6d5ba340e5",
+ "status": "sent",
+ "created_at": 1796956982,
+ "expires_at": 1797561782,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 38380761 (NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes, слот 12.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 12.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/38380761",
+  "link": "https://youtu.be/5y20ZABrbPk"
+ },
+ "sent_at": 1796956982,
+ "message_id": 51
+}
