@@ -1,0 +1,20 @@
+{
+ "key_id": "d528997c5cd63878",
+ "rid": "fb7df3ea6ee0",
+ "status": "sent",
+ "created_at": 1796956979,
+ "expires_at": 1797561779,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 09A1EA9B (NASA Launched a Rocket From the Arctic and Found Earth's Hidden Electric Field, слот 12.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 12.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/09A1EA9B",
+  "link": "https://youtu.be/GZ54IB6StM4"
+ },
+ "sent_at": 1796956979,
+ "message_id": 50
+}
