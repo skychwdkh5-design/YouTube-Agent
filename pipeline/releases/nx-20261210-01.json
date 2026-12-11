@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "29ebf880b4554e7aa94c0fd46e872991",
+  "approved_at": "2026-12-11T04:22:10Z",
+  "card_code": "38380761",
+  "card_id": "card-38380761",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdWsjWx6rnR3YJk8aPxzx5jM",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "release": "nx-20261210-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
+  "video_id": "5y20ZABrbPk",
+  "video_sha256": "82483356fdd9544f0870a0c60badf1c7a64172d9d9e4b1bafb7256a323449be1"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-10T03:35:47Z",
@@ -38,12 +56,20 @@
   {
    "card_id": "card-38380761",
    "code": "38380761",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-11T04:22:10Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdWsjWx6rnR3YJk8aPxzx5jM",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-12T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdWsjWx6rnR3YJk8aPxzx5jM",
    "release": "nx-20261210-01",
    "shown_at": "2026-12-11T02:42:18Z",
    "slot": "2026-12-12T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "02ef08edfa50c7e6696f2ab4d25705649c06657c12577c878596469feab52bab",
    "video_id": "5y20ZABrbPk"
@@ -118,6 +144,24 @@
    "event": "card",
    "slot": "2026-12-12T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "29ebf880b4554e7aa94c0fd46e872991",
+   "at": "2026-12-11T04:22:10Z",
+   "card_id": "card-38380761",
+   "event": "approved"
+  },
+  {
+   "approval_id": "29ebf880b4554e7aa94c0fd46e872991",
+   "at": "2026-12-11T04:22:10Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-11T04:23:41Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-12T01:00:00Z",
+   "video_id": "5y20ZABrbPk"
   }
  ],
  "id": "nx-20261210-01",
@@ -136,9 +180,15 @@
   "video_id": "5y20ZABrbPk"
  },
  "production_day": "2026-12-10",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "url": "https://youtu.be/5y20ZABrbPk",
+  "verified_at": "2026-12-11T04:23:41Z",
+  "video_id": "5y20ZABrbPk"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA PUNCH: four suitcase-sized satellites in polar LEO near the terminator, one camera each, a single virtual instrument with 90-degree field of view; launched March 11, 2025. Before PUNCH, CMEs only seen over one-fifth of the Sun-Earth distance; PUNCH tracks nearly to Earth with an image every four minutes. Test on the May 31, 2025 CME: 12 h after launch from the Sun the model predicted arrival 8 h later, accurate to within half an hour, 10x better than current methods (5-hour window). DeForest quote: steam engine to modern internal combustion engine. Footage: SVS 14765 assembly/testing, KSC footage of arrival at Vandenberg SFB, lift to work stand, solar array deployment test (Jan 2025). Launch footage NOT used (SpaceX).",
@@ -184,7 +234,7 @@
   "status": "candidate",
   "title": "NASA's Suitcase-Sized Satellites Predicted a Solar Storm to Within 30 Minutes"
  },
- "updated_at": "2026-12-11T02:42:45Z",
+ "updated_at": "2026-12-11T04:23:41Z",
  "versions": [
   {
    "captions_sha256": "25f9f422077d883ce45dd8857eb95799029107f668a4ff7984bff5000e7ae1e9",

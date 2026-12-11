@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "3d08a833e99c498ead5f7a486e3012d1",
+  "approved_at": "2026-12-11T04:22:03Z",
+  "card_code": "09A1EA9B",
+  "card_id": "card-09a1ea9b",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGWnpRCdJP7wTVD6Pqininy",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "release": "oa-20261210-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
+  "video_id": "GZ54IB6StM4",
+  "video_sha256": "cafda9256972a66e32944b09746d4b55cdfacc90bfc91f2bf67439ebbe703a6e"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-10T03:29:14Z",
@@ -38,12 +56,20 @@
   {
    "card_id": "card-09a1ea9b",
    "code": "09A1EA9B",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-11T04:22:03Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGWnpRCdJP7wTVD6Pqininy",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-12T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGWnpRCdJP7wTVD6Pqininy",
    "release": "oa-20261210-01",
    "shown_at": "2026-12-11T02:42:18Z",
    "slot": "2026-12-12T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "5ed3e2633cf7154107685cabde5f20ec959d4306678981f2d26e75fa138e1f7e",
    "video_id": "GZ54IB6StM4"
@@ -118,6 +144,24 @@
    "event": "card",
    "slot": "2026-12-12T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "3d08a833e99c498ead5f7a486e3012d1",
+   "at": "2026-12-11T04:22:03Z",
+   "card_id": "card-09a1ea9b",
+   "event": "approved"
+  },
+  {
+   "approval_id": "3d08a833e99c498ead5f7a486e3012d1",
+   "at": "2026-12-11T04:22:03Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261210-01"
+  },
+  {
+   "at": "2026-12-11T04:23:41Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-12T01:00:00Z",
+   "video_id": "GZ54IB6StM4"
   }
  ],
  "id": "oa-20261210-01",
@@ -136,9 +180,15 @@
   "video_id": "GZ54IB6StM4"
  },
  "production_day": "2026-12-10",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-12T01:00:00Z",
+  "url": "https://youtu.be/GZ54IB6StM4",
+  "verified_at": "2026-12-11T04:23:41Z",
+  "video_id": "GZ54IB6StM4"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA Endurance suborbital rocket from Ny-Alesund, Svalbard (Norwegian archipelago a few hundred miles from the North Pole, northernmost rocket range in the world; only range where you can fly through the polar wind). Polar wind seen by spacecraft since late 1960s: cold particles at supersonic speeds escaping above the poles. Ambipolar electric field hypothesised 60+ years ago; electrons light, ions >=1,836 times heavier; field starts ~150 mi (250 km). Team began inventing instrument in 2016; named after Shackleton's ship. Launch May 11 2022, apogee 477.23 mi (768.03 km), splashdown 19 min later in Greenland Sea; 0.55 V change across 322-mile altitude range, 'about as strong as a watch battery'. Nature paper Aug 28 2024. SVS calls it Earth's third global energy field.",
@@ -159,7 +209,7 @@
   "status": "candidate",
   "title": "NASA Launched a Rocket From the Arctic and Found Earth's Hidden Electric Field"
  },
- "updated_at": "2026-12-11T02:42:45Z",
+ "updated_at": "2026-12-11T04:23:41Z",
  "versions": [
   {
    "captions_sha256": "553a803e0f5ec9def26c5961fe1059ef894bafe5dec8c5744e7f76ef350d99b5",
