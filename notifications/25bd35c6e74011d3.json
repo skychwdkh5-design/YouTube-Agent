@@ -1,0 +1,20 @@
+{
+ "key_id": "25bd35c6e74011d3",
+ "rid": "18b23768d943",
+ "status": "sent",
+ "created_at": 1797045991,
+ "expires_at": 1797650791,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке EA1F8E07 (NASA Used a Mars Rover to Watch the Sun for Artemis Astronauts, слот 13.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 13.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/EA1F8E07",
+  "link": "https://youtu.be/vZeBzrsX5tk"
+ },
+ "sent_at": 1797045991,
+ "message_id": 54
+}
