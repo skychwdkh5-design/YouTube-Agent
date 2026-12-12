@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-12T03:20:04Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-12T03:20:04Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-12T03:01:47Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-12T03:01:47Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "243c599197f43d652b6ea50ac37709eec1e6a716c5c7bf76a2c8ffa9692cc4ea"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-ea1f8e07",
+   "code": "EA1F8E07",
+   "expires_at": "2026-12-13T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdRXEeu49DGJYwQzWEaGxJx8",
+   "release": "nx-20261212-01",
+   "shown_at": "2026-12-12T03:25:41Z",
+   "slot": "2026-12-13T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
+   "video_id": "vZeBzrsX5tk"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-12T03:01:34Z",
+ "endscreen": {
+  "title": "Artemis II Astronauts Saw the Moon Get Hit",
+  "video_id": "knW_fAwdR9c",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-12T03:01:34Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-12"
+  },
+  {
+   "at": "2026-12-12T03:01:47Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-12T03:01:47Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-12T03:20:04Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-12T03:20:04Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-12T03:20:07Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "a014481da080"
+  },
+  {
+   "at": "2026-12-12T03:20:08Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261212-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-12T03:23:46Z",
+   "event": "preview_ready",
+   "video_id": "vZeBzrsX5tk"
+  },
+  {
+   "at": "2026-12-12T03:25:38Z",
+   "event": "endscreen_pick",
+   "video_id": "knW_fAwdR9c"
+  },
+  {
+   "at": "2026-12-12T03:25:41Z",
+   "card_id": "card-ea1f8e07",
+   "event": "card",
+   "slot": "2026-12-13T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261212-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-12T03:23:46Z",
+  "privacy": "private",
+  "url": "https://youtu.be/vZeBzrsX5tk",
+  "version": 1,
+  "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
+  "video_id": "vZeBzrsX5tk"
+ },
+ "production_day": "2026-12-12",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA science article 'To Protect Artemis II Astronauts, NASA Experts Keep Eyes on Sun': Perseverance Mastcam-Z imaged sunspots Feb 24-27, 2026 from Mars on the opposite side of the Sun, giving views of the largest sunspots up to two weeks earlier; Artemis II crew first to leave Earth's magnetic field in half a century; solar particle events accelerate particles to near light speed; lifetime exposure raises cancer risk; Moon to Mars Space Weather Analysis Office at Goddard monitors 24/7 using spacecraft across the solar system, looking for the trigger (flare or CME); Orion: six HERA radiation sensors, crew active dosimeters, audible alarm; shelter by moving stowed equipment to add mass.",
+  "id": "nx-artemis2-space-weather-perseverance",
+  "media": [
+   {
+    "credit": "NASA/Joy Ng: Moon to Mars Space Weather Analysis Office B-roll (SVS 14949)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14949"
+   },
+   {
+    "credit": "Perseverance Mastcam-Z sunspot images, Feb 24-27, 2026",
+    "kind": "image",
+    "licence": "NASA/JPL-Caltech/ASU/MSSS/SSI (NASA media use)",
+    "url": "https://science.nasa.gov/missions/artemis/artemis-2/to-protect-artemis-ii-astronauts-nasa-experts-keep-eyes-on-sun/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/artemis/artemis-2/to-protect-artemis-ii-astronauts-nasa-experts-keep-eyes-on-sun/",
+   "https://svs.gsfc.nasa.gov/14949"
+  ],
+  "source": "SVS API search + NASA Science article; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Used a Mars Rover to Watch the Sun for Artemis Astronauts"
+ },
+ "updated_at": "2026-12-12T03:25:54Z",
+ "versions": [
+  {
+   "captions_sha256": "0ef75eb51f68b55f5e5be5669e7a433920dcc43135543032c91a4dffd0e7c386",
+   "created_at": "2026-12-12T03:20:07Z",
+   "description": "NASA used the Perseverance rover on Mars to watch the Sun for the Artemis II astronauts: in February 2026, Mars sat on the far side of the Sun, so the rover could see sunspots hidden from Earth, up to two weeks before they turned toward us. Here is how NASA space weather teams protect a crew outside Earth's magnetic field.\n\nIn this episode:\n0:00 A rover on Mars as a lookout\n0:12 Two weeks of warning\n0:24 Leaving Earth's magnetic shield\n0:37 The team that watches the Sun 24/7\n0:48 Sensors, alarms and a shelter of supplies\n\nSources:\n- NASA Science, \"To Protect Artemis II Astronauts, NASA Experts Keep Eyes on Sun\": https://science.nasa.gov/missions/artemis/artemis-2/to-protect-artemis-ii-astronauts-nasa-experts-keep-eyes-on-sun/\n- NASA SVS 14949, NASA Monitors Space Weather 24/7 (Moon to Mars Space Weather Analysis Office B-roll): https://svs.gsfc.nasa.gov/14949\n- NASA SVS 14934, Artemis II B-roll: https://svs.gsfc.nasa.gov/14934\n\nFootage: NASA public domain B-roll; visuals only, no original audio; no launch footage. Perseverance sunspot images: NASA/JPL-Caltech/ASU/MSSS/SSI. Orion shots show crew training in a mockup. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Perseverance #Artemis #NASA #SpaceWeather #NEXORA",
+   "duration_s": 94.8,
+   "files": {
+    "captions": "/home/user/work/nx_m2m/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_m2m/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_m2m/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "perseverance rover sunspots",
+    "artemis ii radiation protection",
+    "nasa space weather artemis",
+    "Perseverance",
+    "Mastcam-Z",
+    "sunspots",
+    "far side of the sun",
+    "Artemis II",
+    "Orion radiation",
+    "solar particle event",
+    "space weather",
+    "Moon to Mars Space Weather Analysis Office",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "56bdacbff2893c1a0e87ac30d29ea89cc7a41bd8ce4b9f612a83e2d127173732",
+   "title": "NASA Used a Mars Rover to Watch the Sun for Artemis Astronauts",
+   "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
+   "video_sha256": "2836dc7dc25cea4227b58cf62665f0eb3ef8287ea73d09f8e37561fcf59f23c5"
+  }
+ ]
+}

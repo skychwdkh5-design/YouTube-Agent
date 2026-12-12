@@ -1,0 +1,156 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-12T03:26:01Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-12T03:26:01Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-12T02:49:08Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-12T02:49:08Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "ac540d66336ce52523c0f1b75974548a1130cc09f6cdf2fc4819295f47cf5c07"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-12-12T02:48:43Z",
+ "events": [
+  {
+   "at": "2026-12-12T02:48:43Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-12"
+  },
+  {
+   "at": "2026-12-12T02:49:08Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-12T02:49:08Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-12T03:13:41Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-12T03:13:41Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-12T03:26:01Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-12T03:26:01Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-12T03:26:01Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "828132885dc6"
+  },
+  {
+   "at": "2026-12-12T03:26:01Z",
+   "branch": "pipeline-media/oa-20261212-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  }
+ ],
+ "id": "oa-20261212-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": null,
+ "production_day": "2026-12-12",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "preview_requested",
+ "test": false,
+ "topic": {
+  "angle": "Apophis (~340 m, three football fields / Eiffel Tower height per NASA SVS 15101 transcript) passes ~20,000 mi (32,000 km) from Earth's surface on April 13, 2029, closer than geosynchronous satellites (~22,236 mi). Discovered June 19, 2004 (Kitt Peak), first flagged one of the most hazardous asteroids; removed from risk list; NASA: no impact risk for at least 100 years. Object this size this close about once every 7,500 years (DellaGiustina, SVS 15101). Visible to the eye from parts of the Eastern Hemisphere (Africa, parts of Europe). OSIRIS-REx dropped Bennu sample capsule in Utah desert Sept 24 2023 (SVS 14415); spacecraft continued as OSIRIS-APEX, rendezvous mid-2029; Earth's gravity expected to alter orbit, spin, possibly quakes/landslides; may use thrusters to stir surface.",
+  "id": "oa-apophis-2029",
+  "media": [
+   {
+    "credit": "NASA: OSIRIS-REx sample return B-roll, Utah 2023 (SVS 14415)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14415"
+   },
+   {
+    "credit": "NASA: OSIRIS-REx recovery rehearsal, Utah 2023 (SVS 14384)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14384"
+   },
+   {
+    "credit": "NASA Goddard: OSIRIS-APEX / Apophis animations (SVS 15101, 20414, 5651)",
+    "kind": "animation",
+    "licence": "NASA public domain (visuals only)",
+    "url": "https://svs.gsfc.nasa.gov/15101"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/solar-system/asteroids/apophis/",
+   "https://science.nasa.gov/mission/osiris-apex/",
+   "https://svs.gsfc.nasa.gov/15101",
+   "https://svs.gsfc.nasa.gov/14415"
+  ],
+  "source": "Егор backlog 2026-12-11 (priority 1); facts verified 2026-12-12 against NASA pages above; vidIQ not used",
+  "status": "candidate",
+  "title": "This Asteroid Will Fly Closer Than Our Satellites in 2029"
+ },
+ "updated_at": "2026-12-12T03:26:01Z",
+ "versions": [
+  {
+   "captions_sha256": "97dac76002c88385302cd075928ef03ca8a67128558879855e5882d236f35895",
+   "created_at": "2026-12-12T03:26:01Z",
+   "description": "Asteroid Apophis will fly closer than our satellites in 2029: on April 13, 2029, this asteroid, about 340 meters (three football fields) wide, passes about 20,000 miles (32,000 km) from Earth's surface, inside the orbit of the satellites that carry TV and weather signals. NASA says there is no risk of impact for at least 100 years, and the spacecraft that brought back asteroid Bennu, now called OSIRIS-APEX, is on its way to meet it.\n\nIn this episode:\n0:00 An asteroid closer than our satellites\n0:18 From threat to safe pass\n0:38 The spacecraft you've already seen\n0:56 What Earth's gravity may change\n1:12 Seeing Apophis without a telescope\n\nSources:\n- NASA Science, Asteroid Apophis: https://science.nasa.gov/solar-system/asteroids/apophis/\n- NASA Science, OSIRIS-APEX mission: https://science.nasa.gov/mission/osiris-apex/\n- NASA Goddard SVS 15101, NASA's OSIRIS-APEX Mission Will Explore Asteroid Apophis (transcript: 340 m, once every 7,500 years, visible from parts of the Eastern Hemisphere): https://svs.gsfc.nasa.gov/15101\n- NASA SVS 14415, OSIRIS-REx sample return B-roll (Utah, Sept. 24, 2023): https://svs.gsfc.nasa.gov/14415\n\nFootage: NASA public domain (SVS 15101, 20414, 14415, 30180, 31375); visuals only, no original audio. Apophis close-ups are NASA artist's concepts. ISS timelapses are context shots. NASA does not endorse this video. Graphics: Orbital Atlas illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Apophis #Asteroid #NASA #OSIRISAPEX #OrbitalAtlas",
+   "duration_s": 101.6,
+   "files": {
+    "captions": "/home/user/work/oa_apophis/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_apophis/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_apophis/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "apophis asteroid 2029",
+    "asteroid apophis",
+    "asteroid apophis closer than satellites",
+    "osiris apex apophis",
+    "apophis flyby",
+    "april 13 2029",
+    "OSIRIS-APEX",
+    "OSIRIS-REx",
+    "asteroid Bennu",
+    "near earth asteroid",
+    "planetary defense",
+    "NASA asteroid",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "e60039fb7732395a2c44a21563ef45aa1335e4afe0f259cdc2e1adce250cd889",
+   "title": "This Asteroid Will Fly Closer Than Our Satellites in 2029",
+   "version_hash": "828132885dc64c3e382bbaed91c8a8d278060d7b042ad717b722aad3c05943a3",
+   "video_sha256": "fa0561cd36f01f06dd2df053f873da94f6753f3a64992e251a0549b6774b274c"
+  }
+ ]
+}
