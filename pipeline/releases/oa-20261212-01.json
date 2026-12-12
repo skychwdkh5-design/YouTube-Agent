@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "7534cde19d3c4885981c60d0dd75012e",
+  "approved_at": "2026-12-12T03:34:18Z",
+  "card_code": "D5C4E734",
+  "card_id": "card-d5c4e734",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPFi6ew4o5xWCS53oByhssS",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "release": "oa-20261212-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "828132885dc64c3e382bbaed91c8a8d278060d7b042ad717b722aad3c05943a3",
+  "video_id": "UKrNtZFih2o",
+  "video_sha256": "fa0561cd36f01f06dd2df053f873da94f6753f3a64992e251a0549b6774b274c"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-12T03:26:01Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-d5c4e734",
    "code": "D5C4E734",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-12T03:34:18Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPFi6ew4o5xWCS53oByhssS",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-13T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdPFi6ew4o5xWCS53oByhssS",
    "release": "oa-20261212-01",
    "shown_at": "2026-12-12T03:26:39Z",
    "slot": "2026-12-13T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "828132885dc64c3e382bbaed91c8a8d278060d7b042ad717b722aad3c05943a3",
    "video_id": "UKrNtZFih2o"
@@ -107,6 +133,24 @@
    "event": "card",
    "slot": "2026-12-13T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "7534cde19d3c4885981c60d0dd75012e",
+   "at": "2026-12-12T03:34:18Z",
+   "card_id": "card-d5c4e734",
+   "event": "approved"
+  },
+  {
+   "approval_id": "7534cde19d3c4885981c60d0dd75012e",
+   "at": "2026-12-12T03:34:19Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261212-01"
+  },
+  {
+   "at": "2026-12-12T03:34:59Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-13T01:00:00Z",
+   "video_id": "UKrNtZFih2o"
   }
  ],
  "id": "oa-20261212-01",
@@ -125,9 +169,15 @@
   "video_id": "UKrNtZFih2o"
  },
  "production_day": "2026-12-12",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "url": "https://youtu.be/UKrNtZFih2o",
+  "verified_at": "2026-12-12T03:34:59Z",
+  "video_id": "UKrNtZFih2o"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Apophis (~340 m, three football fields / Eiffel Tower height per NASA SVS 15101 transcript) passes ~20,000 mi (32,000 km) from Earth's surface on April 13, 2029, closer than geosynchronous satellites (~22,236 mi). Discovered June 19, 2004 (Kitt Peak), first flagged one of the most hazardous asteroids; removed from risk list; NASA: no impact risk for at least 100 years. Object this size this close about once every 7,500 years (DellaGiustina, SVS 15101). Visible to the eye from parts of the Eastern Hemisphere (Africa, parts of Europe). OSIRIS-REx dropped Bennu sample capsule in Utah desert Sept 24 2023 (SVS 14415); spacecraft continued as OSIRIS-APEX, rendezvous mid-2029; Earth's gravity expected to alter orbit, spin, possibly quakes/landslides; may use thrusters to stir surface.",
@@ -162,7 +212,7 @@
   "status": "candidate",
   "title": "This Asteroid Will Fly Closer Than Our Satellites in 2029"
  },
- "updated_at": "2026-12-12T03:26:57Z",
+ "updated_at": "2026-12-12T03:34:59Z",
  "versions": [
   {
    "captions_sha256": "97dac76002c88385302cd075928ef03ca8a67128558879855e5882d236f35895",

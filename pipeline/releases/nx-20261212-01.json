@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "576f293606134ad3832ce239003f0d6e",
+  "approved_at": "2026-12-12T03:34:59Z",
+  "card_code": "B7526CD8",
+  "card_id": "card-b7526cd8",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9BhgMSCZZ9LRLXpjaJMjmQ",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "release": "nx-20261212-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
+  "video_id": "vZeBzrsX5tk",
+  "video_sha256": "2836dc7dc25cea4227b58cf62665f0eb3ef8287ea73d09f8e37561fcf59f23c5"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-12T03:20:04Z",
@@ -24,15 +42,51 @@
   {
    "card_id": "card-ea1f8e07",
    "code": "EA1F8E07",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-12T03:34:18Z",
+    "choice": "changes",
+    "comment": "tap На правку; then text 'Про Марс тоже одобряю.' -> re-card",
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdRXEeu49DGJYwQzWEaGxJx8",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-13T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdRXEeu49DGJYwQzWEaGxJx8",
    "release": "nx-20261212-01",
    "shown_at": "2026-12-12T03:25:41Z",
    "slot": "2026-12-13T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
    "video_id": "vZeBzrsX5tk"
+  },
+  {
+   "card_id": "card-b7526cd8",
+   "code": "B7526CD8",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-12T03:34:59Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9BhgMSCZZ9LRLXpjaJMjmQ",
+    "source": "decision_card"
+   },
+   "expires_at": "2026-12-13T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9BhgMSCZZ9LRLXpjaJMjmQ",
+   "release": "nx-20261212-01",
+   "shown_at": "2026-12-12T03:34:23Z",
+   "slot": "2026-12-13T01:00:00Z",
+   "status": "decided",
+   "version": 1,
+   "version_hash": "a014481da08095dd9747d394f2dab904eee2fd2d96fcdbe7d924b3e65240171c",
+   "video_id": "vZeBzrsX5tk"
+  }
+ ],
+ "change_requests": [
+  {
+   "at": "2026-12-12T03:34:18Z",
+   "card_id": "card-ea1f8e07",
+   "comment": "tap На правку; then text 'Про Марс тоже одобряю.' -> re-card"
   }
  ],
  "channel": "nx",
@@ -97,6 +151,36 @@
    "event": "card",
    "slot": "2026-12-13T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-12T03:34:18Z",
+   "card_id": "card-ea1f8e07",
+   "event": "changes_requested"
+  },
+  {
+   "at": "2026-12-12T03:34:23Z",
+   "card_id": "card-b7526cd8",
+   "event": "card",
+   "slot": "2026-12-13T01:00:00Z",
+   "version": 1
+  },
+  {
+   "approval_id": "576f293606134ad3832ce239003f0d6e",
+   "at": "2026-12-12T03:34:59Z",
+   "card_id": "card-b7526cd8",
+   "event": "approved"
+  },
+  {
+   "approval_id": "576f293606134ad3832ce239003f0d6e",
+   "at": "2026-12-12T03:35:00Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-12T03:36:34Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-13T01:00:00Z",
+   "video_id": "vZeBzrsX5tk"
   }
  ],
  "id": "nx-20261212-01",
@@ -115,9 +199,15 @@
   "video_id": "vZeBzrsX5tk"
  },
  "production_day": "2026-12-12",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-13T01:00:00Z",
+  "url": "https://youtu.be/vZeBzrsX5tk",
+  "verified_at": "2026-12-12T03:36:34Z",
+  "video_id": "vZeBzrsX5tk"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA science article 'To Protect Artemis II Astronauts, NASA Experts Keep Eyes on Sun': Perseverance Mastcam-Z imaged sunspots Feb 24-27, 2026 from Mars on the opposite side of the Sun, giving views of the largest sunspots up to two weeks earlier; Artemis II crew first to leave Earth's magnetic field in half a century; solar particle events accelerate particles to near light speed; lifetime exposure raises cancer risk; Moon to Mars Space Weather Analysis Office at Goddard monitors 24/7 using spacecraft across the solar system, looking for the trigger (flare or CME); Orion: six HERA radiation sensors, crew active dosimeters, audible alarm; shelter by moving stowed equipment to add mass.",
@@ -144,7 +234,7 @@
   "status": "candidate",
   "title": "NASA Used a Mars Rover to Watch the Sun for Artemis Astronauts"
  },
- "updated_at": "2026-12-12T03:25:54Z",
+ "updated_at": "2026-12-12T03:36:34Z",
  "versions": [
   {
    "captions_sha256": "0ef75eb51f68b55f5e5be5669e7a433920dcc43135543032c91a4dffd0e7c386",
