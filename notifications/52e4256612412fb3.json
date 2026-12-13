@@ -1,0 +1,20 @@
+{
+ "key_id": "52e4256612412fb3",
+ "rid": "3ad88c7d0f6d",
+ "status": "sent",
+ "created_at": 1797131288,
+ "expires_at": 1797736088,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 60BCAAF1 (NASA Crashed Into an Asteroid, слот 14.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 14.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/60BCAAF1",
+  "link": "https://youtu.be/jH_dn3mLOpI"
+ },
+ "sent_at": 1797131288,
+ "message_id": 59
+}
