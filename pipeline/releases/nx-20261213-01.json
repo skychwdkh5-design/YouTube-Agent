@@ -1,0 +1,53 @@
+{
+ "approval": null,
+ "artifacts": {},
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-13T03:01:16Z",
+ "events": [
+  {
+   "at": "2026-12-13T03:01:16Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-13"
+  }
+ ],
+ "id": "nx-20261213-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-13",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "planned",
+ "test": false,
+ "topic": {
+  "angle": "Aug. 12, 2026 total solar eclipse (Russia, Greenland, Iceland, Spain, Portugal; not total in US); path mostly over ocean where clouds are common. NASA WB-57F flew from Ellington Field, Houston, to Iceland (departed Keflavik), ~50,000 ft above most clouds, dust, water vapor; planned 460 mph along path; longest ground totality 2 min 18 s, jet view expected nearly 3 min (NASA preview). Pilots John Gustine and Tom Parent; sensor equipment operator Cary Klemm in back seat ran cameras (focus, exposure). SAMI (SCIFLI Multispectral Airborne Imager) on nose: four cameras, >=20 images/s, visible + infrared; infrared largely absorbed lower in atmosphere. Goals: prominences, corona heated to nearly a million degrees, link to solar wind; team led by Amir Caspi, Southwest Research Institute. Footage SVS 15075 (GoPro totality/flight, liftoff, plane, SAMI) + SVS 15065 pilot film (visuals only; SwRI/third-party shots excluded).",
+  "id": "nx-wb57-eclipse-2026",
+  "media": [
+   {
+    "credit": "NASA, NASA/Abbey Interrante: WB-57 eclipse flight imagery, Aug. 12, 2026 (SVS 15075)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/15075"
+   },
+   {
+    "credit": "NASA: Chasing Eclipses with NASA Pilots (SVS 15065)",
+    "kind": "video",
+    "licence": "NASA public domain (NASA-shot segments only)",
+    "url": "https://svs.gsfc.nasa.gov/15065"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasa-science-soars-during-august-total-solar-eclipse/",
+   "https://www.nasa.gov/centers-and-facilities/johnson/nasa-johnson-pilots-chase-moons-shadow-for-eclipse-science/",
+   "https://science.nasa.gov/svs/2026-total-solar-eclipse-imagery-science-experiments/",
+   "https://svs.gsfc.nasa.gov/15065"
+  ],
+  "source": "Daily pipeline 2026-12-13; facts verified against NASA pages above; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Flew a Jet Into the Moon's Shadow to Film the Eclipse"
+ },
+ "updated_at": "2026-12-13T03:01:16Z",
+ "versions": []
+}
