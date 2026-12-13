@@ -1,25 +1,123 @@
 {
  "approval": null,
- "artifacts": {},
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-13T03:21:19Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-13T03:21:18Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-13T03:21:18Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-13T03:21:18Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "c93fc4bc6e407536190103fc6a195e6a1a7c6de978441f90bbba71751ec81e35"
+  }
+ },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-c2129aec",
+   "code": "C2129AEC",
+   "expires_at": "2026-12-14T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdSb7rp6zViqARRbTXnihLj2",
+   "release": "nx-20261213-01",
+   "shown_at": "2026-12-13T03:23:47Z",
+   "slot": "2026-12-14T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "dda356654677735dc407bf7b7d981000ad30b3b9091834a4c1762874448958c1",
+   "video_id": "y-CHqY08jRo"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-13T03:01:16Z",
+ "endscreen": {
+  "title": "Students Flew Cameras 100,000 Feet Up to Watch an Eclipse",
+  "video_id": "SjUCpPGw9_0",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-13T03:01:16Z",
    "channel": "nx",
    "event": "created",
    "production_day": "2026-12-13"
+  },
+  {
+   "at": "2026-12-13T03:21:18Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-13T03:21:18Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-13T03:21:18Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-13T03:21:19Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-13T03:21:19Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "dda356654677"
+  },
+  {
+   "at": "2026-12-13T03:21:22Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261213-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-13T03:23:47Z",
+   "event": "preview_ready",
+   "video_id": "y-CHqY08jRo"
+  },
+  {
+   "at": "2026-12-13T03:23:47Z",
+   "event": "endscreen_pick",
+   "video_id": "SjUCpPGw9_0"
+  },
+  {
+   "at": "2026-12-13T03:23:47Z",
+   "card_id": "card-c2129aec",
+   "event": "card",
+   "slot": "2026-12-14T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261213-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-13T03:23:47Z",
+  "privacy": "private",
+  "url": "https://youtu.be/y-CHqY08jRo",
+  "version": 1,
+  "version_hash": "dda356654677735dc407bf7b7d981000ad30b3b9091834a4c1762874448958c1",
+  "video_id": "y-CHqY08jRo"
+ },
  "production_day": "2026-12-13",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "planned",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Aug. 12, 2026 total solar eclipse (Russia, Greenland, Iceland, Spain, Portugal; not total in US); path mostly over ocean where clouds are common. NASA WB-57F flew from Ellington Field, Houston, to Iceland (departed Keflavik), ~50,000 ft above most clouds, dust, water vapor; planned 460 mph along path; longest ground totality 2 min 18 s, jet view expected nearly 3 min (NASA preview). Pilots John Gustine and Tom Parent; sensor equipment operator Cary Klemm in back seat ran cameras (focus, exposure). SAMI (SCIFLI Multispectral Airborne Imager) on nose: four cameras, >=20 images/s, visible + infrared; infrared largely absorbed lower in atmosphere. Goals: prominences, corona heated to nearly a million degrees, link to solar wind; team led by Amir Caspi, Southwest Research Institute. Footage SVS 15075 (GoPro totality/flight, liftoff, plane, SAMI) + SVS 15065 pilot film (visuals only; SwRI/third-party shots excluded).",
@@ -48,6 +146,35 @@
   "status": "candidate",
   "title": "NASA Flew a Jet Into the Moon's Shadow to Film the Eclipse"
  },
- "updated_at": "2026-12-13T03:01:16Z",
- "versions": []
+ "updated_at": "2026-12-13T03:24:06Z",
+ "versions": [
+  {
+   "captions_sha256": "bf82c9717dd79599699f5d5b6eea9b3969ff20f58db65ba742c6684a8872c0f5",
+   "created_at": "2026-12-13T03:21:19Z",
+   "description": "NASA flew its WB-57 jet into the Moon's shadow to film the August 12, 2026 total solar eclipse from about 50,000 feet. The path of totality crossed Greenland, Iceland and Spain, mostly over the ocean where clouds are common, so NASA flew the jet from Houston to Iceland to get above the weather. Pilots John Gustine and Tom Parent flew it while sensor operator Cary Klemm ran SAMI, a four-camera system on the nose that shoots visible and infrared light to study the Sun's corona.\n\nIn this episode:\n0:00 A total eclipse from a NASA jet\n0:18 Racing the shadow\n0:30 The crew and the camera on the nose\n0:51 What the corona can tell us\n\nSources:\n- NASA Science, NASA Science Soars During August Total Solar Eclipse: https://science.nasa.gov/science-research/heliophysics/nasa-science-soars-during-august-total-solar-eclipse/\n- NASA Johnson, Pilots Chase Moon's Shadow for Eclipse Science: https://www.nasa.gov/centers-and-facilities/johnson/nasa-johnson-pilots-chase-moons-shadow-for-eclipse-science/\n- NASA SVS 15075, 2026 Total Solar Eclipse Imagery: https://svs.gsfc.nasa.gov/15075\n- NASA SVS 15065, Chasing Eclipses with NASA Pilots: https://svs.gsfc.nasa.gov/15065\n\nFootage: NASA public domain (SVS 15075, 15065; liftoff and taxi shots NASA/Abbey Interrante); visuals only, no original audio. The 'nearly three minutes' of totality from the jet is NASA's pre-flight estimate. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#SolarEclipse #NASA #WB57 #Eclipse2026 #NEXORA",
+   "duration_s": 91.6,
+   "files": {
+    "captions": "/home/user/work/nx_wb57/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_wb57/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_wb57/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa jet solar eclipse 2026",
+    "wb-57 eclipse flight",
+    "total solar eclipse from a plane",
+    "august 12 2026 eclipse",
+    "solar eclipse iceland",
+    "nasa wb-57",
+    "solar corona",
+    "eclipse chasing",
+    "NASA",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "96f00bbf3076aeb5546d0ba057f6a5bed4b73f46db9f56ef6b1e95037089af8e",
+   "title": "NASA Flew a Jet Into the Moon's Shadow to Film the Eclipse",
+   "version_hash": "dda356654677735dc407bf7b7d981000ad30b3b9091834a4c1762874448958c1",
+   "video_sha256": "b1169b97355edfeb2760926d4191bb0cd0c82919c93d7864c2d3e952fdad34ab"
+  }
+ ]
 }
