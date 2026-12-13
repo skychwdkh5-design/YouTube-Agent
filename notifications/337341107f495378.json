@@ -1,0 +1,20 @@
+{
+ "key_id": "337341107f495378",
+ "rid": "c3522c1f75d7",
+ "status": "sent",
+ "created_at": 1797132256,
+ "expires_at": 1797737056,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке C2129AEC (NASA Flew a Jet Into the Moon's Shadow, слот 14.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 14.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/C2129AEC",
+  "link": "https://youtu.be/y-CHqY08jRo"
+ },
+ "sent_at": 1797132256,
+ "message_id": 60
+}
