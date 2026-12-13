@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "fd34708cdd2a4cc9a8b10ae23a3e5490",
+  "approved_at": "2026-12-13T03:57:43Z",
+  "card_code": "60BCAAF1",
+  "card_id": "card-60bcaaf1",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHywGfp9wxBDFvZihWiJB5B",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "release": "oa-20261213-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "c56b8e25c3bec1ca95c551b8c496437645b96cde3111b7d09ad24f70404c41ca",
+  "video_id": "jH_dn3mLOpI",
+  "video_sha256": "aad38f72413ea66b105f06b901a8de4c44fcd0f033d35e428cbb3e8de9f3b2b3"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-13T03:05:48Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-60bcaaf1",
    "code": "60BCAAF1",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-13T03:57:43Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHywGfp9wxBDFvZihWiJB5B",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-14T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdHywGfp9wxBDFvZihWiJB5B",
    "release": "oa-20261213-01",
    "shown_at": "2026-12-13T03:07:36Z",
    "slot": "2026-12-14T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "c56b8e25c3bec1ca95c551b8c496437645b96cde3111b7d09ad24f70404c41ca",
    "video_id": "jH_dn3mLOpI"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-14T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "fd34708cdd2a4cc9a8b10ae23a3e5490",
+   "at": "2026-12-13T03:57:43Z",
+   "card_id": "card-60bcaaf1",
+   "event": "approved"
+  },
+  {
+   "approval_id": "fd34708cdd2a4cc9a8b10ae23a3e5490",
+   "at": "2026-12-13T03:57:45Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261213-01"
+  },
+  {
+   "at": "2026-12-13T03:59:21Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-14T01:00:00Z",
+   "video_id": "jH_dn3mLOpI"
   }
  ],
  "id": "oa-20261213-01",
@@ -115,9 +159,15 @@
   "video_id": "jH_dn3mLOpI"
  },
  "production_day": "2026-12-13",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "url": "https://youtu.be/jH_dn3mLOpI",
+  "verified_at": "2026-12-13T03:59:21Z",
+  "video_id": "jH_dn3mLOpI"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "DART hit Dimorphos (160-170 m; 560 ft per NASA 2026) on Sept. 26, 2022, 7:14 pm EDT, ~14,000 mph, spacecraft ~1,260 lb (570 kg). Neither asteroid a threat. Orbit period 11 h 55 min -> 11 h 23 min (32 min, later refined to 33 min); success threshold 73 s; NASA: surpassed benchmark by more than 25 times. Ejecta recoil: momentum enhancement ~2. March 6, 2026 Science Advances (Makadia, Eggl): 22 stellar occultations by volunteers Oct 2022-Mar 2025; 770-day heliocentric period changed by 0.15 s; first time a human-made object measurably altered a celestial body's path around the Sun. Live: DRACO final 5.5 min image replay (SVS 31194), Chabot/Statler interview visuals, ISS pillow demo (Kimbrough/Pesquet, SVS 13985 B-roll). No launch (SpaceX) shots.",
@@ -152,7 +202,7 @@
   "status": "candidate",
   "title": "NASA Crashed Into an Asteroid. It Moved Way More Than Planned."
  },
- "updated_at": "2026-12-13T03:07:51Z",
+ "updated_at": "2026-12-13T03:59:21Z",
  "versions": [
   {
    "captions_sha256": "22eec11e205c559d03de20a7c5051c06f5597b8b5ccfac6f87e8f44a1a291ff3",

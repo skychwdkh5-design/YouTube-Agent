@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "df84fd685814493fbe44a70217277174",
+  "approved_at": "2026-12-13T03:57:34Z",
+  "card_code": "C2129AEC",
+  "card_id": "card-c2129aec",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdSb7rp6zViqARRbTXnihLj2",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "release": "nx-20261213-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "dda356654677735dc407bf7b7d981000ad30b3b9091834a4c1762874448958c1",
+  "video_id": "y-CHqY08jRo",
+  "video_sha256": "b1169b97355edfeb2760926d4191bb0cd0c82919c93d7864c2d3e952fdad34ab"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-13T03:21:19Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-c2129aec",
    "code": "C2129AEC",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-13T03:57:34Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdSb7rp6zViqARRbTXnihLj2",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-14T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdSb7rp6zViqARRbTXnihLj2",
    "release": "nx-20261213-01",
    "shown_at": "2026-12-13T03:23:47Z",
    "slot": "2026-12-14T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "dda356654677735dc407bf7b7d981000ad30b3b9091834a4c1762874448958c1",
    "video_id": "y-CHqY08jRo"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-14T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "df84fd685814493fbe44a70217277174",
+   "at": "2026-12-13T03:57:34Z",
+   "card_id": "card-c2129aec",
+   "event": "approved"
+  },
+  {
+   "approval_id": "df84fd685814493fbe44a70217277174",
+   "at": "2026-12-13T03:57:35Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-13T03:59:21Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-14T01:00:00Z",
+   "video_id": "y-CHqY08jRo"
   }
  ],
  "id": "nx-20261213-01",
@@ -115,9 +159,15 @@
   "video_id": "y-CHqY08jRo"
  },
  "production_day": "2026-12-13",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-14T01:00:00Z",
+  "url": "https://youtu.be/y-CHqY08jRo",
+  "verified_at": "2026-12-13T03:59:21Z",
+  "video_id": "y-CHqY08jRo"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Aug. 12, 2026 total solar eclipse (Russia, Greenland, Iceland, Spain, Portugal; not total in US); path mostly over ocean where clouds are common. NASA WB-57F flew from Ellington Field, Houston, to Iceland (departed Keflavik), ~50,000 ft above most clouds, dust, water vapor; planned 460 mph along path; longest ground totality 2 min 18 s, jet view expected nearly 3 min (NASA preview). Pilots John Gustine and Tom Parent; sensor equipment operator Cary Klemm in back seat ran cameras (focus, exposure). SAMI (SCIFLI Multispectral Airborne Imager) on nose: four cameras, >=20 images/s, visible + infrared; infrared largely absorbed lower in atmosphere. Goals: prominences, corona heated to nearly a million degrees, link to solar wind; team led by Amir Caspi, Southwest Research Institute. Footage SVS 15075 (GoPro totality/flight, liftoff, plane, SAMI) + SVS 15065 pilot film (visuals only; SwRI/third-party shots excluded).",
@@ -146,7 +196,7 @@
   "status": "candidate",
   "title": "NASA Flew a Jet Into the Moon's Shadow to Film the Eclipse"
  },
- "updated_at": "2026-12-13T03:24:06Z",
+ "updated_at": "2026-12-13T03:59:21Z",
  "versions": [
   {
    "captions_sha256": "bf82c9717dd79599699f5d5b6eea9b3969ff20f58db65ba742c6684a8872c0f5",
