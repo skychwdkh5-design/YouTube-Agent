@@ -1,0 +1,196 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-14T03:36:29Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-14T03:36:29Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-14T03:05:08Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-14T03:05:16Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "7c8d9411b4813ac0dedd6ffb516a6508de0896231894e1dd40103d3623a6e667"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-c13671c7",
+   "code": "C13671C7",
+   "expires_at": "2026-12-15T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdRs6P7ZiFmmtKUoJXtYvmc5",
+   "release": "nx-20261214-01",
+   "shown_at": "2026-12-14T03:38:33Z",
+   "slot": "2026-12-15T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+   "video_id": "e7yYSHNmyYg"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-14T03:05:05Z",
+ "endscreen": {
+  "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield",
+  "video_id": "glCILx48eis",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-14T03:05:05Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-14"
+  },
+  {
+   "at": "2026-12-14T03:05:08Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-14T03:05:16Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-14T03:36:29Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-14T03:36:29Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-14T03:36:29Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "49c4196d5c70"
+  },
+  {
+   "at": "2026-12-14T03:36:32Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261214-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-14T03:38:30Z",
+   "event": "preview_ready",
+   "video_id": "e7yYSHNmyYg"
+  },
+  {
+   "at": "2026-12-14T03:38:33Z",
+   "event": "endscreen_pick",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2026-12-14T03:38:33Z",
+   "card_id": "card-c13671c7",
+   "event": "card",
+   "slot": "2026-12-15T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261214-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-14T03:38:30Z",
+  "privacy": "private",
+  "url": "https://youtu.be/e7yYSHNmyYg",
+  "version": 1,
+  "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+  "video_id": "e7yYSHNmyYg"
+ },
+ "production_day": "2026-12-14",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA Dec. 16, 2025: Carruthers Geocorona Observatory 'first light' images taken Nov. 17, 2025 from near Sun-Earth L1 (about 1 million miles toward the Sun) with Wide Field and Narrow Field Imagers, far-UV and Lyman-alpha; Lyman-alpha views show Earth in a fuzzy halo (geocorona = UV glow of hydrogen in the exosphere), Moon crisp. Launched Sept. 24, 2025 (launch footage not used: SpaceX). L1 orbit reached after Jan. 8, 2026 burn; two-year science mission planned from March 2026; goal 3D model of exosphere and its response to space weather. History: Apollo 16 (April 1972) Far Ultraviolet Camera by George Carruthers took first image of the geocorona, still on the Moon. ESA/NASA SOHO SWAN 2019: geocorona extends to about 630,000 km (~391,000 mi), ~50 Earth diameters, beyond the Moon.",
+  "id": "nx-carruthers-geocorona",
+  "media": [
+   {
+    "credit": "NASA: Carruthers assembly and testing B-roll at BAE Systems (SVS 14841)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14841"
+   },
+   {
+    "credit": "NASA Goddard: Carruthers mission video, interviews (SVS 14887), visuals only",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14887"
+   },
+   {
+    "credit": "NASA: Apollo 16 film of the Carruthers camera, April 1972 (SVS 14249)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14249"
+   },
+   {
+    "credit": "NASA/Carruthers Geocorona Observatory first light images",
+    "kind": "image",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/science-research/heliophysics/nasas-carruthers-geocorona-observatory-reveals-first-light-images/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasas-carruthers-geocorona-observatory-reveals-first-light-images/",
+   "https://science.nasa.gov/blogs/carruthers-geocorona-observatory/2026/01/12/nasas-carruthers-geocorona-observatory-reaches-target-orbit/",
+   "https://sci.esa.int/web/soho/-/61130-earth-atmosphere-stretches-out-to-the-moon-and-beyond",
+   "https://svs.gsfc.nasa.gov/14841",
+   "https://svs.gsfc.nasa.gov/14887",
+   "https://svs.gsfc.nasa.gov/14249"
+  ],
+  "source": "Daily pipeline 2026-12-14; SVS research; facts verified against NASA/ESA pages above; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Photographed Earth's Invisible Glow From a Million Miles Away"
+ },
+ "updated_at": "2026-12-14T03:38:50Z",
+ "versions": [
+  {
+   "captions_sha256": "7222a511898f82fca34ad0a905a940a13e01f7c85af7a4cf3ad464f01bb78423",
+   "created_at": "2026-12-14T03:36:29Z",
+   "description": "Earth's geocorona, an ultraviolet glow your eyes can't see, photographed by NASA's Carruthers Geocorona Observatory from about a million miles away. The glow comes from hydrogen atoms in the exosphere, the outermost layer of Earth's atmosphere. The first picture of it was taken on the Moon in April 1972 by an ultraviolet camera built by George Carruthers and set up by Apollo 16 astronauts; it is still there. In 2019, SOHO data showed the glow reaches about 391,000 miles (630,000 km), past the Moon. The Carruthers observatory launched in September 2025 and took its first images on Nov. 17, 2025 from near L1: in hydrogen (Lyman-alpha) light, Earth sits inside a fuzzy halo while the Moon is a sharp dot. It reached its final orbit in January 2026 and will build a 3D map of the glow and how solar storms change it.\n\nIn this episode:\n0:00 Earth's invisible glow\n0:14 The first photo, taken on the Moon\n0:25 It reaches past the Moon\n0:41 First light from a million miles\n0:54 What Carruthers does next\n\nSources:\n- NASA, Carruthers Geocorona Observatory reveals first light images (Dec. 16, 2025): https://science.nasa.gov/science-research/heliophysics/nasas-carruthers-geocorona-observatory-reveals-first-light-images/\n- NASA, Carruthers reaches target orbit (Jan. 12, 2026): https://science.nasa.gov/blogs/carruthers-geocorona-observatory/2026/01/12/nasas-carruthers-geocorona-observatory-reaches-target-orbit/\n- ESA, Earth's atmosphere stretches out to the Moon and beyond (SOHO, Feb. 20, 2019): https://sci.esa.int/web/soho/-/61130-earth-atmosphere-stretches-out-to-the-moon-and-beyond\n- NASA SVS 14841, 14887, 14249: https://svs.gsfc.nasa.gov/14841\n\nFootage: NASA public domain (SVS 14841, 14887, 14249); visuals only, no original audio. Ultraviolet images are real NASA data shown in false color. NASA does not endorse this video. Graphics: NEXORA illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Geocorona #NASA #Earth #Space #NEXORA",
+   "duration_s": 87.3,
+   "files": {
+    "captions": "/home/user/work/nx_geo/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_geo/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_geo/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "earth geocorona nasa",
+    "geocorona",
+    "carruthers geocorona observatory",
+    "exosphere",
+    "earth exosphere glow ultraviolet",
+    "nasa carruthers",
+    "apollo 16",
+    "george carruthers",
+    "lyman alpha",
+    "earth atmosphere",
+    "space weather",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "2955692c106c49c1b5d6a407ed3b44de9dc6eff5d1e0bf8a5bc8cf71e25d905c",
+   "title": "Earth Has a Glow You Can't See. NASA Photographed It.",
+   "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+   "video_sha256": "a2f181766ebe4e18086cb574272832c42cc81ca45431ccba6c5f478828493109"
+  }
+ ]
+}
