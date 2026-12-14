@@ -1,10 +1,10 @@
 {
  "key_id": "0cbd89905202e2a8",
  "rid": "bceda542ce10",
- "status": "sent",
+ "status": "reminded",
  "created_at": 1797217417,
  "expires_at": 1797822217,
- "attempts": 1,
+ "attempts": 2,
  "request": {
   "kind": "APPROVAL_REQUIRED",
   "project": "OrbitalAtlas",
@@ -16,5 +16,6 @@
   "link": "https://youtu.be/KTiI6yf-NPM"
  },
  "sent_at": 1797217417,
- "message_id": 63
+ "message_id": 63,
+ "reminded_at": 1797219347
 }
