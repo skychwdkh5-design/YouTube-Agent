@@ -1,10 +1,10 @@
 {
  "key_id": "d210fa1df3eebded",
  "rid": "36adfed35dcb",
- "status": "sent",
+ "status": "reminded",
  "created_at": 1797219542,
  "expires_at": 1797824342,
- "attempts": 1,
+ "attempts": 2,
  "request": {
   "kind": "APPROVAL_REQUIRED",
   "project": "NEXORA",
@@ -16,5 +16,6 @@
   "link": "https://youtu.be/e7yYSHNmyYg"
  },
  "sent_at": 1797219542,
- "message_id": 65
+ "message_id": 65,
+ "reminded_at": 1797221472
 }
