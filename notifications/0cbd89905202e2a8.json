@@ -1,0 +1,20 @@
+{
+ "key_id": "0cbd89905202e2a8",
+ "rid": "bceda542ce10",
+ "status": "sent",
+ "created_at": 1797217417,
+ "expires_at": 1797822217,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 65F0B05F (NASA Opened an Asteroid Sample and Found Sugar Inside, слот 15.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 15.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/65F0B05F",
+  "link": "https://youtu.be/KTiI6yf-NPM"
+ },
+ "sent_at": 1797217417,
+ "message_id": 63
+}
