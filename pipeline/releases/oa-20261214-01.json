@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "d9e68661331e4e9f8f70c263b60b8564",
+  "approved_at": "2026-12-14T08:15:24Z",
+  "card_code": "65F0B05F",
+  "card_id": "card-65f0b05f",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNUcucK3ppvMYwdJFeZQ9Si",
+  "publish_at": "2026-12-15T01:00:00Z",
+  "release": "oa-20261214-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a34eec05b424bdf680647dc00d1c12ff55c548d10ccab922335b60423b35f06a",
+  "video_id": "KTiI6yf-NPM",
+  "video_sha256": "fdf77849e75f86a1b3b555be4748f143407c2ec7556bf82111de03e684999607"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-14T03:02:23Z",
@@ -15,12 +33,20 @@
   {
    "card_id": "card-65f0b05f",
    "code": "65F0B05F",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-14T08:15:24Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNUcucK3ppvMYwdJFeZQ9Si",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-15T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNUcucK3ppvMYwdJFeZQ9Si",
    "release": "oa-20261214-01",
    "shown_at": "2026-12-14T03:03:06Z",
    "slot": "2026-12-15T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a34eec05b424bdf680647dc00d1c12ff55c548d10ccab922335b60423b35f06a",
    "video_id": "KTiI6yf-NPM"
@@ -78,6 +104,24 @@
    "event": "card",
    "slot": "2026-12-15T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "d9e68661331e4e9f8f70c263b60b8564",
+   "at": "2026-12-14T08:15:24Z",
+   "card_id": "card-65f0b05f",
+   "event": "approved"
+  },
+  {
+   "approval_id": "d9e68661331e4e9f8f70c263b60b8564",
+   "at": "2026-12-14T08:15:26Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261214-01"
+  },
+  {
+   "at": "2026-12-14T08:15:54Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-15T01:00:00Z",
+   "video_id": "KTiI6yf-NPM"
   }
  ],
  "id": "oa-20261214-01",
@@ -96,9 +140,15 @@
   "video_id": "KTiI6yf-NPM"
  },
  "production_day": "2026-12-14",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-15T01:00:00Z",
+  "url": "https://youtu.be/KTiI6yf-NPM",
+  "verified_at": "2026-12-14T08:15:54Z",
+  "video_id": "KTiI6yf-NPM"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA Dec. 2, 2025 'Sugars, Gum, Stardust Found in NASA's Asteroid Bennu Samples': ribose and, for the first time in an extraterrestrial sample, glucose (Nature Geoscience, Yoshihiro Furukawa, Tohoku University); no deoxyribose -> supports RNA world hypothesis; gum-like N/O-rich polymer never seen in space rocks (Nature Astronomy, Sandford/Gainsforth); six times more supernova dust than any other studied astromaterial (Nguyen, JSC); not evidence of life, building blocks widespread. Jan 2025: 14 of 20 protein amino acids, all five nucleobases (SVS 14772). Capsule landed Utah Sept. 24, 2023; Goddard received first sample Nov. 8, 2023 (SVS 14772). Footage: Goddard lab B-roll 2023/2024 (SVS 14772), Glavin (14932) and Dworkin (14763) interviews muted, OSIRIS-REx Bennu rotation images.",
@@ -133,7 +183,7 @@
   "status": "candidate",
   "title": "NASA Opened an Asteroid Sample and Found Sugar Inside"
  },
- "updated_at": "2026-12-14T03:03:20Z",
+ "updated_at": "2026-12-14T08:15:54Z",
  "versions": [
   {
    "captions_sha256": "0562a713830233dccaf84bb8373fc52db1dcfa2158efad8b1127bc7fe830ed12",
