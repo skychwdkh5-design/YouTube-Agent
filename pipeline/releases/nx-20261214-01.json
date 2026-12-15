@@ -38,15 +38,43 @@
   {
    "card_id": "card-6bbdc3cb",
    "code": "6BBDC3CB",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-15T05:39:57Z",
+    "choice": "changes",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdF4RWnzvp1sP5EqXaoFkRyQ",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-16T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdF4RWnzvp1sP5EqXaoFkRyQ",
    "release": "nx-20261214-01",
    "shown_at": "2026-12-15T04:02:00Z",
    "slot": "2026-12-16T01:00:00Z",
+   "status": "decided",
+   "version": 1,
+   "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+   "video_id": "e7yYSHNmyYg"
+  },
+  {
+   "card_id": "card-88589854",
+   "code": "88589854",
+   "expires_at": "2026-12-16T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd59oeDQfv6KJMqoWhHY5vaQ",
+   "release": "nx-20261214-01",
+   "shown_at": "2026-12-15T05:39:57Z",
+   "slot": "2026-12-16T01:00:00Z",
    "status": "open",
    "version": 1,
    "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
    "video_id": "e7yYSHNmyYg"
+  }
+ ],
+ "change_requests": [
+  {
+   "at": "2026-12-15T05:39:57Z",
+   "card_id": "card-6bbdc3cb",
+   "comment": ""
   }
  ],
  "channel": "nx",
@@ -123,6 +151,18 @@
    "event": "card",
    "slot": "2026-12-16T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-15T05:39:57Z",
+   "card_id": "card-6bbdc3cb",
+   "event": "changes_requested"
+  },
+  {
+   "at": "2026-12-15T05:39:57Z",
+   "card_id": "card-88589854",
+   "event": "card",
+   "slot": "2026-12-16T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261214-01",
@@ -186,7 +226,7 @@
   "status": "candidate",
   "title": "NASA Photographed Earth's Invisible Glow From a Million Miles Away"
  },
- "updated_at": "2026-12-15T05:39:11Z",
+ "updated_at": "2026-12-15T05:40:07Z",
  "versions": [
   {
    "captions_sha256": "7222a511898f82fca34ad0a905a940a13e01f7c85af7a4cf3ad464f01bb78423",
