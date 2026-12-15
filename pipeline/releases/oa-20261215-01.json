@@ -1,0 +1,174 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-15T04:31:03Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-15T04:31:02Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-15T04:10:34Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-15T04:10:39Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "a1240ac79cbccceaac5826b349d6ee2e099b12b3f4de6e2b452a738a4162289b"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-1cb0757e",
+   "code": "1CB0757E",
+   "expires_at": "2026-12-16T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdH2uus3AiiANyQCZpXHKkVz",
+   "release": "oa-20261215-01",
+   "shown_at": "2026-12-15T04:32:02Z",
+   "slot": "2026-12-16T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "ecc2746f5ae39f3a8083feaca3bdefe0cd98f8573b52d89445bbce528b80b81f",
+   "video_id": "egfW5DIrC3E"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-15T04:10:27Z",
+ "endscreen": {
+  "title": "NASA Flew Small Planes Low Over Alaska's Melting Glaciers",
+  "video_id": "P6o80X6RR00",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-15T04:10:27Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-15"
+  },
+  {
+   "at": "2026-12-15T04:10:34Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-15T04:10:39Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-15T04:31:02Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-15T04:31:03Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-15T04:31:03Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "ecc2746f5ae3"
+  },
+  {
+   "at": "2026-12-15T04:31:03Z",
+   "branch": "pipeline-media/oa-20261215-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-15T04:32:01Z",
+   "event": "preview_ready",
+   "video_id": "egfW5DIrC3E"
+  },
+  {
+   "at": "2026-12-15T04:32:01Z",
+   "event": "endscreen_pick",
+   "video_id": "P6o80X6RR00"
+  },
+  {
+   "at": "2026-12-15T04:32:02Z",
+   "card_id": "card-1cb0757e",
+   "event": "card",
+   "slot": "2026-12-16T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261215-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-15T04:32:01Z",
+  "privacy": "private",
+  "url": "https://youtu.be/egfW5DIrC3E",
+  "version": 1,
+  "version_hash": "ecc2746f5ae39f3a8083feaca3bdefe0cd98f8573b52d89445bbce528b80b81f",
+  "video_id": "egfW5DIrC3E"
+ },
+ "production_day": "2026-12-15",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA FireSense prescribed-burn campaign at Fort Stewart-Hunter Army Airfield, Georgia, April 14-20, 2025 (SVS 14838): DoW led burns, NASA coordinated airborne/field sampling. Facts from NASA's own film SVS 14894 transcript: fire-dependent ecosystem, burns every 2-3 years keep fuel low (wildfires easily suppressed) and maintain habitat for red-cockaded woodpecker, gopher tortoise, eastern indigo snake (Fort Stewart fire staff); test fire by hand (Terra Torch) then ignition helicopter with Plastic Sphere Dispenser: ping-pong-ball spheres with potassium permanganate injected with glycol ignite 30-40 s later; 1,200-1,300-acre unit burned in ~45 min; three crewed aircraft with four sensors (Shuman, NASA Ames); AVIRIS-3 (NASA JPL) splits light into hundreds of wavelengths, 3-5 minute downlink to crews; satellites 2-4 looks/day (Falkowski). Footage SVS 14838 B-roll (ignition helicopter, fire, smoke plume, field crews, aircraft).",
+  "id": "oa-firesense-fort-stewart",
+  "media": [
+   {
+    "credit": "NASA FireSense B-roll, Fort Stewart, Georgia, April 2025 (SVS 14838)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14838"
+   }
+  ],
+  "primary_sources": [
+   "https://svs.gsfc.nasa.gov/14838",
+   "https://svs.gsfc.nasa.gov/14894"
+  ],
+  "source": "Daily pipeline 2026-12-15; SVS research; facts from NASA SVS 14838/14894 (transcript); vidIQ not used",
+  "status": "candidate",
+  "title": "A Helicopter Set This Forest on Fire. NASA Flew In to Watch."
+ },
+ "updated_at": "2026-12-15T04:32:15Z",
+ "versions": [
+  {
+   "captions_sha256": "e9bf63accc7f10435b07c7b5541822355cdb8245e991a947e33bce79a2a62fa9",
+   "created_at": "2026-12-15T04:31:03Z",
+   "description": "A prescribed burn by helicopter: ping pong ball sized spheres that ignite 30 to 40 seconds after they drop, filmed by NASA at Fort Stewart, a U.S. Army base in Georgia, in April 2025. The base burns its pine forest every two to three years to keep fuel low, so wildfires are easy to stop, and to keep habitat for animals like the gopher tortoise. A block of 1,200 to 1,300 acres can burn in about 45 minutes. NASA's FireSense team flew three crewed aircraft with four sensors over the burns. AVIRIS-3 splits light into hundreds of wavelengths and sent fire maps to ground crews within about three to five minutes.\n\nIn this episode:\n0:00 A forest burned on purpose\n0:10 Why Fort Stewart burns\n0:21 How a helicopter lights a fire\n0:42 NASA's FireSense aircraft\n0:57 Fire maps in minutes\n\nSources:\n- NASA SVS 14838, NASA FireSense at Fort Stewart (April 14-20, 2025): https://svs.gsfc.nasa.gov/14838\n- NASA SVS 14894, NASA Flew Over a Fire to Better Understand Future Ones (Sept. 2025; facts from its interviews): https://svs.gsfc.nasa.gov/14894\n\nFootage: NASA public domain B-roll (SVS 14838); visuals only, no original audio; smoke plume shots sped up. NASA and the U.S. Army do not endorse this video. Graphics: Orbital Atlas illustrations.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#PrescribedFire #Wildfire #NASA #Georgia #OrbitalAtlas",
+   "duration_s": 90.6,
+   "files": {
+    "captions": "/home/user/work/oa_fire/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_fire/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_fire/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "prescribed burn helicopter ping pong balls",
+    "prescribed burn",
+    "prescribed fire",
+    "nasa firesense prescribed fire",
+    "fort stewart",
+    "aerial ignition",
+    "wildfire",
+    "aviris-3",
+    "nasa aircraft",
+    "longleaf pine",
+    "why do they burn forests on purpose",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "3438005b3c4d98048606051f194af0aced47632d2dd3dcea4b9ff63bc5eca14c",
+   "title": "They Set This Forest on Fire on Purpose. NASA Flew Over to Watch.",
+   "version_hash": "ecc2746f5ae39f3a8083feaca3bdefe0cd98f8573b52d89445bbce528b80b81f",
+   "video_sha256": "d8abba2a3aedb3cb131376af391c401b4410f538e6c9dcc9bf0e5fad80965541"
+  }
+ ]
+}
