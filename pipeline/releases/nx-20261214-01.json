@@ -29,6 +29,20 @@
    "release": "nx-20261214-01",
    "shown_at": "2026-12-14T03:38:33Z",
    "slot": "2026-12-15T01:00:00Z",
+   "status": "void",
+   "version": 1,
+   "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+   "video_id": "e7yYSHNmyYg",
+   "void_reason": "superseded by a newer card"
+  },
+  {
+   "card_id": "card-6bbdc3cb",
+   "code": "6BBDC3CB",
+   "expires_at": "2026-12-16T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdF4RWnzvp1sP5EqXaoFkRyQ",
+   "release": "nx-20261214-01",
+   "shown_at": "2026-12-15T04:02:00Z",
+   "slot": "2026-12-16T01:00:00Z",
    "status": "open",
    "version": 1,
    "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
@@ -97,6 +111,18 @@
    "event": "card",
    "slot": "2026-12-15T01:00:00Z",
    "version": 1
+  },
+  {
+   "at": "2026-12-15T04:02:00Z",
+   "event": "endscreen_pick",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2026-12-15T04:02:00Z",
+   "card_id": "card-6bbdc3cb",
+   "event": "card",
+   "slot": "2026-12-16T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261214-01",
@@ -160,7 +186,7 @@
   "status": "candidate",
   "title": "NASA Photographed Earth's Invisible Glow From a Million Miles Away"
  },
- "updated_at": "2026-12-14T08:15:24Z",
+ "updated_at": "2026-12-15T04:02:14Z",
  "versions": [
   {
    "captions_sha256": "7222a511898f82fca34ad0a905a940a13e01f7c85af7a4cf3ad464f01bb78423",
