@@ -1,0 +1,20 @@
+{
+ "key_id": "686cbf45d0ac3414",
+ "rid": "611093ae35e7",
+ "status": "sent",
+ "created_at": 1797309146,
+ "expires_at": 1797913946,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 1CB0757E (They Set This Forest on Fire on Purpose, слот 16.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 16.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/1CB0757E",
+  "link": "https://youtu.be/egfW5DIrC3E"
+ },
+ "sent_at": 1797309146,
+ "message_id": 68
+}
