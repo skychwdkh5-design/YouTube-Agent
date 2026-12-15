@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "46776bbd26d941768f8e17c66a09c307",
+  "approved_at": "2026-12-15T05:40:17Z",
+  "card_code": "88589854",
+  "card_id": "card-88589854",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd59oeDQfv6KJMqoWhHY5vaQ",
+  "publish_at": "2026-12-16T01:00:00Z",
+  "release": "nx-20261214-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
+  "video_id": "e7yYSHNmyYg",
+  "video_sha256": "a2f181766ebe4e18086cb574272832c42cc81ca45431ccba6c5f478828493109"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-14T03:36:29Z",
@@ -59,12 +77,20 @@
   {
    "card_id": "card-88589854",
    "code": "88589854",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-15T05:40:17Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd59oeDQfv6KJMqoWhHY5vaQ",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-16T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd59oeDQfv6KJMqoWhHY5vaQ",
    "release": "nx-20261214-01",
    "shown_at": "2026-12-15T05:39:57Z",
    "slot": "2026-12-16T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "49c4196d5c70c10ce3d2e12171eb1a2f361759554d51d838fff7c637dccf9b45",
    "video_id": "e7yYSHNmyYg"
@@ -163,6 +189,24 @@
    "event": "card",
    "slot": "2026-12-16T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "46776bbd26d941768f8e17c66a09c307",
+   "at": "2026-12-15T05:40:17Z",
+   "card_id": "card-88589854",
+   "event": "approved"
+  },
+  {
+   "approval_id": "46776bbd26d941768f8e17c66a09c307",
+   "at": "2026-12-15T05:40:17Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-15T05:42:10Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-16T01:00:00Z",
+   "video_id": "e7yYSHNmyYg"
   }
  ],
  "id": "nx-20261214-01",
@@ -181,9 +225,15 @@
   "video_id": "e7yYSHNmyYg"
  },
  "production_day": "2026-12-14",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-16T01:00:00Z",
+  "url": "https://youtu.be/e7yYSHNmyYg",
+  "verified_at": "2026-12-15T05:42:10Z",
+  "video_id": "e7yYSHNmyYg"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA Dec. 16, 2025: Carruthers Geocorona Observatory 'first light' images taken Nov. 17, 2025 from near Sun-Earth L1 (about 1 million miles toward the Sun) with Wide Field and Narrow Field Imagers, far-UV and Lyman-alpha; Lyman-alpha views show Earth in a fuzzy halo (geocorona = UV glow of hydrogen in the exosphere), Moon crisp. Launched Sept. 24, 2025 (launch footage not used: SpaceX). L1 orbit reached after Jan. 8, 2026 burn; two-year science mission planned from March 2026; goal 3D model of exosphere and its response to space weather. History: Apollo 16 (April 1972) Far Ultraviolet Camera by George Carruthers took first image of the geocorona, still on the Moon. ESA/NASA SOHO SWAN 2019: geocorona extends to about 630,000 km (~391,000 mi), ~50 Earth diameters, beyond the Moon.",
@@ -226,7 +276,7 @@
   "status": "candidate",
   "title": "NASA Photographed Earth's Invisible Glow From a Million Miles Away"
  },
- "updated_at": "2026-12-15T05:40:07Z",
+ "updated_at": "2026-12-15T05:42:10Z",
  "versions": [
   {
    "captions_sha256": "7222a511898f82fca34ad0a905a940a13e01f7c85af7a4cf3ad464f01bb78423",
