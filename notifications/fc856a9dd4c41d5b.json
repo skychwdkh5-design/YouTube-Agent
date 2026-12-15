@@ -1,0 +1,20 @@
+{
+ "key_id": "fc856a9dd4c41d5b",
+ "rid": "90711a1e70ee",
+ "status": "sent",
+ "created_at": 1797307365,
+ "expires_at": 1797912165,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 6BBDC3CB (Earth Has a Glow You Can't See, слот 16.12 08:00; слот 15.12 сорвался из-за сбоя)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 16.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/6BBDC3CB",
+  "link": "https://youtu.be/e7yYSHNmyYg"
+ },
+ "sent_at": 1797307365,
+ "message_id": 67
+}
