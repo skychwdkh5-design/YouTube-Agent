@@ -1,0 +1,20 @@
+{
+ "key_id": "ab2ada6338d2d653",
+ "rid": "fffccd0a33ee",
+ "status": "sent",
+ "created_at": 1797390589,
+ "expires_at": 1797995389,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 9A8931F4 (NASA Sent Robot Boats to Chase Ocean Swirls That Vanish in Hours, слот 17.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 17.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/9A8931F4",
+  "link": "https://youtu.be/ehLjaocd_QY"
+ },
+ "sent_at": 1797390589,
+ "message_id": 71
+}
