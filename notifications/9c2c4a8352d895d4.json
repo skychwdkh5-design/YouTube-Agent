@@ -1,0 +1,20 @@
+{
+ "key_id": "9c2c4a8352d895d4",
+ "rid": "7ba7765c7693",
+ "status": "sent",
+ "created_at": 1797391914,
+ "expires_at": 1797996714,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке C241629E (NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why., слот 17.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 17.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/C241629E",
+  "link": "https://youtu.be/Uxlct9PyVfk"
+ },
+ "sent_at": 1797391914,
+ "message_id": 72
+}
