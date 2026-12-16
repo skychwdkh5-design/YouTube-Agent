@@ -1,0 +1,184 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-16T03:08:10Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-16T03:08:10Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-16T02:47:48Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-16T02:48:24Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "70c3623d726975065ccbd23b9fdbe473ae99af03b0d37d2728c519652476cb1d"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-9a8931f4",
+   "code": "9A8931F4",
+   "expires_at": "2026-12-17T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdAvPCeTrniR33U2bBetzJqP",
+   "release": "oa-20261216-01",
+   "shown_at": "2026-12-16T03:09:17Z",
+   "slot": "2026-12-17T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "8578306e30ae9f14b08c259e664175be6de3aa7f6e15c20230fe0345c5917c70",
+   "video_id": "ehLjaocd_QY"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-16T02:47:43Z",
+ "endscreen": {
+  "title": "NASA Launches Rockets From an Island the Ocean Is Washing Away",
+  "video_id": "bKatbxPLG0w",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-16T02:47:43Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-16"
+  },
+  {
+   "at": "2026-12-16T02:47:48Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-16T02:48:24Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-16T03:08:10Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-16T03:08:10Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-16T03:08:10Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "8578306e30ae"
+  },
+  {
+   "at": "2026-12-16T03:08:10Z",
+   "branch": "pipeline-media/oa-20261216-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-16T03:09:14Z",
+   "event": "preview_ready",
+   "video_id": "ehLjaocd_QY"
+  },
+  {
+   "at": "2026-12-16T03:09:14Z",
+   "event": "endscreen_pick",
+   "video_id": "bKatbxPLG0w"
+  },
+  {
+   "at": "2026-12-16T03:09:17Z",
+   "card_id": "card-9a8931f4",
+   "event": "card",
+   "slot": "2026-12-17T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261216-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-16T03:09:14Z",
+  "privacy": "private",
+  "url": "https://youtu.be/ehLjaocd_QY",
+  "version": 1,
+  "version_hash": "8578306e30ae9f14b08c259e664175be6de3aa7f6e15c20230fe0345c5917c70",
+  "video_id": "ehLjaocd_QY"
+ },
+ "production_day": "2026-12-16",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA S-MODE (Sub-Mesoscale Ocean Dynamics Experiment), Earth Venture suborbital mission off San Francisco. Facts: NASA 2022-10-11 'NASA's S-MODE Field Campaign Deploys to the Pacific Ocean' (eddies up to 6.2 mi / 10 km, change within hours; patch of sea 110 nautical miles off San Francisco; 28 days; surface layer ~2% of ocean; some estimates: net effect on vertical heat exchange an order of magnitude larger than greenhouse energy imbalance; King Air B200 DopplerScatt at 28,000 ft; PRISM on Gulfstream III, hundreds of wavelengths; MASS on Twin Otter; R/V Bold Horizon from Newport, Oregon, cruises 5 mph); NASA 2021-10-26 pilot deployment (Saildrones from SF Bay/Alameda, four Wave Gliders, heat/nutrients/oxygen/carbon to deeper layers); SVS 14242/13978 transcripts (eyes in the sky direct ship; radiosondes because ocean can affect weather). Footage: SVS 13978 Aircraft and Saildrone B-roll (Oct 2021 pilot) + SVS 14242 film visuals (Bold Horizon, Newport OR, Oct 2022) + SVS 13978 film visuals.",
+  "id": "oa-smode-ocean-swirls",
+  "media": [
+   {
+    "credit": "NASA S-MODE B-roll, San Francisco Bay, Oct 2021 (SVS 13978)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/13978"
+   },
+   {
+    "credit": "NASA S-MODE, Newport, Oregon, Oct 2022 (SVS 14242)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14242"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/centers-and-facilities/jpl/nasas-s-mode-field-campaign-deploys-to-the-pacific-ocean/",
+   "https://www.nasa.gov/science-research/earth-science/instruments-in-the-sea-and-sky-nasas-s-mode-mission-kicks-off-1st-deployment/",
+   "https://svs.gsfc.nasa.gov/13978",
+   "https://svs.gsfc.nasa.gov/14242"
+  ],
+  "source": "Daily pipeline 2026-12-16; SVS research; facts from nasa.gov S-MODE articles; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Sent Robot Boats to Chase Ocean Swirls That Vanish in Hours"
+ },
+ "updated_at": "2026-12-16T03:09:32Z",
+ "versions": [
+  {
+   "captions_sha256": "9519aa8db8cad6751c8eb8d6d9ec841265e1f2f3ad3d7d9a8ec9cda20b5c579a",
+   "created_at": "2026-12-16T03:08:10Z",
+   "description": "Ocean swirls, small eddies up to about six miles (10 km) across, can change within hours, and NASA's S-MODE mission chased them off San Francisco with planes, a research ship and robot boats. These swirls move heat, nutrients, oxygen and carbon from the surface into the deeper ocean; some estimates say their effect on heat moving up and down is an order of magnitude larger than the energy imbalance from the greenhouse effect. In fall 2022 the team worked a patch of sea about 110 nautical miles off San Francisco for 28 days. The R/V Bold Horizon cruises at about 5 mph, so aircraft (a King Air B200 with the DopplerScatt radar at 28,000 feet, a Twin Otter and a Gulfstream III with PRISM) pointed the ship, Saildrones and Wave Gliders to the right spots.\n\nIn this episode:\n0:00 Swirls that vanish in hours\n0:17 Why small ocean swirls matter\n0:30 28 days off San Francisco\n0:47 NASA's planes\n1:01 The race to the swirl\n\nSources:\n- NASA, NASA's S-MODE Field Campaign Deploys to the Pacific Ocean (Oct. 11, 2022): https://www.nasa.gov/centers-and-facilities/jpl/nasas-s-mode-field-campaign-deploys-to-the-pacific-ocean/\n- NASA, Instruments in the Sea and Sky: NASA's S-MODE Mission Kicks off 1st Deployment (Oct. 26, 2021): https://www.nasa.gov/science-research/earth-science/instruments-in-the-sea-and-sky-nasas-s-mode-mission-kicks-off-1st-deployment/\n- NASA SVS 13978 (B-roll and video, Oct. 2021): https://svs.gsfc.nasa.gov/13978\n- NASA SVS 14242, A Month at Sea (Oct. 2022): https://svs.gsfc.nasa.gov/14242\n\nFootage: NASA public domain footage (SVS 13978, 14242); visuals only, no original audio. Third-party shots in those videos are not used. NASA does not endorse this video. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#OceanSwirls #Oceanography #NASA #SanFrancisco #OrbitalAtlas",
+   "duration_s": 98.4,
+   "files": {
+    "captions": "/home/user/work/oa_smode/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_smode/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_smode/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "ocean swirls eddies nasa",
+    "ocean eddies",
+    "submesoscale eddies",
+    "nasa s-mode mission",
+    "s-mode",
+    "saildrone",
+    "saildrone golden gate bridge",
+    "wave glider",
+    "oceanography",
+    "nasa king air",
+    "dopplerscatt",
+    "ocean currents",
+    "climate",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "7d2a77fe6b6d6ee56ad06200dbe0a9d6eb5d7909ce038b96c199a0bfbf71726a",
+   "title": "NASA Sent Robot Boats to Chase Ocean Swirls That Vanish in Hours",
+   "version_hash": "8578306e30ae9f14b08c259e664175be6de3aa7f6e15c20230fe0345c5917c70",
+   "video_sha256": "e231b1fb2a036f81156abcd5ae57bc47fd3bfd6ec83e0b83485f7853de8bf1ab"
+  }
+ ]
+}

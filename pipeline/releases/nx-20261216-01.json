@@ -1,0 +1,73 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-16T02:59:33Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-16T02:59:37Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "3c408051fde105607f0d15543d236fab6d3f48bca073d7eecd01d6a654bf26c0"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-16T02:59:26Z",
+ "events": [
+  {
+   "at": "2026-12-16T02:59:26Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-16"
+  },
+  {
+   "at": "2026-12-16T02:59:33Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-16T02:59:37Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261216-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-16",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "EXCITE (EXoplanet Climate Infrared TElescope) balloon telescope for hot Jupiters, ready for its Antarctic long-duration flight (NASA Science, Dec 9/11 2026: passed readiness review, waiting for weather near McMurdo / LDB facility; 132,000 ft above 99.5% of atmosphere; hot Jupiters orbit once every few days, tidally locked; measures heat from dayside to nightside and water, methane, CO2; WASP-43 b 22-hour orbit took 60 h Hubble + 46 h Spitzer in 2014; near South Pole target stars don't set; detector a flight-standard spare for Webb NIRSpec, cryostat ~-350 F; 1-4 microns; 50 milliarcsecond pointing). Footage: SVS 14726 2024 test-flight launch (Fort Sumner, NM, Aug 31 2024) and helicopter recovery (vertical), SVS 14727 drone views of EXCITE at Fort Sumner (Aug 2024) and HASP balloon launch (labelled other balloon).",
+  "id": "nx-excite-antarctic-balloon",
+  "media": [
+   {
+    "credit": "NASA EXCITE 2024 launch and recovery (SVS 14726)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14726"
+   },
+   {
+    "credit": "NASA/Francis Reddy drone views, Fort Sumner NM 2024 (SVS 14727)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14727"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+   "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "https://svs.gsfc.nasa.gov/14726",
+   "https://svs.gsfc.nasa.gov/14727"
+  ],
+  "source": "Daily pipeline 2026-12-16; SVS research; facts from NASA Science Dec 2026; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why."
+ },
+ "updated_at": "2026-12-16T02:59:37Z",
+ "versions": []
+}
