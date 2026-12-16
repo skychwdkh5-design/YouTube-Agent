@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "30035c1a46f1446f8d130cef24188474",
+  "approved_at": "2026-12-16T04:11:56Z",
+  "card_code": "C241629E",
+  "card_id": "card-c241629e",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEXqagyw8YET1mfAyTQHUji",
+  "publish_at": "2026-12-17T01:00:00Z",
+  "release": "nx-20261216-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "4a53394702c8023d3cef5fbdc8d7744820e1ba7bc6f4b2fc73cbadf93f95756b",
+  "video_id": "Uxlct9PyVfk",
+  "video_sha256": "ee8751e463336586d3980d7fc265ce2df8525490637733fe57343ab42ad1e616"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-16T03:20:58Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-c241629e",
    "code": "C241629E",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-16T04:11:56Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEXqagyw8YET1mfAyTQHUji",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-17T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEXqagyw8YET1mfAyTQHUji",
    "release": "nx-20261216-01",
    "shown_at": "2026-12-16T03:31:21Z",
    "slot": "2026-12-17T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "4a53394702c8023d3cef5fbdc8d7744820e1ba7bc6f4b2fc73cbadf93f95756b",
    "video_id": "Uxlct9PyVfk"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-17T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "30035c1a46f1446f8d130cef24188474",
+   "at": "2026-12-16T04:11:56Z",
+   "card_id": "card-c241629e",
+   "event": "approved"
+  },
+  {
+   "approval_id": "30035c1a46f1446f8d130cef24188474",
+   "at": "2026-12-16T04:11:57Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-16T04:13:33Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-17T01:00:00Z",
+   "video_id": "Uxlct9PyVfk"
   }
  ],
  "id": "nx-20261216-01",
@@ -115,9 +159,15 @@
   "video_id": "Uxlct9PyVfk"
  },
  "production_day": "2026-12-16",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-17T01:00:00Z",
+  "url": "https://youtu.be/Uxlct9PyVfk",
+  "verified_at": "2026-12-16T04:13:33Z",
+  "video_id": "Uxlct9PyVfk"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "EXCITE (EXoplanet Climate Infrared TElescope) balloon telescope for hot Jupiters, ready for its Antarctic long-duration flight (NASA Science, Dec 9/11 2026: passed readiness review, waiting for weather near McMurdo / LDB facility; 132,000 ft above 99.5% of atmosphere; hot Jupiters orbit once every few days, tidally locked; measures heat from dayside to nightside and water, methane, CO2; WASP-43 b 22-hour orbit took 60 h Hubble + 46 h Spitzer in 2014; near South Pole target stars don't set; detector a flight-standard spare for Webb NIRSpec, cryostat ~-350 F; 1-4 microns; 50 milliarcsecond pointing). Footage: SVS 14726 2024 test-flight launch (Fort Sumner, NM, Aug 31 2024) and helicopter recovery (vertical), SVS 14727 drone views of EXCITE at Fort Sumner (Aug 2024) and HASP balloon launch (labelled other balloon).",
@@ -146,7 +196,7 @@
   "status": "candidate",
   "title": "NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why."
  },
- "updated_at": "2026-12-16T03:31:42Z",
+ "updated_at": "2026-12-16T04:13:33Z",
  "versions": [
   {
    "captions_sha256": "822f3f3a2825e5446196565f68fd2101705d8182db4efb7d248ebef4f16ed434",
