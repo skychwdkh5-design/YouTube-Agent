@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-16T03:20:58Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-16T03:20:58Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-16T02:59:33Z",
    "script": "script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-c241629e",
+   "code": "C241629E",
+   "expires_at": "2026-12-17T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEXqagyw8YET1mfAyTQHUji",
+   "release": "nx-20261216-01",
+   "shown_at": "2026-12-16T03:31:21Z",
+   "slot": "2026-12-17T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "4a53394702c8023d3cef5fbdc8d7744820e1ba7bc6f4b2fc73cbadf93f95756b",
+   "video_id": "Uxlct9PyVfk"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-16T02:59:26Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-16T02:59:26Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-16T02:59:37Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-16T03:20:58Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-16T03:20:58Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-16T03:20:58Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "4a53394702c8"
+  },
+  {
+   "at": "2026-12-16T03:21:04Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261216-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-16T03:31:17Z",
+   "event": "preview_ready",
+   "video_id": "Uxlct9PyVfk"
+  },
+  {
+   "at": "2026-12-16T03:31:21Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
+  },
+  {
+   "at": "2026-12-16T03:31:21Z",
+   "card_id": "card-c241629e",
+   "event": "card",
+   "slot": "2026-12-17T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261216-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-16T03:31:17Z",
+  "privacy": "private",
+  "url": "https://youtu.be/Uxlct9PyVfk",
+  "version": 1,
+  "version_hash": "4a53394702c8023d3cef5fbdc8d7744820e1ba7bc6f4b2fc73cbadf93f95756b",
+  "video_id": "Uxlct9PyVfk"
+ },
  "production_day": "2026-12-16",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "EXCITE (EXoplanet Climate Infrared TElescope) balloon telescope for hot Jupiters, ready for its Antarctic long-duration flight (NASA Science, Dec 9/11 2026: passed readiness review, waiting for weather near McMurdo / LDB facility; 132,000 ft above 99.5% of atmosphere; hot Jupiters orbit once every few days, tidally locked; measures heat from dayside to nightside and water, methane, CO2; WASP-43 b 22-hour orbit took 60 h Hubble + 46 h Spitzer in 2014; near South Pole target stars don't set; detector a flight-standard spare for Webb NIRSpec, cryostat ~-350 F; 1-4 microns; 50 milliarcsecond pointing). Footage: SVS 14726 2024 test-flight launch (Fort Sumner, NM, Aug 31 2024) and helicopter recovery (vertical), SVS 14727 drone views of EXCITE at Fort Sumner (Aug 2024) and HASP balloon launch (labelled other balloon).",
@@ -68,6 +146,38 @@
   "status": "candidate",
   "title": "NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why."
  },
- "updated_at": "2026-12-16T03:19:00Z",
- "versions": []
+ "updated_at": "2026-12-16T03:31:42Z",
+ "versions": [
+  {
+   "captions_sha256": "822f3f3a2825e5446196565f68fd2101705d8182db4efb7d248ebef4f16ed434",
+   "created_at": "2026-12-16T03:20:58Z",
+   "description": "NASA's EXCITE balloon telescope is ready to fly over Antarctica to study hot Jupiters, giant gas planets that orbit their stars once every few days and are tidally locked, so one side never sees night. EXCITE (EXoplanet Climate Infrared TElescope) will measure how heat moves from the day side to the night side and track gases like water, methane and carbon dioxide. Watching a whole orbit is hard: in 2014, one full orbit of WASP-43 b took 60 hours of Hubble time and 46 hours of Spitzer time. Near the South Pole, EXCITE's target stars don't set. A helium balloon carries it to about 132,000 feet, above 99.5 percent of the atmosphere. Its detector is a flight-standard spare built for Webb, cooled to about minus 350 F, reading infrared light from 1 to 4 microns. In December 2026 it passed its readiness review in Antarctica and was waiting for launch weather.\n\nIn this episode:\n0:00 A telescope on a balloon\n0:12 Hot Jupiters\n0:25 Heat from day to night\n0:39 Why one orbit is hard to watch\n0:50 Why Antarctica\n1:06 The Webb spare detector\n1:18 Waiting for weather\n\nSources:\n- NASA Science, NASA's EXCITE Balloon Mission Ready for Antarctic Flight (Dec. 2026): https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/\n- NASA, NASA Kicks Off 2026-2027 Antarctic Balloon Season (Dec. 9, 2026): https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/\n- NASA SVS 14726, EXCITE 2024: Launch and Recovery: https://svs.gsfc.nasa.gov/14726\n- NASA SVS 14727, Fort Sumner, New Mexico: 2024 Drone Views: https://svs.gsfc.nasa.gov/14727\n\nFootage: NASA public domain (SVS 14726, 14727), from the 2024 test flight in New Mexico, not Antarctica; some shots show another balloon (HASP) at the same facility and are labelled. Visuals only, no original audio. NASA does not endorse this video. Graphics: NEXORA illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#EXCITE #Exoplanets #NASA #Antarctica #NEXORA",
+   "duration_s": 113.0,
+   "files": {
+    "captions": "/home/user/work/nx_excite/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_excite/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_excite/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa balloon telescope antarctica",
+    "nasa excite balloon telescope",
+    "excite telescope",
+    "hot jupiter tidally locked",
+    "hot jupiter",
+    "exoplanet atmosphere",
+    "scientific balloon",
+    "wasp-43b",
+    "antarctica balloon launch",
+    "webb telescope",
+    "infrared telescope",
+    "exoplanets",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "be7b11793237d68b21f9a1b0920bf31393e841f63d419bf270df19981539aa45",
+   "title": "NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why.",
+   "version_hash": "4a53394702c8023d3cef5fbdc8d7744820e1ba7bc6f4b2fc73cbadf93f95756b",
+   "video_sha256": "ee8751e463336586d3980d7fc265ce2df8525490637733fe57343ab42ad1e616"
+  }
+ ]
 }
