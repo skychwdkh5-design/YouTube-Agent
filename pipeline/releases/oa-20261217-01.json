@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "ec8f3f7f7d81481c8c1e96c48a441d1f",
+  "approved_at": "2026-12-17T03:39:12Z",
+  "card_code": "53960630",
+  "card_id": "card-53960630",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7y7KFuYwybPa6dN7gnuHp9",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "release": "oa-20261217-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "e01e681b3063216e91077d62fefe1f3906923b48f58391d93488228ab3a56ec2",
+  "video_id": "HsweCTSobmo",
+  "video_sha256": "39f50f51091f74fe6c2080ffca6eaf34e3c40741c5329fca35d8ef8a8b74193b"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-17T03:13:06Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-53960630",
    "code": "53960630",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-17T03:39:12Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7y7KFuYwybPa6dN7gnuHp9",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-18T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7y7KFuYwybPa6dN7gnuHp9",
    "release": "oa-20261217-01",
    "shown_at": "2026-12-17T03:16:37Z",
    "slot": "2026-12-18T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "e01e681b3063216e91077d62fefe1f3906923b48f58391d93488228ab3a56ec2",
    "video_id": "HsweCTSobmo"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-18T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "ec8f3f7f7d81481c8c1e96c48a441d1f",
+   "at": "2026-12-17T03:39:12Z",
+   "card_id": "card-53960630",
+   "event": "approved"
+  },
+  {
+   "approval_id": "ec8f3f7f7d81481c8c1e96c48a441d1f",
+   "at": "2026-12-17T03:39:13Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261217-01"
+  },
+  {
+   "at": "2026-12-17T03:40:52Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-18T01:00:00Z",
+   "video_id": "HsweCTSobmo"
   }
  ],
  "id": "oa-20261217-01",
@@ -115,9 +159,15 @@
   "video_id": "HsweCTSobmo"
  },
  "production_day": "2026-12-17",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "url": "https://youtu.be/HsweCTSobmo",
+  "verified_at": "2026-12-17T03:40:52Z",
+  "video_id": "HsweCTSobmo"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA ATom (Atmospheric Tomography Mission), Earth Venture suborbital, DC-8 flying laboratory. Facts: NASA Jan 26 2017 'NASA Airborne Mission Chases Air Pollution Through the Seasons' (more than 20 instruments, more than 200 gases plus particles, vertical profiles from 500 ft above the ocean to 35,000 ft, Alaska down the Pacific toward New Zealand/Antarctica, southern tip of South America, Greenland; nine stops over 28 days; 4 deployments through 2018; >100 people; methane, tropospheric ozone, black carbon; southern atmosphere cleaner; winter pollution from Europe, US, Canada, northern China, Russia accumulates in the Arctic); ORNL DAAC ATom flight schedule (ATom-1 Jul 29-Aug 23 2016, ATom-2 Jan 26-Feb 21 2017, ATom-3 Sep 28-Oct 26 2017, ATom-4 Apr 24-May 21 2018); NOAA CSL 2018 (all four seasons, Arctic to Antarctic); SVS 12966 transcripts (window-plate inlets, laser formaldehyde instrument, methane lifetime, aerosols: desert dust, sea spray; few places humans have not impacted); SVS 12488 B-roll (Jul 28 2016 Palmdale-equator flight). Footage: SVS 12488 ATom B-roll (Steve Parcel, Arcata/NASA) + SVS 12966 film visuals (Michael J. Agnew, Arcata/NASA), visuals only.",
@@ -147,7 +197,7 @@
   "status": "candidate",
   "title": "NASA Flew a Jet Around the World Just to Sniff the Air"
  },
- "updated_at": "2026-12-17T03:16:50Z",
+ "updated_at": "2026-12-17T03:40:52Z",
  "versions": [
   {
    "captions_sha256": "c66257da30742b3becc8e63d10c5726dfe83b2f82e967cca6a9bf986e51d9fad",

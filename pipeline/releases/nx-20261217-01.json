@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "3e230d9acedf443485f4442ef6a9a62b",
+  "approved_at": "2026-12-17T03:39:12Z",
+  "card_code": "9E3B07F2",
+  "card_id": "card-9e3b07f2",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd42C2g7gvrDh4ZLucr6u8pv",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "release": "nx-20261217-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "31940240f41d3a6751d3dd8053ee8e034a59c322033718d2311c16b5db8f44f8",
+  "video_id": "cRG9p_hFSmg",
+  "video_sha256": "770dd575fcb11367888be0982fa73ea0b420b86b84654c6d0ed7dee7ac0809bb"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-17T03:33:58Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-9e3b07f2",
    "code": "9E3B07F2",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-17T03:39:12Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd42C2g7gvrDh4ZLucr6u8pv",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-18T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd42C2g7gvrDh4ZLucr6u8pv",
    "release": "nx-20261217-01",
    "shown_at": "2026-12-17T03:36:46Z",
    "slot": "2026-12-18T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "31940240f41d3a6751d3dd8053ee8e034a59c322033718d2311c16b5db8f44f8",
    "video_id": "cRG9p_hFSmg"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-18T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "3e230d9acedf443485f4442ef6a9a62b",
+   "at": "2026-12-17T03:39:12Z",
+   "card_id": "card-9e3b07f2",
+   "event": "approved"
+  },
+  {
+   "approval_id": "3e230d9acedf443485f4442ef6a9a62b",
+   "at": "2026-12-17T03:39:15Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-17T03:40:52Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-18T01:00:00Z",
+   "video_id": "cRG9p_hFSmg"
   }
  ],
  "id": "nx-20261217-01",
@@ -115,9 +159,15 @@
   "video_id": "cRG9p_hFSmg"
  },
  "production_day": "2026-12-17",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-18T01:00:00Z",
+  "url": "https://youtu.be/cRG9p_hFSmg",
+  "verified_at": "2026-12-17T03:40:52Z",
+  "video_id": "cRG9p_hFSmg"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "James Webb Space Telescope mirror alignment: the first star HD 84406 imaged 18 times (Feb 2022). Facts: NASA Webb blog Feb 11 2022 'Photons Received: Webb Sees Its First Star - 18 Times' (capture began Feb 2 2022, NIRCam, 156 positions, 1,560 images, 54 GB, nearly 25 hours, all 18 segments found within first six hours, area about the size of the full Moon, HD 84406 in Ursa Major chosen because isolated, next month segments adjusted until single star); SVS 14100 mirror alignment update transcript (images came in middle of the night, 18 separate telescopes, selfie with special lens in NIRCam); NASA Mar 16 2022 press release (fine phasing completed March 11 2022); first full-color images July 2022; primary mirror 6.5 m / 21 ft, 18 gold-coated beryllium segments. Footage: SVS 14248 'first star 18 times' B-roll (NASA, Michael McClare), SVS 14251, SVS 13755 Webb media B-roll reel, SVS 14100 mosaic animation (visuals only).",
@@ -146,7 +196,7 @@
   "status": "candidate",
   "title": "Webb's First Photo Showed the Same Star 18 Times. Here's Why."
  },
- "updated_at": "2026-12-17T03:37:04Z",
+ "updated_at": "2026-12-17T03:40:52Z",
  "versions": [
   {
    "captions_sha256": "d67ebcd7961d52dffc3a2d9e8dce9e229531cc32517ece8b1dc7755d77a39e9d",
