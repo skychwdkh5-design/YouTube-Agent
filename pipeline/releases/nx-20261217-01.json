@@ -1,15 +1,47 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-17T03:33:58Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-17T03:33:58Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-17T03:00:27Z",
    "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-17T03:33:58Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "0df243845bd357a353683b7e436ee2d91464552201a51430d9c8f34739581d9d"
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-9e3b07f2",
+   "code": "9E3B07F2",
+   "expires_at": "2026-12-18T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd42C2g7gvrDh4ZLucr6u8pv",
+   "release": "nx-20261217-01",
+   "shown_at": "2026-12-17T03:36:46Z",
+   "slot": "2026-12-18T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "31940240f41d3a6751d3dd8053ee8e034a59c322033718d2311c16b5db8f44f8",
+   "video_id": "cRG9p_hFSmg"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-17T03:00:20Z",
+ "endscreen": {
+  "title": "NASA Is Flying a Telescope Over Antarctica on a Balloon. Here's Why.",
+  "video_id": "Uxlct9PyVfk",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-17T03:00:20Z",
@@ -21,15 +53,71 @@
    "at": "2026-12-17T03:00:27Z",
    "event": "stage_done",
    "stage": "scripted"
+  },
+  {
+   "at": "2026-12-17T03:33:58Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-17T03:33:58Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-17T03:33:58Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-17T03:33:58Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "31940240f41d"
+  },
+  {
+   "at": "2026-12-17T03:34:06Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261217-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-17T03:36:43Z",
+   "event": "preview_ready",
+   "video_id": "cRG9p_hFSmg"
+  },
+  {
+   "at": "2026-12-17T03:36:46Z",
+   "event": "endscreen_pick",
+   "video_id": "Uxlct9PyVfk"
+  },
+  {
+   "at": "2026-12-17T03:36:46Z",
+   "card_id": "card-9e3b07f2",
+   "event": "card",
+   "slot": "2026-12-18T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261217-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-17T03:36:43Z",
+  "privacy": "private",
+  "url": "https://youtu.be/cRG9p_hFSmg",
+  "version": 1,
+  "version_hash": "31940240f41d3a6751d3dd8053ee8e034a59c322033718d2311c16b5db8f44f8",
+  "video_id": "cRG9p_hFSmg"
+ },
  "production_day": "2026-12-17",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "scripted",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "James Webb Space Telescope mirror alignment: the first star HD 84406 imaged 18 times (Feb 2022). Facts: NASA Webb blog Feb 11 2022 'Photons Received: Webb Sees Its First Star - 18 Times' (capture began Feb 2 2022, NIRCam, 156 positions, 1,560 images, 54 GB, nearly 25 hours, all 18 segments found within first six hours, area about the size of the full Moon, HD 84406 in Ursa Major chosen because isolated, next month segments adjusted until single star); SVS 14100 mirror alignment update transcript (images came in middle of the night, 18 separate telescopes, selfie with special lens in NIRCam); NASA Mar 16 2022 press release (fine phasing completed March 11 2022); first full-color images July 2022; primary mirror 6.5 m / 21 ft, 18 gold-coated beryllium segments. Footage: SVS 14248 'first star 18 times' B-roll (NASA, Michael McClare), SVS 14251, SVS 13755 Webb media B-roll reel, SVS 14100 mosaic animation (visuals only).",
@@ -58,6 +146,36 @@
   "status": "candidate",
   "title": "Webb's First Photo Showed the Same Star 18 Times. Here's Why."
  },
- "updated_at": "2026-12-17T03:00:27Z",
- "versions": []
+ "updated_at": "2026-12-17T03:37:04Z",
+ "versions": [
+  {
+   "captions_sha256": "d67ebcd7961d52dffc3a2d9e8dce9e229531cc32517ece8b1dc7755d77a39e9d",
+   "created_at": "2026-12-17T03:33:58Z",
+   "description": "Webb's first star showed up 18 times: in February 2022, NASA's James Webb Space Telescope pointed at the bright star HD 84406 in Ursa Major and saw it 18 times, once for each of its 18 gold-coated mirror segments. Before alignment, the segments acted like 18 separate telescopes. To find every copy, Webb pointed to 156 positions and took 1,560 images (54 gigabytes) over nearly 25 hours, across a patch of sky about the size of the full Moon; light from all 18 segments was found within the first six hours. Engineers then adjusted the mirrors over the following weeks until, by March 11, 2022, the 18 images became one sharp star. Webb's first full-color science images followed in July 2022.\n\nIn this episode:\n0:00 One star, 18 times\n0:12 Webb's 18 mirrors\n0:29 Picking the star\n0:40 The 25-hour search\n1:04 Stacking 18 into one\n\nSources:\n- NASA Webb blog, Photons Received: Webb Sees Its First Star - 18 Times (Feb. 11, 2022): https://science.nasa.gov/blogs/webb/2022/02/11/photons-received-webb-sees-its-first-star-18-times/\n- NASA, NASA's Webb Reaches Alignment Milestone, Optics Working Successfully (Mar. 16, 2022): https://www.nasa.gov/press-release/nasa-s-webb-reaches-alignment-milestone-optics-working-successfully/\n- NASA SVS 14100, Webb Mirror Alignment Update: https://science.nasa.gov/svs/the-james-webb-space-telescope-mirror-alignment-press-conference-update/\n- NASA SVS 14248, Webb first star 18 times B-roll: https://science.nasa.gov/svs/the-james-webb-space-telescope-first-star-18-times-b-roll/\n- NASA SVS 13755, Webb media B-roll reel: https://science.nasa.gov/svs/james-webb-space-telescope-media-resource-b-roll-and-time-lapse-reel/\n\nFootage and images: NASA and NASA/STScI, public domain; visuals only, no original audio. NASA does not endorse this video. Graphics: NEXORA illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#JamesWebb #Webb #SpaceTelescope #NASA #NEXORA",
+   "duration_s": 110.9,
+   "files": {
+    "captions": "/home/user/work/nx_18/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_18/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_18/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "webb first star 18 times",
+    "james webb mirror alignment",
+    "james webb telescope first image",
+    "james webb space telescope",
+    "webb telescope",
+    "hd 84406",
+    "webb mirror segments",
+    "space telescope",
+    "nasa webb",
+    "astronomy",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "6760f2e3e6333d5f5d35e0f1c0d321cbf1360f543cae3e15826fd84c4f08ef53",
+   "title": "Webb's First Photo Showed the Same Star 18 Times. Here's Why.",
+   "version_hash": "31940240f41d3a6751d3dd8053ee8e034a59c322033718d2311c16b5db8f44f8",
+   "video_sha256": "770dd575fcb11367888be0982fa73ea0b420b86b84654c6d0ed7dee7ac0809bb"
+  }
+ ]
 }
