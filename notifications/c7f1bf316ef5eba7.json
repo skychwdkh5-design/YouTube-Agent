@@ -1,0 +1,20 @@
+{
+ "key_id": "c7f1bf316ef5eba7",
+ "rid": "e40ef69e5058",
+ "status": "sent",
+ "created_at": 1797477423,
+ "expires_at": 1798082223,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 53960630 (NASA Flew a Jet Around the World Just to Sniff the Air, слот 18.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 18.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/53960630",
+  "link": "https://youtu.be/HsweCTSobmo"
+ },
+ "sent_at": 1797477423,
+ "message_id": 74
+}
