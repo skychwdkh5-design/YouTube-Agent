@@ -1,0 +1,184 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-17T03:13:06Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-17T03:13:06Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-17T02:50:07Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-17T03:13:06Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "cd58da272c13b7792fc75644de768964c526981775a1ab90059eb188cafb3f31"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-53960630",
+   "code": "53960630",
+   "expires_at": "2026-12-18T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd7y7KFuYwybPa6dN7gnuHp9",
+   "release": "oa-20261217-01",
+   "shown_at": "2026-12-17T03:16:37Z",
+   "slot": "2026-12-18T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "e01e681b3063216e91077d62fefe1f3906923b48f58391d93488228ab3a56ec2",
+   "video_id": "HsweCTSobmo"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-17T02:50:02Z",
+ "endscreen": {
+  "title": "This NASA Plane Flies Low to Sniff America's Farms",
+  "video_id": "FUYxlLfayqA",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-17T02:50:02Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-17"
+  },
+  {
+   "at": "2026-12-17T02:50:07Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-17T03:13:06Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-17T03:13:06Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-17T03:13:06Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-17T03:13:07Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "e01e681b3063"
+  },
+  {
+   "at": "2026-12-17T03:13:07Z",
+   "branch": "pipeline-media/oa-20261217-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-17T03:16:31Z",
+   "event": "preview_ready",
+   "video_id": "HsweCTSobmo"
+  },
+  {
+   "at": "2026-12-17T03:16:31Z",
+   "event": "endscreen_pick",
+   "video_id": "FUYxlLfayqA"
+  },
+  {
+   "at": "2026-12-17T03:16:37Z",
+   "card_id": "card-53960630",
+   "event": "card",
+   "slot": "2026-12-18T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261217-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-17T03:16:31Z",
+  "privacy": "private",
+  "url": "https://youtu.be/HsweCTSobmo",
+  "version": 1,
+  "version_hash": "e01e681b3063216e91077d62fefe1f3906923b48f58391d93488228ab3a56ec2",
+  "video_id": "HsweCTSobmo"
+ },
+ "production_day": "2026-12-17",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA ATom (Atmospheric Tomography Mission), Earth Venture suborbital, DC-8 flying laboratory. Facts: NASA Jan 26 2017 'NASA Airborne Mission Chases Air Pollution Through the Seasons' (more than 20 instruments, more than 200 gases plus particles, vertical profiles from 500 ft above the ocean to 35,000 ft, Alaska down the Pacific toward New Zealand/Antarctica, southern tip of South America, Greenland; nine stops over 28 days; 4 deployments through 2018; >100 people; methane, tropospheric ozone, black carbon; southern atmosphere cleaner; winter pollution from Europe, US, Canada, northern China, Russia accumulates in the Arctic); ORNL DAAC ATom flight schedule (ATom-1 Jul 29-Aug 23 2016, ATom-2 Jan 26-Feb 21 2017, ATom-3 Sep 28-Oct 26 2017, ATom-4 Apr 24-May 21 2018); NOAA CSL 2018 (all four seasons, Arctic to Antarctic); SVS 12966 transcripts (window-plate inlets, laser formaldehyde instrument, methane lifetime, aerosols: desert dust, sea spray; few places humans have not impacted); SVS 12488 B-roll (Jul 28 2016 Palmdale-equator flight). Footage: SVS 12488 ATom B-roll (Steve Parcel, Arcata/NASA) + SVS 12966 film visuals (Michael J. Agnew, Arcata/NASA), visuals only.",
+  "id": "oa-atom-dc8-sniff-air",
+  "media": [
+   {
+    "credit": "NASA ATom B-roll, July 2016 (SVS 12488)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/atom-b-roll/"
+   },
+   {
+    "credit": "NASA ATom, 2018 (SVS 12966)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/measuring-the-atmosphere-on-atoms-final-flight-around-the-world/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/feature/goddard/2017/nasa-airborne-mission-chases-air-pollution-through-the-seasons",
+   "https://daac.ornl.gov/ATOM/guides/ATom_nav.html",
+   "https://csl.noaa.gov/news/2018/235_0522.html",
+   "https://science.nasa.gov/svs/atom-b-roll/",
+   "https://science.nasa.gov/svs/measuring-the-atmosphere-on-atoms-final-flight-around-the-world/"
+  ],
+  "source": "Daily pipeline 2026-12-17; SVS research; facts from nasa.gov, ORNL DAAC, NOAA; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Flew a Jet Around the World Just to Sniff the Air"
+ },
+ "updated_at": "2026-12-17T03:16:50Z",
+ "versions": [
+  {
+   "captions_sha256": "c66257da30742b3becc8e63d10c5726dfe83b2f82e967cca6a9bf986e51d9fad",
+   "created_at": "2026-12-17T03:13:07Z",
+   "description": "NASA's DC-8 flying laboratory flew around the world on the ATom mission, diving to 500 feet over the ocean and climbing to 35,000 feet to sample the air. ATom, the Atmospheric Tomography Mission, sliced through the atmosphere from top to bottom: from Alaska down the Pacific past New Zealand toward Antarctica, around the southern tip of South America and north up the Atlantic to Greenland. More than 20 instruments measured over 200 gases plus particles such as desert dust and sea spray. The team flew four loops from 2016 to 2018, one in each season, to check how methane, ozone and soot move around the planet.\n\nIn this episode:\n0:00 A jet that sniffs the air\n0:12 A CT scan of the whole sky\n0:26 From 500 to 35,000 feet\n0:43 How the plane breathes in air\n0:54 Pollution far from land\n1:14 Four loops, four seasons\n\nSources:\n- NASA, NASA Airborne Mission Chases Air Pollution Through the Seasons (Jan. 26, 2017): https://www.nasa.gov/feature/goddard/2017/nasa-airborne-mission-chases-air-pollution-through-the-seasons\n- ORNL DAAC, ATom flight tracks and schedule: https://daac.ornl.gov/ATOM/guides/ATom_nav.html\n- NOAA Chemical Sciences Laboratory, ATom completes final deployment (May 2018): https://csl.noaa.gov/news/2018/235_0522.html\n- NASA SVS 12488, ATom B-roll: https://science.nasa.gov/svs/atom-b-roll/\n- NASA SVS 12966, Measuring the Atmosphere on ATom's Final Flight Around the World: https://science.nasa.gov/svs/measuring-the-atmosphere-on-atoms-final-flight-around-the-world/\n\nFootage: NASA public domain footage (SVS 12488, 12966); visuals only, no original audio. NASA does not endorse this video. Graphics and maps: Orbital Atlas illustrations, routes simplified, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#NASA #AirPollution #DC8 #Atmosphere #OrbitalAtlas",
+   "duration_s": 106.9,
+   "files": {
+    "captions": "/home/user/work/oa_atom/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_atom/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_atom/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa dc-8 flying laboratory",
+    "nasa atom mission",
+    "atmospheric tomography mission",
+    "plane that measures air pollution",
+    "nasa dc-8",
+    "air pollution",
+    "methane",
+    "ozone",
+    "black carbon",
+    "atmosphere",
+    "airborne science",
+    "climate",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "2ef191f0fe71773d0ab550a495a53ec44830b43094b8f0a98f3df51d3ff8e431",
+   "title": "NASA Flew a Jet Around the World Just to Sniff the Air",
+   "version_hash": "e01e681b3063216e91077d62fefe1f3906923b48f58391d93488228ab3a56ec2",
+   "video_sha256": "39f50f51091f74fe6c2080ffca6eaf34e3c40741c5329fca35d8ef8a8b74193b"
+  }
+ ]
+}

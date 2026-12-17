@@ -1,0 +1,63 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-17T03:00:27Z",
+   "script": "script.md"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-17T03:00:20Z",
+ "events": [
+  {
+   "at": "2026-12-17T03:00:20Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-17"
+  },
+  {
+   "at": "2026-12-17T03:00:27Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  }
+ ],
+ "id": "nx-20261217-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-17",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "scripted",
+ "test": false,
+ "topic": {
+  "angle": "James Webb Space Telescope mirror alignment: the first star HD 84406 imaged 18 times (Feb 2022). Facts: NASA Webb blog Feb 11 2022 'Photons Received: Webb Sees Its First Star - 18 Times' (capture began Feb 2 2022, NIRCam, 156 positions, 1,560 images, 54 GB, nearly 25 hours, all 18 segments found within first six hours, area about the size of the full Moon, HD 84406 in Ursa Major chosen because isolated, next month segments adjusted until single star); SVS 14100 mirror alignment update transcript (images came in middle of the night, 18 separate telescopes, selfie with special lens in NIRCam); NASA Mar 16 2022 press release (fine phasing completed March 11 2022); first full-color images July 2022; primary mirror 6.5 m / 21 ft, 18 gold-coated beryllium segments. Footage: SVS 14248 'first star 18 times' B-roll (NASA, Michael McClare), SVS 14251, SVS 13755 Webb media B-roll reel, SVS 14100 mosaic animation (visuals only).",
+  "id": "nx-webb-first-star-18-times",
+  "media": [
+   {
+    "credit": "NASA Webb first star B-roll, Feb 2022 (SVS 14248)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/the-james-webb-space-telescope-first-star-18-times-b-roll/"
+   },
+   {
+    "credit": "NASA Webb media B-roll reel (SVS 13755)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/james-webb-space-telescope-media-resource-b-roll-and-time-lapse-reel/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/blogs/webb/2022/02/11/photons-received-webb-sees-its-first-star-18-times/",
+   "https://www.nasa.gov/press-release/nasa-s-webb-reaches-alignment-milestone-optics-working-successfully/",
+   "https://science.nasa.gov/svs/the-james-webb-space-telescope-first-star-18-times-b-roll/",
+   "https://science.nasa.gov/svs/james-webb-space-telescope-media-resource-b-roll-and-time-lapse-reel/"
+  ],
+  "source": "Daily pipeline 2026-12-17; SVS research; facts from NASA Webb blog and press release; vidIQ not used",
+  "status": "candidate",
+  "title": "Webb's First Photo Showed the Same Star 18 Times. Here's Why."
+ },
+ "updated_at": "2026-12-17T03:00:27Z",
+ "versions": []
+}
