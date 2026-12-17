@@ -1,0 +1,20 @@
+{
+ "key_id": "98f76c6969edbbd5",
+ "rid": "c791619680ab",
+ "status": "sent",
+ "created_at": 1797478637,
+ "expires_at": 1798083437,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 9E3B07F2 (Webb's First Photo Showed the Same Star 18 Times, слот 18.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 18.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/9E3B07F2",
+  "link": "https://youtu.be/cRG9p_hFSmg"
+ },
+ "sent_at": 1797478637,
+ "message_id": 75
+}
