@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "8d75bfc947be450f9e33f122da55d28a",
+  "approved_at": "2026-12-18T03:17:14Z",
+  "card_code": "DC3549A4",
+  "card_id": "card-dc3549a4",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd89jYGNvX6vJDT1fPdXnRRi",
+  "publish_at": "2026-12-19T01:00:00Z",
+  "release": "nx-20261218-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "fc35b05e5be3fd42bc2c04fcaf1dc4b1b1788e384505526b433a1437774c75bd",
+  "video_id": "7ebyWCbkwtg",
+  "video_sha256": "b564d2bfcfb7ca0c0fa39abba1c9b390e7c0ca8f431444ee7fcda1a065f7032a"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-18T03:12:55Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-dc3549a4",
    "code": "DC3549A4",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-18T03:17:14Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd89jYGNvX6vJDT1fPdXnRRi",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-19T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd89jYGNvX6vJDT1fPdXnRRi",
    "release": "nx-20261218-01",
    "shown_at": "2026-12-18T03:15:44Z",
    "slot": "2026-12-19T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "fc35b05e5be3fd42bc2c04fcaf1dc4b1b1788e384505526b433a1437774c75bd",
    "video_id": "7ebyWCbkwtg"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-19T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "8d75bfc947be450f9e33f122da55d28a",
+   "at": "2026-12-18T03:17:14Z",
+   "card_id": "card-dc3549a4",
+   "event": "approved"
+  },
+  {
+   "approval_id": "8d75bfc947be450f9e33f122da55d28a",
+   "at": "2026-12-18T03:17:14Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-18T03:19:36Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-19T01:00:00Z",
+   "video_id": "7ebyWCbkwtg"
   }
  ],
  "id": "nx-20261218-01",
@@ -115,9 +159,15 @@
   "video_id": "7ebyWCbkwtg"
  },
  "production_day": "2026-12-18",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-19T01:00:00Z",
+  "url": "https://youtu.be/7ebyWCbkwtg",
+  "verified_at": "2026-12-18T03:19:36Z",
+  "video_id": "7ebyWCbkwtg"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Apollo Next Generation Sample Analysis (ANGSA): Apollo 17 samples set aside unopened (sealed cores, helium-stored, frozen) and opened ~50 years later with modern tools. Facts: NASA Science ANGSA page (special samples sealed on the lunar surface, frozen samples, samples stored in helium; core 73001 opened March 2022 at NASA JSC); SVS 14147 'Unboxing Apollo Samples' transcript (returned Dec 1972, frozen within about a month, never looked at since; shipped to Goddard in cold box with frozen panels and dry ice; collected in the shadow of a large boulder, analog for polar permanently shadowed regions; 'Moon tea' extraction in sealed glass tube overnight; noble gases from solar particles and cosmic rays, cosmic ray exposure age 'space tan'; 50 years ago tens to hundreds of mg, now a couple of mg); SVS 14245 Apollo 17 50th anniversary transcript (Dec 1972 launch, last humans on the Moon, Taurus-Littrow, Schmitt geologist, three moonwalks, about 245 pounds of samples, Schmitt: valley deeper than the Grand Canyon). Footage: SVS 14147 (NASA Goddard, James Tralie), SVS 14245 Apollo 17 film segments (NASA, music not used), SVS 13906 JSC sample lab B-roll.",
@@ -151,7 +201,7 @@
   "status": "candidate",
   "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It."
  },
- "updated_at": "2026-12-18T03:16:00Z",
+ "updated_at": "2026-12-18T03:19:36Z",
  "versions": [
   {
    "captions_sha256": "c41c19914101db91b3c907570944d05d6c1b7280b56e2b558fb8aaffeaf78098",
