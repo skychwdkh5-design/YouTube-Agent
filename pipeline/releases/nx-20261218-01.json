@@ -1,15 +1,47 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-18T03:12:55Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-18T03:12:55Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-18T02:51:50Z",
    "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-18T03:12:55Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "59b6be9f3d27544cd5fd51cc10ab4384bac2111db32565a2edb91dff87ae3be0"
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-dc3549a4",
+   "code": "DC3549A4",
+   "expires_at": "2026-12-19T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd89jYGNvX6vJDT1fPdXnRRi",
+   "release": "nx-20261218-01",
+   "shown_at": "2026-12-18T03:15:44Z",
+   "slot": "2026-12-19T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "fc35b05e5be3fd42bc2c04fcaf1dc4b1b1788e384505526b433a1437774c75bd",
+   "video_id": "7ebyWCbkwtg"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-18T02:51:45Z",
+ "endscreen": {
+  "title": "Artemis II Astronauts Saw the Moon Get Hit",
+  "video_id": "knW_fAwdR9c",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-18T02:51:45Z",
@@ -21,15 +53,71 @@
    "at": "2026-12-18T02:51:50Z",
    "event": "stage_done",
    "stage": "scripted"
+  },
+  {
+   "at": "2026-12-18T03:12:55Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-18T03:12:55Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-18T03:12:55Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-18T03:12:56Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "fc35b05e5be3"
+  },
+  {
+   "at": "2026-12-18T03:12:56Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261218-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-18T03:15:41Z",
+   "event": "preview_ready",
+   "video_id": "7ebyWCbkwtg"
+  },
+  {
+   "at": "2026-12-18T03:15:44Z",
+   "event": "endscreen_pick",
+   "video_id": "knW_fAwdR9c"
+  },
+  {
+   "at": "2026-12-18T03:15:44Z",
+   "card_id": "card-dc3549a4",
+   "event": "card",
+   "slot": "2026-12-19T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261218-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-18T03:15:41Z",
+  "privacy": "private",
+  "url": "https://youtu.be/7ebyWCbkwtg",
+  "version": 1,
+  "version_hash": "fc35b05e5be3fd42bc2c04fcaf1dc4b1b1788e384505526b433a1437774c75bd",
+  "video_id": "7ebyWCbkwtg"
+ },
  "production_day": "2026-12-18",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "scripted",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Apollo Next Generation Sample Analysis (ANGSA): Apollo 17 samples set aside unopened (sealed cores, helium-stored, frozen) and opened ~50 years later with modern tools. Facts: NASA Science ANGSA page (special samples sealed on the lunar surface, frozen samples, samples stored in helium; core 73001 opened March 2022 at NASA JSC); SVS 14147 'Unboxing Apollo Samples' transcript (returned Dec 1972, frozen within about a month, never looked at since; shipped to Goddard in cold box with frozen panels and dry ice; collected in the shadow of a large boulder, analog for polar permanently shadowed regions; 'Moon tea' extraction in sealed glass tube overnight; noble gases from solar particles and cosmic rays, cosmic ray exposure age 'space tan'; 50 years ago tens to hundreds of mg, now a couple of mg); SVS 14245 Apollo 17 50th anniversary transcript (Dec 1972 launch, last humans on the Moon, Taurus-Littrow, Schmitt geologist, three moonwalks, about 245 pounds of samples, Schmitt: valley deeper than the Grand Canyon). Footage: SVS 14147 (NASA Goddard, James Tralie), SVS 14245 Apollo 17 film segments (NASA, music not used), SVS 13906 JSC sample lab B-roll.",
@@ -63,6 +151,37 @@
   "status": "candidate",
   "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It."
  },
- "updated_at": "2026-12-18T03:04:53Z",
- "versions": []
+ "updated_at": "2026-12-18T03:16:00Z",
+ "versions": [
+  {
+   "captions_sha256": "c41c19914101db91b3c907570944d05d6c1b7280b56e2b558fb8aaffeaf78098",
+   "created_at": "2026-12-18T03:12:56Z",
+   "description": "Apollo 17 Moon samples opened after 50 years: some of the rock and soil brought back in December 1972 was set aside on purpose, sealed in cores on the Moon, stored in helium or kept frozen, so future scientists could study it with better tools. In 2022 NASA's Apollo Next Generation Sample Analysis (ANGSA) program started opening them. In March 2022 a team at NASA's Johnson Space Center opened deep core sample 73001, and frozen soil collected in the shadow of a boulder went to NASA Goddard in a cold box with dry ice. Scientists made \"Moon tea\" from it and measured noble gases to read each grain's \"space tan\", a test that once needed tens to hundreds of milligrams and now needs a couple.\n\nIn this episode:\n0:00 Frozen Moon dirt\n0:11 Apollo 17 on the Moon\n0:22 Saved for later\n0:38 Opening the samples\n0:52 Moon tea and a space tan\n1:11 Why they waited\n\nSources:\n- NASA Science, Apollo Next Generation Sample Analysis (ANGSA): https://science.nasa.gov/lunar-science/programs/angsa/\n- NASA SVS 14147, Unboxing Apollo Samples (NASA Goddard): https://science.nasa.gov/svs/unboxing-apollo-samples/\n- NASA SVS 14245, The 50th Anniversary of Apollo 17: https://science.nasa.gov/svs/the-50th-anniversary-of-apollo-17/\n- NASA SVS 13906, JSC sample lab B-roll: https://science.nasa.gov/svs/osiris-rex-bennu-impact-probability-media-telecon/\n\nFootage and images: NASA, public domain; visuals only, no original audio or music. NASA does not endorse this video. Graphics: NEXORA illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Apollo17 #MoonSamples #Moon #NASA #NEXORA",
+   "duration_s": 102.2,
+   "files": {
+    "captions": "/home/user/work/nx_moon/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_moon/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_moon/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "apollo 17 moon samples opened",
+    "unopened apollo moon samples",
+    "frozen moon samples nasa",
+    "apollo 17",
+    "moon rocks",
+    "lunar samples",
+    "ANGSA",
+    "apollo sample 73001",
+    "artemis",
+    "nasa goddard",
+    "moon",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "52242a04ab55a9ac7790a0b4b5e9bbed9c4c77e9f782d6f6b0aa65a3eef21dfa",
+   "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It.",
+   "version_hash": "fc35b05e5be3fd42bc2c04fcaf1dc4b1b1788e384505526b433a1437774c75bd",
+   "video_sha256": "b564d2bfcfb7ca0c0fa39abba1c9b390e7c0ca8f431444ee7fcda1a065f7032a"
+  }
+ ]
 }
