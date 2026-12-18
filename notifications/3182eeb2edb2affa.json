@@ -1,0 +1,20 @@
+{
+ "key_id": "3182eeb2edb2affa",
+ "rid": "c0d0f04e39f0",
+ "status": "sent",
+ "created_at": 1797563794,
+ "expires_at": 1798168594,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке DC3549A4 (NASA Kept Moon Dirt Frozen for 50 Years, слот 19.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 19.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/DC3549A4",
+  "link": "https://youtu.be/7ebyWCbkwtg"
+ },
+ "sent_at": 1797563794,
+ "message_id": 77
+}
