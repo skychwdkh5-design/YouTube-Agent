@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-18T02:55:55Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-18T02:55:54Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-18T02:43:23Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-18T02:55:54Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "3677f746285e5bcb85a74f46e8d9f119bdf9bff336c69bba78c5a2263295b0b0"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-bee72772",
+   "code": "BEE72772",
+   "expires_at": "2026-12-19T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdY2qohhmQChfxk8rA2XBgWq",
+   "release": "oa-20261218-01",
+   "shown_at": "2026-12-18T02:57:13Z",
+   "slot": "2026-12-19T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "2111367e43f4d6b57290d58ea9c3a32a0a76d892645cfd4263807c26f06baf32",
+   "video_id": "RBoEWZJrjF8"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-18T02:43:22Z",
+ "endscreen": {
+  "title": "NASA Flew a Jet Around the World Just to Sniff the Air",
+  "video_id": "HsweCTSobmo",
+  "why": "newest public video"
+ },
+ "events": [
+  {
+   "at": "2026-12-18T02:43:22Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-18"
+  },
+  {
+   "at": "2026-12-18T02:43:23Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-18T02:55:54Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-18T02:55:54Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-18T02:55:55Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-18T02:55:55Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "2111367e43f4"
+  },
+  {
+   "at": "2026-12-18T02:55:59Z",
+   "branch": "pipeline-media/oa-20261218-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-18T02:57:09Z",
+   "event": "preview_ready",
+   "video_id": "RBoEWZJrjF8"
+  },
+  {
+   "at": "2026-12-18T02:57:09Z",
+   "event": "endscreen_pick",
+   "video_id": "HsweCTSobmo"
+  },
+  {
+   "at": "2026-12-18T02:57:13Z",
+   "card_id": "card-bee72772",
+   "event": "card",
+   "slot": "2026-12-19T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261218-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-18T02:57:09Z",
+  "privacy": "private",
+  "url": "https://youtu.be/RBoEWZJrjF8",
+  "version": 1,
+  "version_hash": "2111367e43f4d6b57290d58ea9c3a32a0a76d892645cfd4263807c26f06baf32",
+  "video_id": "RBoEWZJrjF8"
+ },
+ "production_day": "2026-12-18",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "NASA SnowEx (2017-2023) measures snow water equivalent; Grand Mesa, Colorado 2020 campaign; final year Alaska 2023. Facts: NASA Science 'NASA Snow Science in Support of Our Nation's Water Supply' (nearly three-quarters of annual streamflow in the western US arrives as snowmelt; more than one-sixth of world population relies on seasonal snow; satellites can't measure SWE accurately everywhere); SVS 13610 transcripts (Grand Mesa over 10,000 ft, largest mesa in the world, pit stratigraphy temperature/density, micropenetrometer hardness, snowmobile radar spiral 100 measurements per second, SWESARR active radar + passive radiometer, last day: full pit profiles at 150 locations, over 30,000 snow depth measurements, five aircraft seven instruments); SVS 14302 transcript (2023 Alaska boreal forest and tundra, about 40 people on the ground, five sites, final year, goal a satellite mission). Footage: SVS 13610 SnowEx 2020 videos (Ryan Fitzgibbons, USRA/NASA), SVS 14302 (Rob Andreoli), visuals only.",
+  "id": "oa-snowex-snow-pits",
+  "media": [
+   {
+    "credit": "NASA SnowEx 2020, Grand Mesa, Colorado (SVS 13610)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/snow-scientists-dig-deep-in-grand-mesa-101/"
+   },
+   {
+    "credit": "NASA SnowEx 2023 (SVS 14302)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/snowex-sets-sights-on-alaska-101/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/earth-science/nasa-snow-science-in-support-of-our-nations-water-supply",
+   "https://science.nasa.gov/svs/snow-scientists-dig-deep-in-grand-mesa-101/",
+   "https://science.nasa.gov/svs/snowex-sets-sights-on-alaska-101/"
+  ],
+  "source": "Daily pipeline 2026-12-18; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "Why NASA Digs Giant Holes in the Snow"
+ },
+ "updated_at": "2026-12-18T02:57:26Z",
+ "versions": [
+  {
+   "captions_sha256": "66a51a3d11f31d48fbc4a0f27809679cd4ed35e594419aaf81bc8e3f51cc212c",
+   "created_at": "2026-12-18T02:55:55Z",
+   "description": "NASA snow water equivalent research: on Grand Mesa in western Colorado, the largest mesa in the world, NASA's SnowEx team dug giant snow pits in winter 2020 to measure how much water the snow holds. In the western U.S., nearly three quarters of the yearly water supply arrives as melting mountain snow, and more than one in six people worldwide rely on seasonal snow for water. Satellites have tracked snow cover for decades but can't yet measure snow water equivalent accurately everywhere, so crews measured snowpack layers, density and hardness by hand, dragged radar behind snowmobiles, and flew five aircraft with seven instruments, including the SWESARR radar and radiometer. In 2023, SnowEx's final year took the work to Alaska's boreal forest and tundra.\n\nIn this episode:\n0:00 Giant holes in the snow\n0:17 Why snow water matters\n0:28 What satellites miss\n0:39 Measuring by hand\n0:51 Five planes overhead\n1:08 Alaska, the final year\n\nSources:\n- NASA Science, NASA Snow Science in Support of Our Nation's Water Supply: https://science.nasa.gov/science-research/earth-science/nasa-snow-science-in-support-of-our-nations-water-supply\n- NASA SVS 13610, Snow Scientists Dig Deep in Grand Mesa (2020): https://science.nasa.gov/svs/snow-scientists-dig-deep-in-grand-mesa-101/\n- NASA SVS 14302, SnowEx Sets Sights on Alaska (2023): https://science.nasa.gov/svs/snowex-sets-sights-on-alaska-101/\n\nFootage: NASA public domain footage (SVS 13610, 14302); visuals only, no original audio. NASA does not endorse this video. Graphics and maps: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Snow #NASA #Colorado #WaterSupply #OrbitalAtlas",
+   "duration_s": 103.3,
+   "files": {
+    "captions": "/home/user/work/oa_snow/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_snow/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_snow/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa snow water equivalent",
+    "nasa snowex",
+    "how much water is in snow",
+    "snow water equivalent",
+    "snowpack",
+    "grand mesa colorado",
+    "snow pit",
+    "western water supply",
+    "snowmelt",
+    "swesarr",
+    "snow science",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "ef3428dbb28414e06f69a410ca2c14797d6bb4511b49b84b46ba46d6fc346e53",
+   "title": "Why NASA Digs Giant Holes in the Snow",
+   "version_hash": "2111367e43f4d6b57290d58ea9c3a32a0a76d892645cfd4263807c26f06baf32",
+   "video_sha256": "ef3877b9027ed12b0c7449de95773ede4ff128cba4868ffd3cab1c487708da4d"
+  }
+ ]
+}

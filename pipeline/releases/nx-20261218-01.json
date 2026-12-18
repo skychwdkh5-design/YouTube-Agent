@@ -1,0 +1,68 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-18T02:51:50Z",
+   "script": "script.md"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-18T02:51:45Z",
+ "events": [
+  {
+   "at": "2026-12-18T02:51:45Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-18"
+  },
+  {
+   "at": "2026-12-18T02:51:50Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  }
+ ],
+ "id": "nx-20261218-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-18",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "scripted",
+ "test": false,
+ "topic": {
+  "angle": "Apollo Next Generation Sample Analysis (ANGSA): Apollo 17 samples set aside unopened (sealed cores, helium-stored, frozen) and opened ~50 years later with modern tools. Facts: NASA Science ANGSA page (special samples sealed on the lunar surface, frozen samples, samples stored in helium; core 73001 opened March 2022 at NASA JSC); SVS 14147 'Unboxing Apollo Samples' transcript (returned Dec 1972, frozen within about a month, never looked at since; shipped to Goddard in cold box with frozen panels and dry ice; collected in the shadow of a large boulder, analog for polar permanently shadowed regions; 'Moon tea' extraction in sealed glass tube overnight; noble gases from solar particles and cosmic rays, cosmic ray exposure age 'space tan'; 50 years ago tens to hundreds of mg, now a couple of mg); SVS 14245 Apollo 17 50th anniversary transcript (Dec 1972 launch, last humans on the Moon, Taurus-Littrow, Schmitt geologist, three moonwalks, about 245 pounds of samples, Schmitt: valley deeper than the Grand Canyon). Footage: SVS 14147 (NASA Goddard, James Tralie), SVS 14245 Apollo 17 film segments (NASA, music not used), SVS 13906 JSC sample lab B-roll.",
+  "id": "nx-apollo17-frozen-moon-dirt",
+  "media": [
+   {
+    "credit": "NASA Goddard, Unboxing Apollo Samples (SVS 14147, James Tralie)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/unboxing-apollo-samples/"
+   },
+   {
+    "credit": "NASA Apollo 17 film via SVS 14245",
+    "kind": "video",
+    "licence": "NASA public domain (music not used)",
+    "url": "https://science.nasa.gov/svs/the-50th-anniversary-of-apollo-17/"
+   },
+   {
+    "credit": "NASA JSC sample lab B-roll (SVS 13906)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/osiris-rex-bennu-impact-probability-media-telecon/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/lunar-science/programs/angsa/",
+   "https://science.nasa.gov/svs/unboxing-apollo-samples/",
+   "https://science.nasa.gov/svs/the-50th-anniversary-of-apollo-17/"
+  ],
+  "source": "Daily pipeline 2026-12-18; SVS research; facts from NASA ANGSA page and SVS transcripts; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It."
+ },
+ "updated_at": "2026-12-18T02:51:50Z",
+ "versions": []
+}
