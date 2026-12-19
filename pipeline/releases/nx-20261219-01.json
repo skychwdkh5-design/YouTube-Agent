@@ -1,0 +1,62 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-19T03:01:03Z",
+   "script": "script.md"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-19T03:01:03Z",
+ "events": [
+  {
+   "at": "2026-12-19T03:01:03Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-19"
+  },
+  {
+   "at": "2026-12-19T03:01:03Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  }
+ ],
+ "id": "nx-20261219-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-19",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "scripted",
+ "test": false,
+ "topic": {
+  "angle": "XRISM (JAXA-NASA, ESA participation) X-ray Mirror Assemblies built at NASA Goddard: grazing-incidence nested 'onion' mirrors; each XMA = primary + secondary, each of four quadrants with 203 nested aluminum segments = 1,624 per XMA; two XMAs (Xtend, Resolve). Facts: SVS 13280 page (Aug 2020); SVS 14405 'XRISM: Exploring the Hidden X-ray Cosmos' transcript (gas 10-100 million degrees seen only in X-rays; atmosphere blocks cosmic X-rays; ~340 miles orbit; launch from Tanegashima on H-IIA; nested mirror like an onion; grazing angles; Xtend field ~60% larger than full Moon; Resolve 6x6 pixel microcalorimeter in refrigerator-sized liquid helium container, 0.05 degrees above absolute zero). Launched 2023 (NASA). Footage: SVS 13280 Goddard cleanroom B-roll (John Caldwell, Harrison Bach), SVS 14405 NASA lab segments and NASA interview shots only (JAXA facility/launch footage and Universal music not used).",
+  "id": "nx-xrism-onion-mirrors",
+  "media": [
+   {
+    "credit": "NASA Goddard XRISM mirror cleanroom B-roll (SVS 13280)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/assembling-xrisms-x-ray-mirrors-3/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 14405)",
+    "kind": "video",
+    "licence": "NASA public domain (music and JAXA footage not used)",
+    "url": "https://science.nasa.gov/svs/xrism-exploring-the-hidden-x-ray-cosmos/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/svs/assembling-xrisms-x-ray-mirrors-3/",
+   "https://science.nasa.gov/svs/xrism-exploring-the-hidden-x-ray-cosmos/",
+   "https://www.nasa.gov/missions/xrism/xrism-spacecraft-will-open-new-window-on-the-x-ray-cosmos/"
+  ],
+  "source": "Daily pipeline 2026-12-19; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "X-Rays Go Right Through Mirrors. So NASA Built This."
+ },
+ "updated_at": "2026-12-19T03:01:03Z",
+ "versions": []
+}

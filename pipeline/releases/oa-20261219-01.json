@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-19T03:06:54Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-19T03:06:54Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-19T02:53:25Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-19T03:06:54Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "b6a8bf7449007db064eed882211a60c61db80d44341e1ac4bce0f94a023dc1f0"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-d581b5c9",
+   "code": "D581B5C9",
+   "expires_at": "2026-12-20T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdGz7w8fPaiL9L67ecgNc6dw",
+   "release": "oa-20261219-01",
+   "shown_at": "2026-12-19T03:08:59Z",
+   "slot": "2026-12-20T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "453a3c5dc39dfb27b8f2aa297fbb6a4b9c7e33205d1dc1769121777e88f22528",
+   "video_id": "Tv-j8oEMQvA"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-19T02:53:25Z",
+ "endscreen": {
+  "title": "NASA Flew a Jet Around the World Just to Sniff the Air",
+  "video_id": "HsweCTSobmo",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-19T02:53:25Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-19"
+  },
+  {
+   "at": "2026-12-19T02:53:25Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-19T03:06:54Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-19T03:06:54Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-19T03:06:54Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-19T03:06:55Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "453a3c5dc39d"
+  },
+  {
+   "at": "2026-12-19T03:06:55Z",
+   "branch": "pipeline-media/oa-20261219-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-19T03:08:56Z",
+   "event": "preview_ready",
+   "video_id": "Tv-j8oEMQvA"
+  },
+  {
+   "at": "2026-12-19T03:08:56Z",
+   "event": "endscreen_pick",
+   "video_id": "HsweCTSobmo"
+  },
+  {
+   "at": "2026-12-19T03:08:59Z",
+   "card_id": "card-d581b5c9",
+   "event": "card",
+   "slot": "2026-12-20T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261219-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-19T03:08:56Z",
+  "privacy": "private",
+  "url": "https://youtu.be/Tv-j8oEMQvA",
+  "version": 1,
+  "version_hash": "453a3c5dc39dfb27b8f2aa297fbb6a4b9c7e33205d1dc1769121777e88f22528",
+  "video_id": "Tv-j8oEMQvA"
+ },
+ "production_day": "2026-12-19",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "OLYMPEX (Nov 2015 - Feb 2016), NASA GPM ground validation on Washington's Olympic Peninsula. Facts: NASA Nov 10 2015 'NASA Heads to Pacific Northwest for Field Campaign to Measure Rain and Snowfall' (100-180 inches of precipitation a year, one of the few rainforests outside the tropics; storms from the Pacific reach the Olympic Mountains less than fifty miles away; GPM Core launched Feb 27 2014, NASA-JAXA; DC-8 at 36,000 ft, ER-2 at 65,000 ft, aircraft pretending to be the satellite; UND Citation through clouds; ground radars, gauges, disdrometers); SVS 12053 page (Nov 2015 - Feb 2016); SVS 12050 preview transcript (Quinault Indian Nation land for radar; 14-mile journeys into the woods); SVS 12131 wrap-up transcript (Houze: Quinault River so high they raised the radar and its truck several feet, operators kayaked to the radar; Petersen: first-ever triple-aircraft stacked sampling under GPM; precipitation shallow over ocean, deep over mountains with ice process). Footage: SVS 12053 OLYMPEX B-roll (D3R, NPOL, ground instruments, landscape; mule footage is University of Washington - not used), SVS 12060 DC-8 takeoff, flight crew and chase (NASA Armstrong, Lori Losey / Steve Parcel), SVS 12131 interview shots (third-party photos in that video not used).",
+  "id": "oa-olympex-rainforest-storms",
+  "media": [
+   {
+    "credit": "NASA Goddard OLYMPEX B-roll (SVS 12053)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/olympex-field-campaign-b-roll/"
+   },
+   {
+    "credit": "NASA Armstrong DC-8 footage (SVS 12060)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/olympex-dc-8-in-flight/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/technology/nasa-heads-to-pacific-northwest-for-field-campaign-to-measure-rain-and-snowfall/",
+   "https://science.nasa.gov/svs/olympex-field-campaign-b-roll/",
+   "https://science.nasa.gov/svs/olympex-wrap-up/",
+   "https://science.nasa.gov/svs/olympex-dc-8-in-flight/"
+  ],
+  "source": "Daily pipeline 2026-12-19; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "America Has a Rainforest. NASA Flew a Jet Into Its Storms."
+ },
+ "updated_at": "2026-12-19T03:09:13Z",
+ "versions": [
+  {
+   "captions_sha256": "ebd0a064cd8b4fbb30b03f0fe54990b2782306fed6bf03fff47304e0ee155120",
+   "created_at": "2026-12-19T03:06:55Z",
+   "description": "Olympic Peninsula rainforest rain is some of the heaviest in the US: 100 to 180 inches of rain and snow fall there each year, making it one of the few rainforests outside the tropics. In November 2015 NASA brought its OLYMPEX field campaign to Washington State to check whether the GPM satellite, launched by NASA and Japan in 2014, measures that rain correctly from space. NASA's DC-8 flew above the storms at about 36,000 feet and the ER-2 at 65,000 feet, pretending to be the satellite, while weather radars and rain gauges watched from the ground. When the Quinault River flooded, one radar had to be raised several feet and its operators kayaked to work.\n\nIn this episode:\n0:00 America's rainforest\n0:21 Can a satellite measure rain?\n0:38 OLYMPEX begins\n0:57 Radars and rain gauges\n1:12 The storms hit\n1:28 What they saw\n\nSources:\n- NASA, NASA Heads to Pacific Northwest for Field Campaign to Measure Rain and Snowfall (Nov. 10, 2015): https://www.nasa.gov/technology/nasa-heads-to-pacific-northwest-for-field-campaign-to-measure-rain-and-snowfall/\n- NASA SVS 12131, OLYMPEX Wrap-Up: https://science.nasa.gov/svs/olympex-wrap-up/\n- NASA SVS 12053, OLYMPEX Field Campaign B-Roll: https://science.nasa.gov/svs/olympex-field-campaign-b-roll/\n- NASA SVS 12060, OLYMPEX DC-8 in Flight: https://science.nasa.gov/svs/olympex-dc-8-in-flight/\n\nFootage: NASA public domain footage (SVS 12053, 12060, 12131); visuals only, no original audio. NASA does not endorse this video. Graphics and maps: Orbital Atlas illustrations, not to scale; the flood and kayak scene is an illustration.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Rainforest #NASA #Washington #Weather #OrbitalAtlas",
+   "duration_s": 120.2,
+   "files": {
+    "captions": "/home/user/work/oa_olymp/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_olymp/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_olymp/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "olympic peninsula rainforest rain",
+    "nasa olympex",
+    "how satellites measure rain",
+    "olympic national park",
+    "hoh rainforest",
+    "temperate rainforest",
+    "gpm satellite",
+    "nasa dc-8",
+    "weather radar",
+    "washington state rain",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "e9516153e55017a13a2b641988aa0e5064413137ad33aeffe78b05e18c2bcde8",
+   "title": "America Has a Rainforest. NASA Flew a Jet Into Its Storms.",
+   "version_hash": "453a3c5dc39dfb27b8f2aa297fbb6a4b9c7e33205d1dc1769121777e88f22528",
+   "video_sha256": "e091dbdfcd6bc5ca4324b03c7852da2eb5f5734a0e372ceb58b25c0670121699"
+  }
+ ]
+}
