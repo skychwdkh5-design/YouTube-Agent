@@ -1,0 +1,20 @@
+{
+ "key_id": "07c8e66ab3c9b65b",
+ "rid": "98faff1e459e",
+ "status": "sent",
+ "created_at": 1797650700,
+ "expires_at": 1798255500,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 84692928 (X-Rays Go Right Through Mirrors. So NASA Built This., слот 20.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 20.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/84692928",
+  "link": "https://youtu.be/mKmv2Rc6frw"
+ },
+ "sent_at": 1797650700,
+ "message_id": 79
+}
