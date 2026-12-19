@@ -1,15 +1,47 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-19T03:21:48Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-19T03:21:48Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-19T03:01:03Z",
    "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-19T03:21:48Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "a9ce0314d4e129ba8f3d36b3af5e26e07911a10a543440442dcebd48ff8ee5b5"
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-84692928",
+   "code": "84692928",
+   "expires_at": "2026-12-20T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTP3tHaNccbWP781XRvUpot",
+   "release": "nx-20261219-01",
+   "shown_at": "2026-12-19T03:24:19Z",
+   "slot": "2026-12-20T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "1eb632a378549f896f536fb349fde3b62ec70181865dcbd9bc73c0972a2053fd",
+   "video_id": "mKmv2Rc6frw"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-19T03:01:03Z",
+ "endscreen": {
+  "title": "NASA Drove a Space Telescope Through Baltimore at 2 MPH",
+  "video_id": "-j32j-dedFw",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-19T03:01:03Z",
@@ -21,15 +53,71 @@
    "at": "2026-12-19T03:01:03Z",
    "event": "stage_done",
    "stage": "scripted"
+  },
+  {
+   "at": "2026-12-19T03:21:48Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-19T03:21:48Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-19T03:21:48Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-19T03:21:48Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "1eb632a37854"
+  },
+  {
+   "at": "2026-12-19T03:22:00Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261219-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-19T03:24:16Z",
+   "event": "preview_ready",
+   "video_id": "mKmv2Rc6frw"
+  },
+  {
+   "at": "2026-12-19T03:24:19Z",
+   "event": "endscreen_pick",
+   "video_id": "-j32j-dedFw"
+  },
+  {
+   "at": "2026-12-19T03:24:19Z",
+   "card_id": "card-84692928",
+   "event": "card",
+   "slot": "2026-12-20T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261219-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-19T03:24:16Z",
+  "privacy": "private",
+  "url": "https://youtu.be/mKmv2Rc6frw",
+  "version": 1,
+  "version_hash": "1eb632a378549f896f536fb349fde3b62ec70181865dcbd9bc73c0972a2053fd",
+  "video_id": "mKmv2Rc6frw"
+ },
  "production_day": "2026-12-19",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "scripted",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "XRISM (JAXA-NASA, ESA participation) X-ray Mirror Assemblies built at NASA Goddard: grazing-incidence nested 'onion' mirrors; each XMA = primary + secondary, each of four quadrants with 203 nested aluminum segments = 1,624 per XMA; two XMAs (Xtend, Resolve). Facts: SVS 13280 page (Aug 2020); SVS 14405 'XRISM: Exploring the Hidden X-ray Cosmos' transcript (gas 10-100 million degrees seen only in X-rays; atmosphere blocks cosmic X-rays; ~340 miles orbit; launch from Tanegashima on H-IIA; nested mirror like an onion; grazing angles; Xtend field ~60% larger than full Moon; Resolve 6x6 pixel microcalorimeter in refrigerator-sized liquid helium container, 0.05 degrees above absolute zero). Launched 2023 (NASA). Footage: SVS 13280 Goddard cleanroom B-roll (John Caldwell, Harrison Bach), SVS 14405 NASA lab segments and NASA interview shots only (JAXA facility/launch footage and Universal music not used).",
@@ -57,6 +145,36 @@
   "status": "candidate",
   "title": "X-Rays Go Right Through Mirrors. So NASA Built This."
  },
- "updated_at": "2026-12-19T03:01:03Z",
- "versions": []
+ "updated_at": "2026-12-19T03:24:33Z",
+ "versions": [
+  {
+   "captions_sha256": "980ebd5068a53ba94972fcf4bdfb74636c1e7e90daa932035c9e37bb4a11abdb",
+   "created_at": "2026-12-19T03:21:48Z",
+   "description": "How does an X-ray telescope mirror work when X-rays fly straight through ordinary mirrors? For XRISM, the X-ray space telescope from JAXA and NASA (with ESA participation, launched in 2023), NASA's Goddard Space Flight Center built nested \"onion\" mirrors: each X-ray mirror assembly has a primary and a secondary mirror, each made of four quadrants with 203 nested aluminum segments, 1,624 segments in all. X-rays only reflect at very shallow, grazing angles. XRISM studies gas at 10 to 100 million degrees; its Resolve instrument has a 6 x 6 pixel detector kept at 0.05 degrees above absolute zero.\n\nIn this episode:\n0:00 X-rays vs mirrors\n0:17 The hot universe\n0:33 The mirror problem\n0:51 1,624 pieces\n1:06 Two instruments\n1:18 Six pixels, ultra cold\n1:35 What XRISM looks for\n\nSources:\n- NASA SVS 13280, Assembling XRISM's X-ray Mirrors (NASA Goddard): https://science.nasa.gov/svs/assembling-xrisms-x-ray-mirrors-3/\n- NASA SVS 14405, XRISM: Exploring the Hidden X-ray Cosmos: https://science.nasa.gov/svs/xrism-exploring-the-hidden-x-ray-cosmos/\n- NASA, XRISM spacecraft will open new window on the X-ray cosmos: https://www.nasa.gov/missions/xrism/xrism-spacecraft-will-open-new-window-on-the-x-ray-cosmos/\n\nFootage: NASA Goddard, public domain; visuals only, no original audio or music. NASA and JAXA do not endorse this video. Graphics: NEXORA illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#XRISM #XrayTelescope #Telescope #NASA #NEXORA",
+   "duration_s": 121.8,
+   "files": {
+    "captions": "/home/user/work/nx_xrism/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_xrism/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_xrism/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "x-ray telescope mirror",
+    "xrism telescope",
+    "how x-ray telescopes work",
+    "xrism",
+    "x-ray astronomy",
+    "grazing incidence mirror",
+    "nasa goddard",
+    "jaxa",
+    "resolve microcalorimeter",
+    "space telescope",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "78884197d665c8e0e5047a05f5ea3b1300f0bc650bc65f50984171ea418573a6",
+   "title": "X-Rays Go Right Through Mirrors. So NASA Built This.",
+   "version_hash": "1eb632a378549f896f536fb349fde3b62ec70181865dcbd9bc73c0972a2053fd",
+   "video_sha256": "077ddb40d146a5fc4f6abf4fa2615455763af8ca4b2e77dc53d42d6b00d60a7e"
+  }
+ ]
 }
