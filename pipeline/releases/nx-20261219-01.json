@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "d55512358f574160a4c96092891b3736",
+  "approved_at": "2026-12-19T06:50:57Z",
+  "card_code": "84692928",
+  "card_id": "card-84692928",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTP3tHaNccbWP781XRvUpot",
+  "publish_at": "2026-12-20T01:00:00Z",
+  "release": "nx-20261219-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "1eb632a378549f896f536fb349fde3b62ec70181865dcbd9bc73c0972a2053fd",
+  "video_id": "mKmv2Rc6frw",
+  "video_sha256": "077ddb40d146a5fc4f6abf4fa2615455763af8ca4b2e77dc53d42d6b00d60a7e"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-19T03:21:48Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-84692928",
    "code": "84692928",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-19T06:50:57Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTP3tHaNccbWP781XRvUpot",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-20T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTP3tHaNccbWP781XRvUpot",
    "release": "nx-20261219-01",
    "shown_at": "2026-12-19T03:24:19Z",
    "slot": "2026-12-20T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "1eb632a378549f896f536fb349fde3b62ec70181865dcbd9bc73c0972a2053fd",
    "video_id": "mKmv2Rc6frw"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-20T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "d55512358f574160a4c96092891b3736",
+   "at": "2026-12-19T06:50:57Z",
+   "card_id": "card-84692928",
+   "event": "approved"
+  },
+  {
+   "approval_id": "d55512358f574160a4c96092891b3736",
+   "at": "2026-12-19T06:51:12Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-19T06:53:17Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-20T01:00:00Z",
+   "video_id": "mKmv2Rc6frw"
   }
  ],
  "id": "nx-20261219-01",
@@ -115,9 +159,15 @@
   "video_id": "mKmv2Rc6frw"
  },
  "production_day": "2026-12-19",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-20T01:00:00Z",
+  "url": "https://youtu.be/mKmv2Rc6frw",
+  "verified_at": "2026-12-19T06:53:17Z",
+  "video_id": "mKmv2Rc6frw"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "XRISM (JAXA-NASA, ESA participation) X-ray Mirror Assemblies built at NASA Goddard: grazing-incidence nested 'onion' mirrors; each XMA = primary + secondary, each of four quadrants with 203 nested aluminum segments = 1,624 per XMA; two XMAs (Xtend, Resolve). Facts: SVS 13280 page (Aug 2020); SVS 14405 'XRISM: Exploring the Hidden X-ray Cosmos' transcript (gas 10-100 million degrees seen only in X-rays; atmosphere blocks cosmic X-rays; ~340 miles orbit; launch from Tanegashima on H-IIA; nested mirror like an onion; grazing angles; Xtend field ~60% larger than full Moon; Resolve 6x6 pixel microcalorimeter in refrigerator-sized liquid helium container, 0.05 degrees above absolute zero). Launched 2023 (NASA). Footage: SVS 13280 Goddard cleanroom B-roll (John Caldwell, Harrison Bach), SVS 14405 NASA lab segments and NASA interview shots only (JAXA facility/launch footage and Universal music not used).",
@@ -145,7 +195,7 @@
   "status": "candidate",
   "title": "X-Rays Go Right Through Mirrors. So NASA Built This."
  },
- "updated_at": "2026-12-19T03:24:33Z",
+ "updated_at": "2026-12-19T06:53:17Z",
  "versions": [
   {
    "captions_sha256": "980ebd5068a53ba94972fcf4bdfb74636c1e7e90daa932035c9e37bb4a11abdb",
