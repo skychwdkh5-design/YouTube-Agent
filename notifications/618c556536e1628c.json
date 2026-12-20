@@ -1,0 +1,20 @@
+{
+ "key_id": "618c556536e1628c",
+ "rid": "4d3990e47e9f",
+ "status": "sent",
+ "created_at": 1797736949,
+ "expires_at": 1798341749,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 9FCCE173 (NASA Flies This Plane Into Snowstorms. On Purpose., слот 21.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 21.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/9FCCE173",
+  "link": "https://youtu.be/TCrRJxsO-qA"
+ },
+ "sent_at": 1797736949,
+ "message_id": 84
+}
