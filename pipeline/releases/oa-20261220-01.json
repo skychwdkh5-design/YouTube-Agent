@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "3afce199c13a4ba6991780c4ec006e3e",
+  "approved_at": "2026-12-20T03:31:14Z",
+  "card_code": "9FCCE173",
+  "card_id": "card-9fcce173",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNsk19bDuDr1s2Nc682GFFb",
+  "publish_at": "2026-12-21T01:00:00Z",
+  "release": "oa-20261220-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "95289a075654695644b2a540844dd9fcfb85f711196fd2fbbce78e785213b11d",
+  "video_id": "TCrRJxsO-qA",
+  "video_sha256": "3a747187bc80c24d045135f3d3438a9f65068e0db3249d1927c2f70d4308ec95"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-20T03:21:20Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-9fcce173",
    "code": "9FCCE173",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-20T03:31:14Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNsk19bDuDr1s2Nc682GFFb",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-21T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNsk19bDuDr1s2Nc682GFFb",
    "release": "oa-20261220-01",
    "shown_at": "2026-12-20T03:21:56Z",
    "slot": "2026-12-21T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "95289a075654695644b2a540844dd9fcfb85f711196fd2fbbce78e785213b11d",
    "video_id": "TCrRJxsO-qA"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-21T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "3afce199c13a4ba6991780c4ec006e3e",
+   "at": "2026-12-20T03:31:14Z",
+   "card_id": "card-9fcce173",
+   "event": "approved"
+  },
+  {
+   "approval_id": "3afce199c13a4ba6991780c4ec006e3e",
+   "at": "2026-12-20T03:31:14Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261220-01"
+  },
+  {
+   "at": "2026-12-20T03:31:57Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-21T01:00:00Z",
+   "video_id": "TCrRJxsO-qA"
   }
  ],
  "id": "oa-20261220-01",
@@ -115,9 +159,15 @@
   "video_id": "TCrRJxsO-qA"
  },
  "production_day": "2026-12-20",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-21T01:00:00Z",
+  "url": "https://youtu.be/TCrRJxsO-qA",
+  "verified_at": "2026-12-20T03:31:57Z",
+  "video_id": "TCrRJxsO-qA"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "IMPACTS (2020-2023): NASA P-3 (Wallops) flew inside East Coast/Midwest winter storms, ER-2 above at ~65,000 ft; snowbands; first comprehensive East Coast snowstorm study in ~30 years. Facts: nasa.gov Jan 23 2020 (Wallops), Jan 28 2022, Mar 3 2023 (Armstrong) articles; SVS 14098 and SVS 13519 transcripts.",
@@ -141,7 +191,7 @@
   "status": "candidate",
   "title": "NASA Flies This Plane Into Snowstorms. On Purpose."
  },
- "updated_at": "2026-12-20T03:22:14Z",
+ "updated_at": "2026-12-20T03:31:57Z",
  "versions": [
   {
    "captions_sha256": "34b6d829f5824fbe964aec8b3b8a23655d97f96e20ad5a5358ad8680c0d4299e",

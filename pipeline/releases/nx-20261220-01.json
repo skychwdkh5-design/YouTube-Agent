@@ -1,15 +1,47 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-20T03:29:25Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-20T03:29:25Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-20T02:54:48Z",
    "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-20T03:29:25Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "a3b2b7131b25334bbff9f08d3a9bff7d1bcee1ca907c4538e5fbc7928d8cba4a"
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-f6cd3059",
+   "code": "F6CD3059",
+   "expires_at": "2026-12-21T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdG6M6KDYL5jRvUzS3sfus1V",
+   "release": "nx-20261220-01",
+   "shown_at": "2026-12-20T03:32:39Z",
+   "slot": "2026-12-21T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "d57eea1ead8442edfe66657d7cf1d76ddef98486ce138149109eb36b60d239ff",
+   "video_id": "nG_Uq6dPQVM"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-20T02:54:48Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-20T02:54:48Z",
@@ -21,15 +53,71 @@
    "at": "2026-12-20T02:54:48Z",
    "event": "stage_done",
    "stage": "scripted"
+  },
+  {
+   "at": "2026-12-20T03:29:25Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-20T03:29:25Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-20T03:29:25Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-20T03:29:25Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "d57eea1ead84"
+  },
+  {
+   "at": "2026-12-20T03:29:26Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261220-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-20T03:32:36Z",
+   "event": "preview_ready",
+   "video_id": "nG_Uq6dPQVM"
+  },
+  {
+   "at": "2026-12-20T03:32:39Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
+  },
+  {
+   "at": "2026-12-20T03:32:39Z",
+   "card_id": "card-f6cd3059",
+   "event": "card",
+   "slot": "2026-12-21T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261220-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-20T03:32:36Z",
+  "privacy": "private",
+  "url": "https://youtu.be/nG_Uq6dPQVM",
+  "version": 1,
+  "version_hash": "d57eea1ead8442edfe66657d7cf1d76ddef98486ce138149109eb36b60d239ff",
+  "video_id": "nG_Uq6dPQVM"
+ },
  "production_day": "2026-12-20",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "scripted",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Hubble's mirror flaw (off by 1/50 the width of a human hair) and Servicing Mission 1 (Endeavour, Dec 2 1993): 7 astronauts, 5 spacewalks over 35 hours, WFPC2 with built-in corrective optics, COSTAR refrigerator-sized with mirrors as small as a nickel, new solar arrays, gyroscopes. Facts: NASA Science 'Hubble Celebrates 30th Anniversary of Servicing Mission 1' (Dec 1 2023), SVS 13774 page and transcript (orbit 353 miles). Footage: NASA archival in SVS 13774 (Universal music, Motion Array lower thirds and title cards not used).",
@@ -50,6 +138,36 @@
   "status": "candidate",
   "title": "Hubble Launched Blurry. So Astronauts Gave It Glasses."
  },
- "updated_at": "2026-12-20T02:54:48Z",
- "versions": []
+ "updated_at": "2026-12-20T03:32:54Z",
+ "versions": [
+  {
+   "captions_sha256": "5c6f172f3591938e9717bbebe57d437b19f1e3e99225796304c43431cb0dedac",
+   "created_at": "2026-12-20T03:29:25Z",
+   "description": "Hubble's mirror flaw made the telescope blurry: after its 1990 launch, NASA found the shape of Hubble's main mirror was off by just one-fiftieth the width of a human hair, so the light didn't focus. On December 2, 1993, space shuttle Endeavour launched on Servicing Mission 1. Seven astronauts made five spacewalks, more than 35 hours in total, swapped in a new camera with corrective optics (WFPC2) and installed COSTAR, a refrigerator-sized box of small mirrors, some as small as a nickel, that worked like glasses for Hubble's other instruments.\n\nIn this episode:\n0:00 Hubble launched blurry\n0:11 The mirror flaw\n0:24 Built to be fixed\n0:34 Endeavour and five spacewalks\n0:54 COSTAR: Hubble's glasses\n1:08 Sharp at last\n\nSources:\n- NASA Science, Hubble Celebrates 30th Anniversary of Servicing Mission 1 (Dec 2023): https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/\n- NASA SVS 13774, Hubble's Servicing Mission 1 (NASA Goddard): https://science.nasa.gov/svs/hubbles-servicing-mission-1-2/\n\nFootage: NASA archival footage, public domain; visuals only, no original audio or music. NASA does not endorse this video. Graphics: NEXORA illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Hubble #HubbleSpaceTelescope #SpaceShuttle #NASA #NEXORA",
+   "duration_s": 96.9,
+   "files": {
+    "captions": "/home/user/work/nx_hubble/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_hubble/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_hubble/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "hubble mirror flaw",
+    "hubble servicing mission 1",
+    "why was hubble blurry",
+    "hubble space telescope",
+    "sts-61",
+    "space shuttle endeavour",
+    "costar",
+    "spacewalk",
+    "nasa history",
+    "telescope",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "8b77ce61399c7595c98a8d4d2535742b71ec0dbf1259c595da44e254bfd79bb1",
+   "title": "Hubble Launched Blurry. So Astronauts Gave It Glasses.",
+   "version_hash": "d57eea1ead8442edfe66657d7cf1d76ddef98486ce138149109eb36b60d239ff",
+   "video_sha256": "6c6d3fb535ccf18914f127ad5220a6b88a273aa9c0675e14fd45c75cc79288b8"
+  }
+ ]
 }
