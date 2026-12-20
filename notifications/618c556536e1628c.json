@@ -1,7 +1,7 @@
 {
  "key_id": "618c556536e1628c",
  "rid": "4d3990e47e9f",
- "status": "sent",
+ "status": "resolved",
  "created_at": 1797736949,
  "expires_at": 1798341749,
  "attempts": 1,
@@ -16,5 +16,7 @@
   "link": "https://youtu.be/TCrRJxsO-qA"
  },
  "sent_at": 1797736949,
- "message_id": 84
+ "message_id": 84,
+ "closed_at": 1797737534,
+ "resolved_by": "auto:resolve"
 }
