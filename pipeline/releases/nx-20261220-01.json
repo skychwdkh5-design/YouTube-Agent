@@ -1,0 +1,55 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-20T02:54:48Z",
+   "script": "script.md"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-20T02:54:48Z",
+ "events": [
+  {
+   "at": "2026-12-20T02:54:48Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-20"
+  },
+  {
+   "at": "2026-12-20T02:54:48Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  }
+ ],
+ "id": "nx-20261220-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-20",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "scripted",
+ "test": false,
+ "topic": {
+  "angle": "Hubble's mirror flaw (off by 1/50 the width of a human hair) and Servicing Mission 1 (Endeavour, Dec 2 1993): 7 astronauts, 5 spacewalks over 35 hours, WFPC2 with built-in corrective optics, COSTAR refrigerator-sized with mirrors as small as a nickel, new solar arrays, gyroscopes. Facts: NASA Science 'Hubble Celebrates 30th Anniversary of Servicing Mission 1' (Dec 1 2023), SVS 13774 page and transcript (orbit 353 miles). Footage: NASA archival in SVS 13774 (Universal music, Motion Array lower thirds and title cards not used).",
+  "id": "nx-hubble-sm1-glasses",
+  "media": [
+   {
+    "credit": "NASA Goddard 'Hubble's Servicing Mission 1' (SVS 13774), NASA archival footage",
+    "kind": "video",
+    "licence": "NASA public domain (music and lower thirds not used)",
+    "url": "https://science.nasa.gov/svs/hubbles-servicing-mission-1-2/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/hubble/hubble-celebrates-30th-anniversary-of-servicing-mission-1/",
+   "https://science.nasa.gov/svs/hubbles-servicing-mission-1-2/"
+  ],
+  "source": "Daily pipeline 2026-12-20; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "Hubble Launched Blurry. So Astronauts Gave It Glasses."
+ },
+ "updated_at": "2026-12-20T02:54:48Z",
+ "versions": []
+}
