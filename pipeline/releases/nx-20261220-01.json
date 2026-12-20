@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "9f263b29a695487b837aa021d17d0b7c",
+  "approved_at": "2026-12-20T03:33:40Z",
+  "card_code": "F6CD3059",
+  "card_id": "card-f6cd3059",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdG6M6KDYL5jRvUzS3sfus1V",
+  "publish_at": "2026-12-21T01:00:00Z",
+  "release": "nx-20261220-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d57eea1ead8442edfe66657d7cf1d76ddef98486ce138149109eb36b60d239ff",
+  "video_id": "nG_Uq6dPQVM",
+  "video_sha256": "6c6d3fb535ccf18914f127ad5220a6b88a273aa9c0675e14fd45c75cc79288b8"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-20T03:29:25Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-f6cd3059",
    "code": "F6CD3059",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-20T03:33:40Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdG6M6KDYL5jRvUzS3sfus1V",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-21T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdG6M6KDYL5jRvUzS3sfus1V",
    "release": "nx-20261220-01",
    "shown_at": "2026-12-20T03:32:39Z",
    "slot": "2026-12-21T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "d57eea1ead8442edfe66657d7cf1d76ddef98486ce138149109eb36b60d239ff",
    "video_id": "nG_Uq6dPQVM"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-21T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "9f263b29a695487b837aa021d17d0b7c",
+   "at": "2026-12-20T03:33:40Z",
+   "card_id": "card-f6cd3059",
+   "event": "approved"
+  },
+  {
+   "approval_id": "9f263b29a695487b837aa021d17d0b7c",
+   "at": "2026-12-20T03:33:40Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-20T03:35:47Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-21T01:00:00Z",
+   "video_id": "nG_Uq6dPQVM"
   }
  ],
  "id": "nx-20261220-01",
@@ -115,9 +159,15 @@
   "video_id": "nG_Uq6dPQVM"
  },
  "production_day": "2026-12-20",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-21T01:00:00Z",
+  "url": "https://youtu.be/nG_Uq6dPQVM",
+  "verified_at": "2026-12-20T03:35:47Z",
+  "video_id": "nG_Uq6dPQVM"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Hubble's mirror flaw (off by 1/50 the width of a human hair) and Servicing Mission 1 (Endeavour, Dec 2 1993): 7 astronauts, 5 spacewalks over 35 hours, WFPC2 with built-in corrective optics, COSTAR refrigerator-sized with mirrors as small as a nickel, new solar arrays, gyroscopes. Facts: NASA Science 'Hubble Celebrates 30th Anniversary of Servicing Mission 1' (Dec 1 2023), SVS 13774 page and transcript (orbit 353 miles). Footage: NASA archival in SVS 13774 (Universal music, Motion Array lower thirds and title cards not used).",
@@ -138,7 +188,7 @@
   "status": "candidate",
   "title": "Hubble Launched Blurry. So Astronauts Gave It Glasses."
  },
- "updated_at": "2026-12-20T03:32:54Z",
+ "updated_at": "2026-12-20T03:35:47Z",
  "versions": [
   {
    "captions_sha256": "5c6f172f3591938e9717bbebe57d437b19f1e3e99225796304c43431cb0dedac",
