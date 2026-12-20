@@ -1,7 +1,7 @@
 {
  "key_id": "fda136b39866bdbd",
  "rid": "2d43383f55dc",
- "status": "sent",
+ "status": "resolved",
  "created_at": 1797737590,
  "expires_at": 1798342390,
  "attempts": 1,
@@ -16,5 +16,7 @@
   "link": "https://youtu.be/nG_Uq6dPQVM"
  },
  "sent_at": 1797737590,
- "message_id": 85
+ "message_id": 85,
+ "closed_at": 1797737782,
+ "resolved_by": "auto:resolve"
 }
