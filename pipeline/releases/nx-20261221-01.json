@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-21T03:11:33Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-21T03:11:33Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-21T02:53:16Z",
    "script": "script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-664ed0ee",
+   "code": "664ED0EE",
+   "expires_at": "2026-12-22T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd53DMLLDHHQ6t5oa5wzukcd",
+   "release": "nx-20261221-01",
+   "shown_at": "2026-12-21T03:14:09Z",
+   "slot": "2026-12-22T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "d0ae90dc28d5bd58274daabd0ce608dbc74a87abdc2a1fc6592b1cee9a2e4ac5",
+   "video_id": "HPrbjJuvg_k"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-21T02:53:03Z",
+ "endscreen": {
+  "title": "Webb's First Photo Showed the Same Star 18 Times. Here's Why.",
+  "video_id": "cRG9p_hFSmg",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-21T02:53:03Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-21T02:53:24Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-21T03:11:33Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-21T03:11:33Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-21T03:11:34Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "d0ae90dc28d5"
+  },
+  {
+   "at": "2026-12-21T03:11:34Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261221-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-21T03:14:03Z",
+   "event": "preview_ready",
+   "video_id": "HPrbjJuvg_k"
+  },
+  {
+   "at": "2026-12-21T03:14:06Z",
+   "event": "endscreen_pick",
+   "video_id": "cRG9p_hFSmg"
+  },
+  {
+   "at": "2026-12-21T03:14:09Z",
+   "card_id": "card-664ed0ee",
+   "event": "card",
+   "slot": "2026-12-22T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261221-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-21T03:14:03Z",
+  "privacy": "private",
+  "url": "https://youtu.be/HPrbjJuvg_k",
+  "version": 1,
+  "version_hash": "d0ae90dc28d5bd58274daabd0ce608dbc74a87abdc2a1fc6592b1cee9a2e4ac5",
+  "video_id": "HPrbjJuvg_k"
+ },
  "production_day": "2026-12-21",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "BurstCube (Goddard, shoebox-sized CubeSat): short gamma-ray bursts from neutron star collisions (which forge gold); 4 angled detectors, cesium iodide scintillator + silicon photomultipliers; tested open-sky, thermal vacuum, magnetic calibration (uses Earth's field to orient); released from ISS Apr 18 2024; one of two solar panels failed to fully extend, blocking the star tracker, so it could not minimize drag; planned 12-18 months, re-entered Sep 16 2024; first GRB 240629A on June 29 2024. Facts: NASA Science Mar 21 2024 and Sep 3 2024 articles, SVS 14487-14490, 14608. Launch (SpaceX CRS-30) not shown.",
@@ -67,6 +145,35 @@
   "status": "candidate",
   "title": "This Tiny NASA Satellite Was Doomed. First, It Caught a Cosmic Blast."
  },
- "updated_at": "2026-12-21T02:53:24Z",
- "versions": []
+ "updated_at": "2026-12-21T03:14:25Z",
+ "versions": [
+  {
+   "captions_sha256": "cddf31132d71619eee54744db732941eb198d78c6d14c894c69c18576d6d52e1",
+   "created_at": "2026-12-21T03:11:34Z",
+   "description": "NASA's BurstCube was a shoebox-sized satellite that was doomed soon after it left the space station. But first, it caught one of the most powerful explosions in the universe. BurstCube was built at NASA's Goddard Space Flight Center in Maryland to catch short gamma-ray bursts, brief flashes of high-energy light made when neutron stars collide with other neutron stars or black holes. Those collisions also forge heavy elements like gold. Engineers tested it under open sky, in a vacuum chamber and in a magnetic field. It was released from the International Space Station on April 18, 2024. Then one of its two solar panels didn't fully open. It blocked the star tracker, so the satellite couldn't turn to cut its drag. The team had hoped for 12 to 18 months in orbit; it got about five. On June 29, 2024 it caught its first gamma-ray burst, GRB 240629A. On September 16, 2024 it re-entered the atmosphere.\n\nIn this episode:\n0:00 Doomed, but first...\n0:12 Catching gamma-ray bursts\n0:24 Inside BurstCube\n0:43 Released from the station\n0:56 Racing the clock\n\nSources:\n- NASA, NASA's Mini BurstCube Mission Detects Mega Blast (Sep 2024): https://science.nasa.gov/missions/small-satellite-missions/cubesats/burstcube/nasas-mini-burstcube-mission-detects-mega-blast/\n- NASA, NASA's Tiny BurstCube Mission Launches to Study Cosmic Blasts (Mar 2024): https://science.nasa.gov/missions/small-satellite-missions/cubesats/burstcube/nasas-tiny-burstcube-mission-launches-to-study-cosmic-blasts/\n- NASA SVS 14608, BurstCube Deploys from International Space Station: https://science.nasa.gov/svs/burstcube-deploys-from-international-space-station/\n- NASA SVS 14487-14490, BurstCube testing B-roll: https://science.nasa.gov/svs/burstcube-completes-an-open-sky-test/\n\nFootage: NASA, public domain; visuals only, no original audio or music. NASA does not endorse this video. Graphics: NEXORA illustrations, simplified.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#NASA #Space #GammaRayBurst #CubeSat #NEXORA",
+   "duration_s": 96.2,
+   "files": {
+    "captions": "/home/user/work/nx_burst/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_burst/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_burst/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "burstcube nasa",
+    "nasa cubesat gamma ray burst",
+    "what is a gamma ray burst",
+    "burstcube",
+    "cubesat",
+    "gamma ray burst",
+    "neutron star collision",
+    "nasa goddard",
+    "international space station",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "bb85aa73c33c2bf78b11c45865df718ec084624c70c6b464d67f7f35f7cb4f4f",
+   "title": "This Tiny NASA Satellite Was Doomed. First, It Caught a Cosmic Blast.",
+   "version_hash": "d0ae90dc28d5bd58274daabd0ce608dbc74a87abdc2a1fc6592b1cee9a2e4ac5",
+   "video_sha256": "ed84ca1466bfb21b50866419e69b385c39144a45424d08b27ffa116dfbdccd3b"
+  }
+ ]
 }
