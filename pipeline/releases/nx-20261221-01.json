@@ -1,0 +1,72 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-21T02:53:16Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-21T02:53:24Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "eec0d26f7de4fadb5294185382b86fe1a79f97a855acb4f1a0f90c1a77929da7"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-21T02:53:03Z",
+ "events": [
+  {
+   "at": "2026-12-21T02:53:03Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-21"
+  },
+  {
+   "at": "2026-12-21T02:53:16Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-21T02:53:24Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261221-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-21",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "BurstCube (Goddard, shoebox-sized CubeSat): short gamma-ray bursts from neutron star collisions (which forge gold); 4 angled detectors, cesium iodide scintillator + silicon photomultipliers; tested open-sky, thermal vacuum, magnetic calibration (uses Earth's field to orient); released from ISS Apr 18 2024; one of two solar panels failed to fully extend, blocking the star tracker, so it could not minimize drag; planned 12-18 months, re-entered Sep 16 2024; first GRB 240629A on June 29 2024. Facts: NASA Science Mar 21 2024 and Sep 3 2024 articles, SVS 14487-14490, 14608. Launch (SpaceX CRS-30) not shown.",
+  "id": "nx-burstcube-doomed",
+  "media": [
+   {
+    "credit": "NASA Goddard BurstCube B-roll (SVS 14487-14490)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/burstcube-completes-an-open-sky-test/"
+   },
+   {
+    "credit": "NASA ISS video of BurstCube deployment (SVS 14608)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/burstcube-deploys-from-international-space-station/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/small-satellite-missions/cubesats/burstcube/nasas-mini-burstcube-mission-detects-mega-blast/",
+   "https://science.nasa.gov/missions/small-satellite-missions/cubesats/burstcube/nasas-tiny-burstcube-mission-launches-to-study-cosmic-blasts/",
+   "https://science.nasa.gov/svs/burstcube-deploys-from-international-space-station/"
+  ],
+  "source": "Daily pipeline 2026-12-21; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "This Tiny NASA Satellite Was Doomed. First, It Caught a Cosmic Blast."
+ },
+ "updated_at": "2026-12-21T02:53:24Z",
+ "versions": []
+}
