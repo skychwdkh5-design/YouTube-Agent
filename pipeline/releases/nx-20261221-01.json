@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "e55a929aebe34b43977d98ed506d328a",
+  "approved_at": "2026-12-21T03:15:39Z",
+  "card_code": "664ED0EE",
+  "card_id": "card-664ed0ee",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd53DMLLDHHQ6t5oa5wzukcd",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "release": "nx-20261221-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d0ae90dc28d5bd58274daabd0ce608dbc74a87abdc2a1fc6592b1cee9a2e4ac5",
+  "video_id": "HPrbjJuvg_k",
+  "video_sha256": "ed84ca1466bfb21b50866419e69b385c39144a45424d08b27ffa116dfbdccd3b"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-21T03:11:33Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-664ed0ee",
    "code": "664ED0EE",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-21T03:15:39Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd53DMLLDHHQ6t5oa5wzukcd",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-22T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd53DMLLDHHQ6t5oa5wzukcd",
    "release": "nx-20261221-01",
    "shown_at": "2026-12-21T03:14:09Z",
    "slot": "2026-12-22T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "d0ae90dc28d5bd58274daabd0ce608dbc74a87abdc2a1fc6592b1cee9a2e4ac5",
    "video_id": "HPrbjJuvg_k"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-22T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "e55a929aebe34b43977d98ed506d328a",
+   "at": "2026-12-21T03:15:39Z",
+   "card_id": "card-664ed0ee",
+   "event": "approved"
+  },
+  {
+   "approval_id": "e55a929aebe34b43977d98ed506d328a",
+   "at": "2026-12-21T03:15:39Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-21T03:17:04Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-22T01:00:00Z",
+   "video_id": "HPrbjJuvg_k"
   }
  ],
  "id": "nx-20261221-01",
@@ -115,9 +159,15 @@
   "video_id": "HPrbjJuvg_k"
  },
  "production_day": "2026-12-21",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "url": "https://youtu.be/HPrbjJuvg_k",
+  "verified_at": "2026-12-21T03:17:04Z",
+  "video_id": "HPrbjJuvg_k"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "BurstCube (Goddard, shoebox-sized CubeSat): short gamma-ray bursts from neutron star collisions (which forge gold); 4 angled detectors, cesium iodide scintillator + silicon photomultipliers; tested open-sky, thermal vacuum, magnetic calibration (uses Earth's field to orient); released from ISS Apr 18 2024; one of two solar panels failed to fully extend, blocking the star tracker, so it could not minimize drag; planned 12-18 months, re-entered Sep 16 2024; first GRB 240629A on June 29 2024. Facts: NASA Science Mar 21 2024 and Sep 3 2024 articles, SVS 14487-14490, 14608. Launch (SpaceX CRS-30) not shown.",
@@ -145,7 +195,7 @@
   "status": "candidate",
   "title": "This Tiny NASA Satellite Was Doomed. First, It Caught a Cosmic Blast."
  },
- "updated_at": "2026-12-21T03:14:25Z",
+ "updated_at": "2026-12-21T03:17:04Z",
  "versions": [
   {
    "captions_sha256": "cddf31132d71619eee54744db732941eb198d78c6d14c894c69c18576d6d52e1",

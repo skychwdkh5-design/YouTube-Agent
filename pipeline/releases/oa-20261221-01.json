@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "b1456a960b14402d957f3d6f53fc1bcf",
+  "approved_at": "2026-12-21T03:16:52Z",
+  "card_code": "99E80FCF",
+  "card_id": "card-99e80fcf",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKyPhpHv3KbyAPg5YNyYakT",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "release": "oa-20261221-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "e02d8d092becc3383258dccc702d581f5d1a3b517b43f908e83a144c2da553f3",
+  "video_id": "0LeiFhUkzCY",
+  "video_sha256": "e524bf9fb4489c3346fb7024a344e8f97c137aa77b87e33d6c806986eca7ed93"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-21T03:01:19Z",
@@ -19,12 +37,20 @@
   {
    "card_id": "card-99e80fcf",
    "code": "99E80FCF",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-21T03:16:52Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKyPhpHv3KbyAPg5YNyYakT",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-22T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKyPhpHv3KbyAPg5YNyYakT",
    "release": "oa-20261221-01",
    "shown_at": "2026-12-21T03:04:05Z",
    "slot": "2026-12-22T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "e02d8d092becc3383258dccc702d581f5d1a3b517b43f908e83a144c2da553f3",
    "video_id": "0LeiFhUkzCY"
@@ -87,6 +113,24 @@
    "event": "card",
    "slot": "2026-12-22T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "b1456a960b14402d957f3d6f53fc1bcf",
+   "at": "2026-12-21T03:16:52Z",
+   "card_id": "card-99e80fcf",
+   "event": "approved"
+  },
+  {
+   "approval_id": "b1456a960b14402d957f3d6f53fc1bcf",
+   "at": "2026-12-21T03:16:52Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261221-01"
+  },
+  {
+   "at": "2026-12-21T03:17:35Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-22T01:00:00Z",
+   "video_id": "0LeiFhUkzCY"
   }
  ],
  "id": "oa-20261221-01",
@@ -105,9 +149,15 @@
   "video_id": "0LeiFhUkzCY"
  },
  "production_day": "2026-12-21",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-22T01:00:00Z",
+  "url": "https://youtu.be/0LeiFhUkzCY",
+  "verified_at": "2026-12-21T03:17:35Z",
+  "video_id": "0LeiFhUkzCY"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "HS3 (2012-2014): NASA's remotely piloted Global Hawk flown from Wallops over Atlantic hurricanes; up to 63,000 ft and 26 h; East Coast to Cape Verde, 4-6 h on station; dropsondes; Hurricane Edouard 2014; 600+ hours, 9 named storms. Facts: nasa.gov Sep 11 2014 Q&A, Oct 1 2015 video note; SVS 11559 (kickoff interview), SVS 12821 (Edouard dropsondes).",
@@ -136,7 +186,7 @@
   "status": "candidate",
   "title": "NASA Flew a Plane With No Pilot Over Hurricanes for 26 Hours"
  },
- "updated_at": "2026-12-21T03:04:18Z",
+ "updated_at": "2026-12-21T03:17:35Z",
  "versions": [
   {
    "captions_sha256": "307531db2e415282728c93f18261dd9450888c8d2a3ed1c364a60096e9afcf84",
