@@ -1,0 +1,20 @@
+{
+ "key_id": "bbe66e6b9ac17a24",
+ "rid": "eb83c1fcab95",
+ "status": "sent",
+ "created_at": 1797909205,
+ "expires_at": 1798514005,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке DEEBA847 (робот NASA в Гренландии, слот 23.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 23.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/DEEBA847",
+  "link": "https://youtu.be/fS1jAFDcqEQ"
+ },
+ "sent_at": 1797909205,
+ "message_id": 88
+}
