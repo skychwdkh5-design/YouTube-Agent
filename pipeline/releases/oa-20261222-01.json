@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "9c63033e186f407597cd19b82bfa479b",
+  "approved_at": "2026-12-22T03:51:22Z",
+  "card_code": "DEEBA847",
+  "card_id": "card-deeba847",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCQUCpRbBCqEuSQexanH2Ky",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "release": "oa-20261222-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "789e2db8d34000e921e57d656427ca07f92141d3e71a895b14696aa0b5b50b2d",
+  "video_id": "fS1jAFDcqEQ",
+  "video_sha256": "e312b485f57caeb00ee28faca41cef7f047d8a2a4a0889c5a654cd2a1ebe3db4"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-22T03:11:46Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-deeba847",
    "code": "DEEBA847",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-22T03:51:22Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCQUCpRbBCqEuSQexanH2Ky",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-23T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCQUCpRbBCqEuSQexanH2Ky",
    "release": "oa-20261222-01",
    "shown_at": "2026-12-22T03:12:56Z",
    "slot": "2026-12-23T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "789e2db8d34000e921e57d656427ca07f92141d3e71a895b14696aa0b5b50b2d",
    "video_id": "fS1jAFDcqEQ"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-23T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "9c63033e186f407597cd19b82bfa479b",
+   "at": "2026-12-22T03:51:22Z",
+   "card_id": "card-deeba847",
+   "event": "approved"
+  },
+  {
+   "approval_id": "9c63033e186f407597cd19b82bfa479b",
+   "at": "2026-12-22T03:51:23Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261222-01"
+  },
+  {
+   "at": "2026-12-22T03:53:15Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-23T01:00:00Z",
+   "video_id": "fS1jAFDcqEQ"
   }
  ],
  "id": "oa-20261222-01",
@@ -115,9 +159,15 @@
   "video_id": "fS1jAFDcqEQ"
  },
  "production_day": "2026-12-22",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "url": "https://youtu.be/fS1jAFDcqEQ",
+  "verified_at": "2026-12-22T03:53:15Z",
+  "video_id": "fS1jAFDcqEQ"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "GROVER (Goddard Remotely Operated Vehicle for Exploration and Research), student-developed solar rover with ground-penetrating radar; ~800 lb, 6 ft, two repurposed snowmobile tracks, inverted-V panels catch direct and reflected light; Summit Camp May 6 - June 8 2013, ice ~2 miles thick; gusts 30 mph, -22 F; commanded over Iridium satellite link from Idaho; radar for snow accumulation and the July 2012 melt layer. Facts: NASA Earth Matters May 10 + Jul 9 2013, SVS 11259/11303/11305 pages and NASA video transcripts.",
@@ -146,7 +196,7 @@
   "status": "candidate",
   "title": "NASA Sent a Solar-Powered Robot Across Greenland's Ice Sheet"
  },
- "updated_at": "2026-12-22T03:13:10Z",
+ "updated_at": "2026-12-22T03:53:15Z",
  "versions": [
   {
    "captions_sha256": "731d19c88af2674b2f90126c27f3254d76e3e9d26dcbaaff105f10949a0c45ea",

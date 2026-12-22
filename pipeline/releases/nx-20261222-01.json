@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "1cc40f5890394d1abf3d9d07b08c929c",
+  "approved_at": "2026-12-22T03:51:12Z",
+  "card_code": "77E5DBFA",
+  "card_id": "card-77e5dbfa",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEG1vdGBKbnp2GiPgYtsbE6",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "release": "nx-20261222-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "10115478613639924ff20fcc4a1880983fcab004a7b4a08bbd4e327ef49af94f",
+  "video_id": "BuXf1mntZLk",
+  "video_sha256": "7be1bb9d4c317e8aafbf38aee5fddb5c2e5bf354a9dfc75114f8b230952216c1"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-22T03:18:58Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-77e5dbfa",
    "code": "77E5DBFA",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-22T03:51:12Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEG1vdGBKbnp2GiPgYtsbE6",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-23T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEG1vdGBKbnp2GiPgYtsbE6",
    "release": "nx-20261222-01",
    "shown_at": "2026-12-22T03:20:57Z",
    "slot": "2026-12-23T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "10115478613639924ff20fcc4a1880983fcab004a7b4a08bbd4e327ef49af94f",
    "video_id": "BuXf1mntZLk"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-23T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "1cc40f5890394d1abf3d9d07b08c929c",
+   "at": "2026-12-22T03:51:12Z",
+   "card_id": "card-77e5dbfa",
+   "event": "approved"
+  },
+  {
+   "approval_id": "1cc40f5890394d1abf3d9d07b08c929c",
+   "at": "2026-12-22T03:51:13Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-22T03:53:12Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-23T01:00:00Z",
+   "video_id": "BuXf1mntZLk"
   }
  ],
  "id": "nx-20261222-01",
@@ -115,9 +159,15 @@
   "video_id": "BuXf1mntZLk"
  },
  "production_day": "2026-12-22",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-23T01:00:00Z",
+  "url": "https://youtu.be/BuXf1mntZLk",
+  "verified_at": "2026-12-22T03:53:12Z",
+  "video_id": "BuXf1mntZLk"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "TESS (launched 2018): transits; 4 cameras designed and developed by MIT; integration at Orbital ATK, Virginia; insulation for 248 F sunlight / -148 F shade; arrived KSC Feb 2018, final solar array deploy test; plan to image 85% of sky in two years; before science start, 17-hour image sequence July 25 2018 of comet C/2018 N1 with tail turning in solar wind. Facts: SVS 12843 film captions, SVS 12883/12892 KSC b-roll, SVS 13030 comet page, SVS TESS gallery (200,000 stars). Launch (SpaceX) not shown.",
@@ -152,7 +202,7 @@
   "status": "candidate",
   "title": "NASA Built 4 Cameras to Watch 200,000 Stars Blink"
  },
- "updated_at": "2026-12-22T03:21:14Z",
+ "updated_at": "2026-12-22T03:53:12Z",
  "versions": [
   {
    "captions_sha256": "5c84765a3a0ed10645d7e3ba1fca86445f908f64ccd4a5ef4d095d82d42a5093",
