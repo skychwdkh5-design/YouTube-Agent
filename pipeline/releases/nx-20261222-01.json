@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-22T03:18:58Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-22T03:18:58Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-22T02:53:59Z",
    "script": "script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-77e5dbfa",
+   "code": "77E5DBFA",
+   "expires_at": "2026-12-23T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdEG1vdGBKbnp2GiPgYtsbE6",
+   "release": "nx-20261222-01",
+   "shown_at": "2026-12-22T03:20:57Z",
+   "slot": "2026-12-23T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "10115478613639924ff20fcc4a1880983fcab004a7b4a08bbd4e327ef49af94f",
+   "video_id": "BuXf1mntZLk"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-22T02:53:59Z",
+ "endscreen": {
+  "title": "Students Flew Cameras 100,000 Feet Up to Watch an Eclipse",
+  "video_id": "SjUCpPGw9_0",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-22T02:53:59Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-22T02:54:04Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-22T03:18:58Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-22T03:18:58Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-22T03:18:59Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "101154786136"
+  },
+  {
+   "at": "2026-12-22T03:19:00Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261222-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-22T03:20:54Z",
+   "event": "preview_ready",
+   "video_id": "BuXf1mntZLk"
+  },
+  {
+   "at": "2026-12-22T03:20:57Z",
+   "event": "endscreen_pick",
+   "video_id": "SjUCpPGw9_0"
+  },
+  {
+   "at": "2026-12-22T03:20:57Z",
+   "card_id": "card-77e5dbfa",
+   "event": "card",
+   "slot": "2026-12-23T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261222-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-22T03:20:54Z",
+  "privacy": "private",
+  "url": "https://youtu.be/BuXf1mntZLk",
+  "version": 1,
+  "version_hash": "10115478613639924ff20fcc4a1880983fcab004a7b4a08bbd4e327ef49af94f",
+  "video_id": "BuXf1mntZLk"
+ },
  "production_day": "2026-12-22",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "TESS (launched 2018): transits; 4 cameras designed and developed by MIT; integration at Orbital ATK, Virginia; insulation for 248 F sunlight / -148 F shade; arrived KSC Feb 2018, final solar array deploy test; plan to image 85% of sky in two years; before science start, 17-hour image sequence July 25 2018 of comet C/2018 N1 with tail turning in solar wind. Facts: SVS 12843 film captions, SVS 12883/12892 KSC b-roll, SVS 13030 comet page, SVS TESS gallery (200,000 stars). Launch (SpaceX) not shown.",
@@ -74,6 +152,37 @@
   "status": "candidate",
   "title": "NASA Built 4 Cameras to Watch 200,000 Stars Blink"
  },
- "updated_at": "2026-12-22T02:54:04Z",
- "versions": []
+ "updated_at": "2026-12-22T03:21:14Z",
+ "versions": [
+  {
+   "captions_sha256": "5c84765a3a0ed10645d7e3ba1fca86445f908f64ccd4a5ef4d095d82d42a5093",
+   "created_at": "2026-12-22T03:18:59Z",
+   "description": "NASA's TESS planet hunter has four cameras built to watch 200,000 stars and find planets by the tiny dip in light called a transit. Here is how it was built and tested, and the comet it caught before its science even began.\n\nTESS, the Transiting Exoplanet Survey Satellite, launched in 2018. Its four cameras were designed and developed by MIT. Engineers assembled the spacecraft in a cleanroom at Orbital ATK in Virginia, mounted the cameras and joined them to the main body. The cameras are insulated because in space they face 248 F (about 120 C) in sunlight and -148 F (about -100 C) in shade. In February 2018 TESS arrived at NASA's Kennedy Space Center in Florida, where engineers tested its solar arrays. The plan: image 85 percent of the sky in two years. Before science operations began on July 25, 2018, TESS took 17 hours of images of comet C/2018 N1, its tail turning in the solar wind. That test showed it could take steady, repeated images of a large patch of sky.\n\nIn this episode:\n0:00 Four cameras, 200,000 stars\n0:10 How a transit works\n0:23 Building TESS\n0:40 Arrival in Florida\n0:56 A comet before science\n\nSources:\n- NASA Goddard, TESS Undergoes Integration and Testing (SVS 12843): https://science.nasa.gov/svs/tess-undergoes-integration-and-testing/\n- NASA, TESS Arrives at KSC (SVS 12883): https://science.nasa.gov/svs/tess-arrives-at-ksc/\n- NASA, TESS Solar Array Deploy (SVS 12892): https://science.nasa.gov/svs/tess-solar-array-deploy/\n- NASA Goddard, NASA's Planet-Hunting TESS Catches a Comet Before Starting Science (Aug 2018): https://science.nasa.gov/svs/nasas-planet-hunting-tess-catches-a-comet-before-starting-science-2/\n\nFootage: NASA Goddard and NASA Kennedy, public domain; original audio not used. The comet sequence is shown as a NEXORA illustration, not real imagery. Graphics are NEXORA illustrations. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#NASA #TESS #Exoplanets #Space",
+   "duration_s": 94.3,
+   "files": {
+    "captions": "/home/user/work/nx_tess/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_tess/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_tess/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "TESS",
+    "NASA TESS",
+    "Transiting Exoplanet Survey Satellite",
+    "exoplanets",
+    "transit method",
+    "planet hunter",
+    "comet C/2018 N1",
+    "Orbital ATK",
+    "Kennedy Space Center",
+    "MIT",
+    "space telescope",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "e28e63169ca9b2fa01bb43101ba68a75a76d74367cb1a9fcc9093d7af33d0e1e",
+   "title": "NASA Built 4 Cameras to Watch 200,000 Stars. Then They Caught a Comet.",
+   "version_hash": "10115478613639924ff20fcc4a1880983fcab004a7b4a08bbd4e327ef49af94f",
+   "video_sha256": "7be1bb9d4c317e8aafbf38aee5fddb5c2e5bf354a9dfc75114f8b230952216c1"
+  }
+ ]
 }
