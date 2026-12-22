@@ -1,0 +1,79 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-22T02:53:59Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-22T02:54:04Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "ea3aac7e470cff1168e833ccd42f52a6057add54c14617001c2256c6e0ea0ee8"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-22T02:53:59Z",
+ "events": [
+  {
+   "at": "2026-12-22T02:53:59Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-22"
+  },
+  {
+   "at": "2026-12-22T02:53:59Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-22T02:54:04Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261222-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-22",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "TESS (launched 2018): transits; 4 cameras designed and developed by MIT; integration at Orbital ATK, Virginia; insulation for 248 F sunlight / -148 F shade; arrived KSC Feb 2018, final solar array deploy test; plan to image 85% of sky in two years; before science start, 17-hour image sequence July 25 2018 of comet C/2018 N1 with tail turning in solar wind. Facts: SVS 12843 film captions, SVS 12883/12892 KSC b-roll, SVS 13030 comet page, SVS TESS gallery (200,000 stars). Launch (SpaceX) not shown.",
+  "id": "nx-tess-cameras-comet",
+  "media": [
+   {
+    "credit": "NASA Kennedy TESS b-roll (SVS 12883, 12892)",
+    "kind": "video",
+    "licence": "NASA public domain (NASA KSC)",
+    "url": "https://science.nasa.gov/svs/tess-arrives-at-ksc/"
+   },
+   {
+    "credit": "NASA Goddard TESS integration video (SVS 12843)",
+    "kind": "video",
+    "licence": "NASA public domain; burned-in captions cropped out, music not used",
+    "url": "https://science.nasa.gov/svs/tess-undergoes-integration-and-testing/"
+   },
+   {
+    "credit": "TESS comet images, MIT/NASA Goddard (SVS 13030)",
+    "kind": "video",
+    "licence": "MIT/NASA Goddard",
+    "url": "https://science.nasa.gov/svs/nasas-planet-hunting-tess-catches-a-comet-before-starting-science-2/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/svs/tess-undergoes-integration-and-testing/",
+   "https://science.nasa.gov/svs/nasas-planet-hunting-tess-catches-a-comet-before-starting-science-2/",
+   "https://science.nasa.gov/svs/tess-arrives-at-ksc/",
+   "https://science.nasa.gov/svs/tess-solar-array-deploy/"
+  ],
+  "source": "Daily pipeline 2026-12-22; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Built 4 Cameras to Watch 200,000 Stars Blink"
+ },
+ "updated_at": "2026-12-22T02:54:04Z",
+ "versions": []
+}

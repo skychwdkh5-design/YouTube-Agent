@@ -1,0 +1,180 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-22T03:11:46Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-22T03:11:45Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-22T02:45:11Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-22T02:45:16Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "1dccb534a3cfcb02e5fe44c4235b9b139b3a6a871fa96546a83f91765eba769c"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-deeba847",
+   "code": "DEEBA847",
+   "expires_at": "2026-12-23T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCQUCpRbBCqEuSQexanH2Ky",
+   "release": "oa-20261222-01",
+   "shown_at": "2026-12-22T03:12:56Z",
+   "slot": "2026-12-23T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "789e2db8d34000e921e57d656427ca07f92141d3e71a895b14696aa0b5b50b2d",
+   "video_id": "fS1jAFDcqEQ"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-22T02:45:11Z",
+ "endscreen": {
+  "title": "NASA’s Rover Ran Over a Rock on Mars. This Was Inside.",
+  "video_id": "c369ApHh8I8",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-22T02:45:11Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-22"
+  },
+  {
+   "at": "2026-12-22T02:45:11Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-22T02:45:16Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-22T03:11:45Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-22T03:11:46Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-22T03:11:46Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "789e2db8d340"
+  },
+  {
+   "at": "2026-12-22T03:11:46Z",
+   "branch": "pipeline-media/oa-20261222-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-22T03:12:53Z",
+   "event": "preview_ready",
+   "video_id": "fS1jAFDcqEQ"
+  },
+  {
+   "at": "2026-12-22T03:12:53Z",
+   "event": "endscreen_pick",
+   "video_id": "c369ApHh8I8"
+  },
+  {
+   "at": "2026-12-22T03:12:56Z",
+   "card_id": "card-deeba847",
+   "event": "card",
+   "slot": "2026-12-23T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261222-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-22T03:12:53Z",
+  "privacy": "private",
+  "url": "https://youtu.be/fS1jAFDcqEQ",
+  "version": 1,
+  "version_hash": "789e2db8d34000e921e57d656427ca07f92141d3e71a895b14696aa0b5b50b2d",
+  "video_id": "fS1jAFDcqEQ"
+ },
+ "production_day": "2026-12-22",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "GROVER (Goddard Remotely Operated Vehicle for Exploration and Research), student-developed solar rover with ground-penetrating radar; ~800 lb, 6 ft, two repurposed snowmobile tracks, inverted-V panels catch direct and reflected light; Summit Camp May 6 - June 8 2013, ice ~2 miles thick; gusts 30 mph, -22 F; commanded over Iridium satellite link from Idaho; radar for snow accumulation and the July 2012 melt layer. Facts: NASA Earth Matters May 10 + Jul 9 2013, SVS 11259/11303/11305 pages and NASA video transcripts.",
+  "id": "oa-grover-greenland",
+  "media": [
+   {
+    "credit": "NASA GROVER campaign b-roll, Summit, Greenland 2013 (SVS 11303)",
+    "kind": "video",
+    "licence": "NASA public domain (videographer Matthew Radcliff, USRA for NASA GSFC)",
+    "url": "https://science.nasa.gov/svs/grover-campaign-2013-b-roll/"
+   },
+   {
+    "credit": "NASA GROVER prototype b-roll (SVS 11259)",
+    "kind": "video",
+    "licence": "NASA public domain; only clips credited NASA/Michael Comberiate (Boise State and UMCP-credited clips not used)",
+    "url": "https://science.nasa.gov/svs/grover-heads-to-greenland/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/blogs/earth-matters/2013/05/10/meet-grover-nasas-rover-in-greenland/",
+   "https://science.nasa.gov/blogs/earth-matters/2013/07/09/nasas-polar-robotic-ranger-passes-its-first-greenland-test/",
+   "https://science.nasa.gov/svs/grover-goes-to-greenland/",
+   "https://science.nasa.gov/svs/grover-heads-to-greenland/"
+  ],
+  "source": "Daily pipeline 2026-12-22; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Sent a Solar-Powered Robot Across Greenland's Ice Sheet"
+ },
+ "updated_at": "2026-12-22T03:13:10Z",
+ "versions": [
+  {
+   "captions_sha256": "731d19c88af2674b2f90126c27f3254d76e3e9d26dcbaaff105f10949a0c45ea",
+   "created_at": "2026-12-22T03:11:46Z",
+   "description": "Not every NASA rover goes to Mars. GROVER, a solar-powered robot developed by students and named for NASA's Goddard Space Flight Center, drove across the Greenland ice sheet in 2013. It weighs about 800 pounds, stands six feet tall and rolls on two repurposed snowmobile tracks, with solar panels in an upside-down V that catch sunlight from the sky and sunlight reflected off the snow. From May 6 to June 8, 2013 it worked at Summit Camp, the highest spot in Greenland, on ice about two miles thick, in 30 mph gusts and temperatures down to -22°F (-30°C). Its ground-penetrating radar looks at how snow builds up, including a frozen melt layer from July 2012. By the end, a team in Idaho could drive it over a satellite link.\n\nIn this episode:\n0:00 Not on Mars\n0:12 A robot built by students\n0:22 Summit Camp, Greenland\n0:35 Brutal cold\n0:45 What its radar sees\n0:57 Driven from Idaho\n\nSources:\n- NASA, Meet GROVER: NASA's Rover in Greenland (May 2013): https://science.nasa.gov/blogs/earth-matters/2013/05/10/meet-grover-nasas-rover-in-greenland/\n- NASA, NASA's Polar Robotic Ranger Passes Its First Greenland Test (Jul 2013): https://science.nasa.gov/blogs/earth-matters/2013/07/09/nasas-polar-robotic-ranger-passes-its-first-greenland-test/\n- NASA SVS 11305, GROVER Goes to Greenland: https://science.nasa.gov/svs/grover-goes-to-greenland/\n- NASA SVS 11303, GROVER Campaign 2013 b-roll: https://science.nasa.gov/svs/grover-campaign-2013-b-roll/\n- NASA SVS 11259, GROVER Heads to Greenland: https://science.nasa.gov/svs/grover-heads-to-greenland/\n\nFootage: NASA, public domain; visuals only, no original audio or music. NASA does not endorse this video. Graphics: Orbital Atlas illustrations, not to scale.\nNarration: the channel creator's own voice, generated with ElevenLabs voice cloning.\n\n#Greenland #NASA #Robot #Arctic #OrbitalAtlas",
+   "duration_s": 94.0,
+   "files": {
+    "captions": "/home/user/work/oa_grover/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_grover/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_grover/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa rover greenland",
+    "nasa grover robot",
+    "greenland ice sheet robot",
+    "grover rover",
+    "greenland ice sheet",
+    "summit camp greenland",
+    "solar powered robot",
+    "ground penetrating radar",
+    "nasa goddard",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "6f316db7db057b7ee6f3454291067f19527ec683433c1f6d8abac55797a07bea",
+   "title": "Not Every NASA Rover Goes to Mars. This One Drove on Greenland.",
+   "version_hash": "789e2db8d34000e921e57d656427ca07f92141d3e71a895b14696aa0b5b50b2d",
+   "video_sha256": "e312b485f57caeb00ee28faca41cef7f047d8a2a4a0889c5a654cd2a1ebe3db4"
+  }
+ ]
+}
