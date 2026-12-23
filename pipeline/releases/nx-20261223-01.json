@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-23T03:08:56Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-23T03:08:56Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-23T02:57:41Z",
    "script": "script.md"
@@ -12,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-2154ddf1",
+   "code": "2154DDF1",
+   "expires_at": "2026-12-24T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdL73cWpkJ8whtkkMxGHPJgi",
+   "release": "nx-20261223-01",
+   "shown_at": "2026-12-23T03:11:30Z",
+   "slot": "2026-12-24T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "a49d6ada1f455a6af6813c15ff70604b1628e3dc2f0b0194d12bf60b56a5f201",
+   "video_id": "s99nbeEazP4"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-23T02:57:41Z",
+ "endscreen": {
+  "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield",
+  "video_id": "glCILx48eis",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-23T02:57:41Z",
@@ -31,15 +58,66 @@
    "at": "2026-12-23T02:57:45Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-23T03:08:56Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-23T03:08:56Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-23T03:08:56Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "a49d6ada1f45"
+  },
+  {
+   "at": "2026-12-23T03:08:57Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261223-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-23T03:11:27Z",
+   "event": "preview_ready",
+   "video_id": "s99nbeEazP4"
+  },
+  {
+   "at": "2026-12-23T03:11:30Z",
+   "event": "endscreen_pick",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2026-12-23T03:11:30Z",
+   "card_id": "card-2154ddf1",
+   "event": "card",
+   "slot": "2026-12-24T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261223-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-23T03:11:27Z",
+  "privacy": "private",
+  "url": "https://youtu.be/s99nbeEazP4",
+  "version": 1,
+  "version_hash": "a49d6ada1f455a6af6813c15ff70604b1628e3dc2f0b0194d12bf60b56a5f201",
+  "video_id": "s99nbeEazP4"
+ },
  "production_day": "2026-12-23",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "PACE (launched Feb 8 2024): OCI hyperspectral, >200 wavelengths UV/visible/near-IR vs a handful before; identifies phytoplankton communities for the first time from space, daily and global; phytoplankton feed food webs and produce oxygen; two polarimeters (SPEXone, HARP2) reveal aerosol shape and size; forecast fisheries health, track harmful algal blooms. Live: SVS 14236 Goddard I&T B-roll (OCI, thermal vacuum, mass properties spin, beauty shots) and KSC/Astrotech processing Dec 2023. Launch (SpaceX) not shown. Facts: NASA EO 'PACE Makes it to Space' (Feb 2024), NASA Notes from the Field 'Keeping PACE with Ocean Change' (Jul 2026).",
@@ -61,6 +139,36 @@
   "status": "candidate",
   "title": "Old Ocean Satellites Saw a Few Colors. NASA's PACE Sees 200."
  },
- "updated_at": "2026-12-23T02:57:45Z",
- "versions": []
+ "updated_at": "2026-12-23T03:11:46Z",
+ "versions": [
+  {
+   "captions_sha256": "a723a0bdcf50eaf6cd86022b34eb67ffb91b0a17e064c371941737f76a436834",
+   "created_at": "2026-12-23T03:08:56Z",
+   "description": "NASA's PACE satellite sees the ocean in more than 200 colors, where older ocean color satellites saw only a handful. That lets scientists tell which phytoplankton are in the water, from space, every day.\n\nPACE, short for Plankton, Aerosol, Cloud, ocean Ecosystem, was built at NASA's Goddard Space Flight Center in Maryland. Its Ocean Color Instrument records ultraviolet, visible and near-infrared light in more than 200 wavelengths. Phytoplankton, microscopic organisms at the base of ocean food webs that also produce oxygen, color the water in different shades, so PACE can identify which communities are present, for the first time from space, on daily, global scales. Before launch, engineers tested PACE in a thermal vacuum chamber and measured its mass properties; in Florida they checked its solar array. PACE launched on February 8, 2024. Its two polarimeters, SPEXone and HARP2, reveal the shape and size of aerosols such as dust and smoke. Its data help forecast the health of fisheries and track harmful algal blooms.\n\nIn this episode:\n0:00 200 colors instead of a few\n0:13 The Ocean Color Instrument\n0:23 Why phytoplankton matter\n0:38 Testing and launch\n0:51 Dust, smoke and algal blooms\n\nSources:\n- NASA Earth Observatory, PACE Makes it to Space (Feb 2024): https://science.nasa.gov/earth/earth-observatory/pace-makes-it-to-space-152424/\n- NASA Science, Keeping PACE with Ocean Change (Jul 2026): https://science.nasa.gov/blogs/notes-from-the-field/2026/07/07/keeping-pace-with-ocean-change/\n- NASA SVS, PACE Integration and Testing Footage (SVS 14236): https://science.nasa.gov/svs/pace-integration-and-testing-footage/\n\nFootage: NASA Goddard and NASA Kennedy, public domain; original audio not used; launch footage not used. Graphics are NEXORA illustrations, simplified. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#NASA #PACE #Ocean #Satellite",
+   "duration_s": 84.0,
+   "files": {
+    "captions": "/home/user/work/nx_pace/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_pace/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_pace/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "PACE",
+    "NASA PACE",
+    "ocean color",
+    "phytoplankton",
+    "hyperspectral",
+    "satellite",
+    "Goddard",
+    "aerosols",
+    "harmful algal blooms",
+    "Earth science",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "132fc9490203a62750045b20188cb87a1ed6bcf066669005b261c3a4e933cfe7",
+   "title": "Old Ocean Satellites Saw a Few Colors. NASA's PACE Sees 200.",
+   "version_hash": "a49d6ada1f455a6af6813c15ff70604b1628e3dc2f0b0194d12bf60b56a5f201",
+   "video_sha256": "43c090d9148013da7d5288f58c86e6422a1768313d0e1b191e47e6c60401b232"
+  }
+ ]
 }
