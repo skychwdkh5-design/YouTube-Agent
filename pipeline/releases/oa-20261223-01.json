@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "eadbcf7fcb6643eebb200134598df0c8",
+  "approved_at": "2026-12-23T03:54:45Z",
+  "card_code": "51C4F706",
+  "card_id": "card-51c4f706",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTJbGiVzobY6KtzJGbrHhWH",
+  "publish_at": "2026-12-24T01:00:00Z",
+  "release": "oa-20261223-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d6bd859c72b6ad7f1525851d483e6dc67d20e480c8e094d0c9d1fb9c327dea0f",
+  "video_id": "8BkiOO-ScCs",
+  "video_sha256": "aa8d738b8f07e39830beba0558c1ff477a6a7b1f430d7c71a28f183d2a4d6958"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-23T03:00:37Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-51c4f706",
    "code": "51C4F706",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-23T03:54:45Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTJbGiVzobY6KtzJGbrHhWH",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-24T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdTJbGiVzobY6KtzJGbrHhWH",
    "release": "oa-20261223-01",
    "shown_at": "2026-12-23T03:02:51Z",
    "slot": "2026-12-24T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "d6bd859c72b6ad7f1525851d483e6dc67d20e480c8e094d0c9d1fb9c327dea0f",
    "video_id": "8BkiOO-ScCs"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-24T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "eadbcf7fcb6643eebb200134598df0c8",
+   "at": "2026-12-23T03:54:45Z",
+   "card_id": "card-51c4f706",
+   "event": "approved"
+  },
+  {
+   "approval_id": "eadbcf7fcb6643eebb200134598df0c8",
+   "at": "2026-12-23T03:54:46Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261223-01"
+  },
+  {
+   "at": "2026-12-23T03:55:32Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-24T01:00:00Z",
+   "video_id": "8BkiOO-ScCs"
   }
  ],
  "id": "oa-20261223-01",
@@ -115,9 +159,15 @@
   "video_id": "8BkiOO-ScCs"
  },
  "production_day": "2026-12-23",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-24T01:00:00Z",
+  "url": "https://youtu.be/8BkiOO-ScCs",
+  "verified_at": "2026-12-23T03:55:32Z",
+  "video_id": "8BkiOO-ScCs"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Operation IceBridge DC-8 crew saw the Pine Island Glacier rift in Oct 2011; Oct 26 2011 photo flight (photo every 2 s, 3D model: ~240 ft wide, 150 ft deep, >18 mi); crack across shelf by July 2013; iceberg B-31 separated Nov 9-11 2013, 35x20 km (21x12 mi), ~700 km2, size of Singapore; rift upstream of 30-year average calving front; PIG thinning/draining, large sea-level contributor. Live: IceBridge DC-8 2011 preview footage, window shot over crack, DMS monitor, P-3 2013 McMurdo B-roll, DC-8 2014 transit interior (labelled years). Animation: SVS 10923 3D flythrough, SVS 11529 MODIS timelapse.",
@@ -164,7 +214,7 @@
   "status": "candidate",
   "title": "NASA Spotted a Giant Crack in Antarctica. Two Years Later, It Broke Off."
  },
- "updated_at": "2026-12-23T03:03:08Z",
+ "updated_at": "2026-12-23T03:55:32Z",
  "versions": [
   {
    "captions_sha256": "41ff0f7a708963b20381ef9cc6c060c3914fbe1a86226c414b40b45f5efda8f8",

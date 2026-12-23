@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "960cfd5bd7244c64b72b36451970fc39",
+  "approved_at": "2026-12-23T03:53:39Z",
+  "card_code": "2154DDF1",
+  "card_id": "card-2154ddf1",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdL73cWpkJ8whtkkMxGHPJgi",
+  "publish_at": "2026-12-24T01:00:00Z",
+  "release": "nx-20261223-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a49d6ada1f455a6af6813c15ff70604b1628e3dc2f0b0194d12bf60b56a5f201",
+  "video_id": "s99nbeEazP4",
+  "video_sha256": "43c090d9148013da7d5288f58c86e6422a1768313d0e1b191e47e6c60401b232"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-23T03:08:56Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-2154ddf1",
    "code": "2154DDF1",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-23T03:53:39Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdL73cWpkJ8whtkkMxGHPJgi",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-24T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdL73cWpkJ8whtkkMxGHPJgi",
    "release": "nx-20261223-01",
    "shown_at": "2026-12-23T03:11:30Z",
    "slot": "2026-12-24T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a49d6ada1f455a6af6813c15ff70604b1628e3dc2f0b0194d12bf60b56a5f201",
    "video_id": "s99nbeEazP4"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-24T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "960cfd5bd7244c64b72b36451970fc39",
+   "at": "2026-12-23T03:53:39Z",
+   "card_id": "card-2154ddf1",
+   "event": "approved"
+  },
+  {
+   "approval_id": "960cfd5bd7244c64b72b36451970fc39",
+   "at": "2026-12-23T03:53:40Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-23T03:55:05Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-24T01:00:00Z",
+   "video_id": "s99nbeEazP4"
   }
  ],
  "id": "nx-20261223-01",
@@ -115,9 +159,15 @@
   "video_id": "s99nbeEazP4"
  },
  "production_day": "2026-12-23",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-24T01:00:00Z",
+  "url": "https://youtu.be/s99nbeEazP4",
+  "verified_at": "2026-12-23T03:55:05Z",
+  "video_id": "s99nbeEazP4"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "PACE (launched Feb 8 2024): OCI hyperspectral, >200 wavelengths UV/visible/near-IR vs a handful before; identifies phytoplankton communities for the first time from space, daily and global; phytoplankton feed food webs and produce oxygen; two polarimeters (SPEXone, HARP2) reveal aerosol shape and size; forecast fisheries health, track harmful algal blooms. Live: SVS 14236 Goddard I&T B-roll (OCI, thermal vacuum, mass properties spin, beauty shots) and KSC/Astrotech processing Dec 2023. Launch (SpaceX) not shown. Facts: NASA EO 'PACE Makes it to Space' (Feb 2024), NASA Notes from the Field 'Keeping PACE with Ocean Change' (Jul 2026).",
@@ -139,7 +189,7 @@
   "status": "candidate",
   "title": "Old Ocean Satellites Saw a Few Colors. NASA's PACE Sees 200."
  },
- "updated_at": "2026-12-23T03:11:46Z",
+ "updated_at": "2026-12-23T03:55:05Z",
  "versions": [
   {
    "captions_sha256": "a723a0bdcf50eaf6cd86022b34eb67ffb91b0a17e064c371941737f76a436834",
