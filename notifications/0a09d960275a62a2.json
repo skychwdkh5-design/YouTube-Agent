@@ -1,0 +1,20 @@
+{
+ "key_id": "0a09d960275a62a2",
+ "rid": "6f10f1878945",
+ "status": "sent",
+ "created_at": 1797995523,
+ "expires_at": 1798600323,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 2154DDF1 (спутник PACE, слот 24.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 24.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/2154DDF1",
+  "link": "https://youtu.be/s99nbeEazP4"
+ },
+ "sent_at": 1797995523,
+ "message_id": 92
+}
