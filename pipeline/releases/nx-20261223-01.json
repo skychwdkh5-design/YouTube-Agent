@@ -1,0 +1,66 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-23T02:57:41Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-23T02:57:45Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "acb70850c242a1c03e38c16982774dc75fd4c135b554e328ff740156c3b4e1e4"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-23T02:57:41Z",
+ "events": [
+  {
+   "at": "2026-12-23T02:57:41Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-23"
+  },
+  {
+   "at": "2026-12-23T02:57:41Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-23T02:57:45Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261223-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-23",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "PACE (launched Feb 8 2024): OCI hyperspectral, >200 wavelengths UV/visible/near-IR vs a handful before; identifies phytoplankton communities for the first time from space, daily and global; phytoplankton feed food webs and produce oxygen; two polarimeters (SPEXone, HARP2) reveal aerosol shape and size; forecast fisheries health, track harmful algal blooms. Live: SVS 14236 Goddard I&T B-roll (OCI, thermal vacuum, mass properties spin, beauty shots) and KSC/Astrotech processing Dec 2023. Launch (SpaceX) not shown. Facts: NASA EO 'PACE Makes it to Space' (Feb 2024), NASA Notes from the Field 'Keeping PACE with Ocean Change' (Jul 2026).",
+  "id": "nx-pace-200-colors",
+  "media": [
+   {
+    "credit": "NASA Goddard, PACE integration and testing footage (SVS 14236)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/pace-integration-and-testing-footage/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/earth/earth-observatory/pace-makes-it-to-space-152424/",
+   "https://science.nasa.gov/blogs/notes-from-the-field/2026/07/07/keeping-pace-with-ocean-change/",
+   "https://science.nasa.gov/svs/pace-integration-and-testing-footage/"
+  ],
+  "source": "Daily pipeline 2026-12-23; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "Old Ocean Satellites Saw a Few Colors. NASA's PACE Sees 200."
+ },
+ "updated_at": "2026-12-23T02:57:45Z",
+ "versions": []
+}
