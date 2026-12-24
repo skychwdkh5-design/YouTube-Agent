@@ -1,6 +1,14 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-24T03:30:38Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-24T03:30:38Z",
+   "video": "out/final.mp4"
+  },
   "scripted": {
    "at": "2026-12-24T03:01:21Z",
    "script": "script.md"
@@ -11,10 +19,20 @@
    "voice_sha256": "0d35b4b32698accc2428f9bbe74ae06bf593556245c082061aa51b1abfb469a5"
   }
  },
- "blocker": null,
+ "blocker": {
+  "prev_stage": "preview_ready",
+  "reason": "topic already published on NEXORA 09.12 (iHglKgRr6BA, release nx-20261205-01); replaced by nx-20261224-02; private preview jv2TBbPrfCA left untouched (delete only with owner's yes)",
+  "resume_at": "voiced",
+  "since": "2026-12-24T03:34:13Z"
+ },
  "cards": [],
  "channel": "nx",
  "created_at": "2026-12-24T03:01:21Z",
+ "endscreen": {
+  "title": "NASA Launched a Rocket Into the Dark Holes of the Northern Lights",
+  "video_id": "iHglKgRr6BA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-24T03:01:21Z",
@@ -31,15 +49,71 @@
    "at": "2026-12-24T03:01:25Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-24T03:30:38Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-24T03:30:38Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-24T03:30:38Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "e6b5e1dbc49d"
+  },
+  {
+   "at": "2026-12-24T03:30:39Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261224-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-24T03:32:53Z",
+   "event": "preview_ready",
+   "video_id": "jv2TBbPrfCA"
+  },
+  {
+   "at": "2026-12-24T03:32:54Z",
+   "event": "endscreen_pick",
+   "video_id": "iHglKgRr6BA"
+  },
+  {
+   "at": "2026-12-24T03:34:13Z",
+   "event": "blocked",
+   "reason": "topic already published on NEXORA 09.12 (iHglKgRr6BA, release nx-20261205-01); replaced by nx-20261224-02; private preview jv2TBbPrfCA left untouched (delete only with owner's yes)",
+   "resume_at": "voiced"
+  },
+  {
+   "at": "2026-12-24T03:36:00Z",
+   "by": "claude",
+   "event": "dropped",
+   "reason": "topic already published on NEXORA 2026-12-09 (iHglKgRr6BA, nx-20261205-01); never carded; private preview jv2TBbPrfCA kept until the owner decides"
   }
  ],
  "id": "nx-20261224-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-24T03:32:53Z",
+  "privacy": "private",
+  "url": "https://youtu.be/jv2TBbPrfCA",
+  "version": 1,
+  "version_hash": "e6b5e1dbc49d32ef5ae6ee4c570b329ab37785f92ffe72fbbf18e0a1d9af3c01",
+  "video_id": "jv2TBbPrfCA"
+ },
  "production_day": "2026-12-24",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "dropped",
  "test": false,
  "topic": {
   "angle": "Black and Diffuse Aurora Science Surveyor (BADASS), PI Marilia Samara (NASA Goddard). Black auroras: dark patches/stripes inside aurora; Cluster research hinted electrons escaping upward; need to detect outgoing electrons ('otherwise ... just the lack of aurora'). Instruments built/tested at Goddard incl. vacuum chamber (SVS 14944); sounding rocket ~15-minute suborbital flight from Poker Flat near Fairbanks. 2025 window (opened Jan 21) - launch conditions favorable but no black aurora, stayed grounded. Launched Feb 9 2026 and placed instruments inside a black aurora (SVS 14954).",
@@ -73,6 +147,36 @@
   "status": "candidate",
   "title": "NASA Waited a Year for a Hole in the Northern Lights. Then It Fired a Rocket Into It."
  },
- "updated_at": "2026-12-24T03:01:25Z",
- "versions": []
+ "updated_at": "2026-12-24T03:46:01Z",
+ "versions": [
+  {
+   "captions_sha256": "5da87ec0cefcfa88c22dae0d46b3e30d40a61627c4fadf483032fe579d868abf",
+   "created_at": "2026-12-24T03:30:38Z",
+   "description": "A black aurora is a dark hole in the northern lights. NASA built a sounding rocket to fly into one, waited a whole season in 2025, and launched it on February 9, 2026.\n\nA normal aurora glows when electrons stream down from space and hit gases in the upper atmosphere. Black auroras are dark patches and stripes inside that glow. Research with the ESA/NASA Cluster satellites hinted that in these spots electrons may be escaping back out into space, and the only way to know is to detect the outgoing electrons; otherwise, as NASA physicist Marilia Samara put it, it is just the lack of aurora. Her team at NASA's Goddard Space Flight Center built and tested electron instruments for the Black and Diffuse Aurora Science Surveyor, including tests in a vacuum chamber. Sounding rockets fly instruments on short suborbital flights of about 15 minutes; this one flies from Poker Flat Research Range near Fairbanks, Alaska. In the 2025 launch window, launch conditions were favorable but no black aurora appeared, so the rocket stayed on the ground. On February 9, 2026, it launched and placed its instruments inside a black aurora.\n\nIn this episode:\n0:00 A hole in the northern lights\n0:13 Electrons going the wrong way\n0:25 Building the detectors\n0:38 The plan: Alaska\n0:53 The launch\n\nSources:\n- NASA Science, NASA Rockets to Fly Through Flickering, Vanishing Auroras (Jan-Feb 2025): https://science.nasa.gov/science-research/heliophysics/nasa-rockets-flickering-vanishing-auroras/\n- NASA SVS 14944, Black Aurora Rocket Instrument Testing at NASA Goddard (Jan 2026): https://science.nasa.gov/svs/black-aurora-rocket-instrument-testing-at-nasa-goddard/\n- NASA SVS 14954, NASA's Illuminate Series 2026 (Dark Secrets of the Black Aurora): https://science.nasa.gov/svs/nasas-illuminate-series-2026-4/\n\nFootage: NASA (SVS 14944, 12598, 14954), public domain; original audio and music not used; third-party aurora images not used. The 2017 launch is an earlier rocket and is labelled on screen. Aurora graphics are schematic illustrations. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#Aurora #NorthernLights #NASA #Space",
+   "duration_s": 87.1,
+   "files": {
+    "captions": "/home/user/work/nx_black/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_black/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_black/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "black aurora",
+    "northern lights",
+    "aurora",
+    "NASA",
+    "sounding rocket",
+    "Poker Flat",
+    "Alaska",
+    "NASA Goddard",
+    "space weather",
+    "electrons",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "99308a8649e95848adbab7068df4749ee08119a51a73c6e3d9d45e3c3b7f42c5",
+   "title": "NASA Waited a Year for a Hole in the Northern Lights. Then It Fired a Rocket Into It.",
+   "version_hash": "e6b5e1dbc49d32ef5ae6ee4c570b329ab37785f92ffe72fbbf18e0a1d9af3c01",
+   "video_sha256": "91f100596d096fd204bcb3ba1425e55b6448904da4600b60b9e421f592689764"
+  }
+ ]
 }

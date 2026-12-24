@@ -1,0 +1,85 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-24T03:36:00Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-24T03:36:05Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "2bda5347a256c2552811f5fad18beec9646fd476b484769e7a294f7a27a6f425"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-24T03:36:00Z",
+ "events": [
+  {
+   "at": "2026-12-24T03:36:00Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-24"
+  },
+  {
+   "at": "2026-12-24T03:36:00Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-24T03:36:05Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261224-02",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-24",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Webb OTIS cryo-vacuum test in Chamber A at NASA Johnson, 2017: arrival in C-5 at Ellington May 2017 in STTARS, road move to JSC; door closed Jul 10; air removal ~1 week; cooling with liquid nitrogen + cold gaseous helium to ~-387 F (40 K), 260 F colder than any temperature recorded on Earth's surface; 18 mirror segments alignment check; Hurricane Harvey landfall Aug 25 Cat 4, up to 50 in of rain; team worked overnight shifts, test not interrupted; ~100 days, door unsealed Nov 18; rolled out Dec 1. Chamber A famous for Apollo. Footage: SVS 12757 door closing, 12812 rollout, 12818 timelapse, 12609 arrival + STTARS move.",
+  "id": "nx-webb-chamber-a-hurricane-harvey",
+  "media": [
+   {
+    "credit": "NASA Goddard/Michael McClare (SVS 12757)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/nasas-johnson-space-center-chamber-a-door-closing-b-roll/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 12812)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/webb-telescope-moved-out-of-chamber-a-after-cryogenic-test-b-roll/"
+   },
+   {
+    "credit": "NASA Goddard/Michael McClare (SVS 12818)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/webb-telescopes-houston-highlights-time-lapse/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 12609)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/webb-telescope-element-arrives-at-nasa-jsc-for-cryogenic-testing/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/universe/nasas-james-webb-space-telescope-completes-final-cryogenic-testing/",
+   "https://www.nasa.gov/universe/webb-telescopes-houston-highlights/",
+   "https://www.nasa.gov/universe/nasas-webb-telescope-summertime-deep-freeze-continues/",
+   "https://science.nasa.gov/svs/nasa-upgrades-chamber-a-to-enable-testing-of-webb-telescope/"
+  ],
+  "source": "Daily pipeline 2026-12-24 (replaces nx-20261224-01, topic already published 09.12); SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Froze Webb in a Giant Chamber. Then a Hurricane Hit Houston."
+ },
+ "updated_at": "2026-12-24T03:46:01Z",
+ "versions": []
+}

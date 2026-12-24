@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "30584086bbb84228a72ae2b05ded9178",
+  "approved_at": "2026-12-24T03:46:01Z",
+  "card_code": "E67EF7A9",
+  "card_id": "card-e67ef7a9",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5rS9NrVPfSYzqpSo72L6xC",
+  "publish_at": "2026-12-25T01:00:00Z",
+  "release": "oa-20261224-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "c7ab4b62834db78f1b556302c7399f2edead4126e0af7d52b064f2b4c2bf8de2",
+  "video_id": "il3d59QmsMU",
+  "video_sha256": "2eebfd63aa13a2023e48c9b632baf5d57f5c663146f4daaf0826d5dabc63ee31"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-24T03:10:01Z",
@@ -24,12 +42,20 @@
   {
    "card_id": "card-e67ef7a9",
    "code": "E67EF7A9",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-24T03:46:01Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5rS9NrVPfSYzqpSo72L6xC",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-25T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5rS9NrVPfSYzqpSo72L6xC",
    "release": "oa-20261224-01",
    "shown_at": "2026-12-24T03:12:35Z",
    "slot": "2026-12-25T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "c7ab4b62834db78f1b556302c7399f2edead4126e0af7d52b064f2b4c2bf8de2",
    "video_id": "il3d59QmsMU"
@@ -97,6 +123,24 @@
    "event": "card",
    "slot": "2026-12-25T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "30584086bbb84228a72ae2b05ded9178",
+   "at": "2026-12-24T03:46:01Z",
+   "card_id": "card-e67ef7a9",
+   "event": "approved"
+  },
+  {
+   "approval_id": "30584086bbb84228a72ae2b05ded9178",
+   "at": "2026-12-24T03:46:02Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261224-01"
+  },
+  {
+   "at": "2026-12-24T03:46:54Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-25T01:00:00Z",
+   "video_id": "il3d59QmsMU"
   }
  ],
  "id": "oa-20261224-01",
@@ -115,9 +159,15 @@
   "video_id": "il3d59QmsMU"
  },
  "production_day": "2026-12-24",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-25T01:00:00Z",
+  "url": "https://youtu.be/il3d59QmsMU",
+  "verified_at": "2026-12-24T03:46:54Z",
+  "video_id": "il3d59QmsMU"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "HyspIRI preparatory airborne campaign, Hawaii, late Jan 2017, six weeks: ER-2 (20,000-70,000 ft, above 99% of atmosphere) from Marine Corps Base Hawaii; pilot Stu Broce in pressure suit; studied lava flows, thermal anomalies, gas plumes, volcanic gas effects on vegetation; precursor data for HyspIRI satellite concept (volcanoes, wildfires, drought). Kilauea Pu'u O'o eruption since 1983; 61g flow into sea since late July 2016; Kamokuna lava delta collapse Dec 31 2016. May 3 2018 fissures in Leilani Estates; 23 fissures by May 25 2018, new ocean entry. Live: SVS 12510 ER-2 B-roll + Kilauea lava B-roll (NASA/Mike Agnew). Animation: SVS 30977 Landsat 2018.",
@@ -148,7 +198,7 @@
   "status": "candidate",
   "title": "NASA Flew Above 99% of the Air to Watch a Volcano. Then It Broke Open."
  },
- "updated_at": "2026-12-24T03:12:53Z",
+ "updated_at": "2026-12-24T03:46:54Z",
  "versions": [
   {
    "captions_sha256": "a2abe3f8577caf40c7b05aa0ecf22487f43d928739159af1b740f73f6eb8f3b1",
