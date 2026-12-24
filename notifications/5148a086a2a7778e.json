@@ -1,0 +1,20 @@
+{
+ "key_id": "5148a086a2a7778e",
+ "rid": "f18961493d82",
+ "status": "sent",
+ "created_at": 1798085189,
+ "expires_at": 1798689989,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 6A30DD22 (Webb в камере Chamber A и ураган Харви, слот 25.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 25.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/6A30DD22",
+  "link": "https://youtu.be/p8VDSWdDTTo"
+ },
+ "sent_at": 1798085189,
+ "message_id": 97
+}
