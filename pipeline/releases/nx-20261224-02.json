@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "6ef6c620d2b34833b4377ace81ca97f6",
+  "approved_at": "2026-12-24T04:06:49Z",
+  "card_code": "6A30DD22",
+  "card_id": "card-6a30dd22",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCxRi1k4GGiTc9gLwCuTAV6",
+  "publish_at": "2026-12-25T01:00:00Z",
+  "release": "nx-20261224-02",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "f85ffb79dcfcacc9ebd193fea2b2520a4ee8ea5bf0c796787397ddbbb3a56521",
+  "video_id": "p8VDSWdDTTo",
+  "video_sha256": "5f2e117d1ad3fd231cbb7ae3723334c507f9b41bebf3c3b3301973cc8b5235a8"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-24T04:03:11Z"
@@ -22,12 +40,20 @@
   {
    "card_id": "card-6a30dd22",
    "code": "6A30DD22",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-24T04:06:49Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCxRi1k4GGiTc9gLwCuTAV6",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-25T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCxRi1k4GGiTc9gLwCuTAV6",
    "release": "nx-20261224-02",
    "shown_at": "2026-12-24T04:05:54Z",
    "slot": "2026-12-25T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "f85ffb79dcfcacc9ebd193fea2b2520a4ee8ea5bf0c796787397ddbbb3a56521",
    "video_id": "p8VDSWdDTTo"
@@ -95,6 +121,24 @@
    "event": "card",
    "slot": "2026-12-25T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "6ef6c620d2b34833b4377ace81ca97f6",
+   "at": "2026-12-24T04:06:49Z",
+   "card_id": "card-6a30dd22",
+   "event": "approved"
+  },
+  {
+   "approval_id": "6ef6c620d2b34833b4377ace81ca97f6",
+   "at": "2026-12-24T04:06:50Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-24T04:08:47Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-25T01:00:00Z",
+   "video_id": "p8VDSWdDTTo"
   }
  ],
  "id": "nx-20261224-02",
@@ -113,9 +157,15 @@
   "video_id": "p8VDSWdDTTo"
  },
  "production_day": "2026-12-24",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-25T01:00:00Z",
+  "url": "https://youtu.be/p8VDSWdDTTo",
+  "verified_at": "2026-12-24T04:08:47Z",
+  "video_id": "p8VDSWdDTTo"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Webb OTIS cryo-vacuum test in Chamber A at NASA Johnson, 2017: arrival in C-5 at Ellington May 2017 in STTARS, road move to JSC; door closed Jul 10; air removal ~1 week; cooling with liquid nitrogen + cold gaseous helium to ~-387 F (40 K), 260 F colder than any temperature recorded on Earth's surface; 18 mirror segments alignment check; Hurricane Harvey landfall Aug 25 Cat 4, up to 50 in of rain; team worked overnight shifts, test not interrupted; ~100 days, door unsealed Nov 18; rolled out Dec 1. Chamber A famous for Apollo. Footage: SVS 12757 door closing, 12812 rollout, 12818 timelapse, 12609 arrival + STTARS move.",
@@ -156,7 +206,7 @@
   "status": "candidate",
   "title": "NASA Froze Webb in a Giant Chamber. Then a Hurricane Hit Houston."
  },
- "updated_at": "2026-12-24T04:06:07Z",
+ "updated_at": "2026-12-24T04:08:47Z",
  "versions": [
   {
    "captions_sha256": "d8756c80f2e63f632678963d4fd2e963ad1f8a867180ac8620eab2dea39832d8",
