@@ -20,9 +20,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-e67ef7a9",
+   "code": "E67EF7A9",
+   "expires_at": "2026-12-25T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd5rS9NrVPfSYzqpSo72L6xC",
+   "release": "oa-20261224-01",
+   "shown_at": "2026-12-24T03:12:35Z",
+   "slot": "2026-12-25T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "c7ab4b62834db78f1b556302c7399f2edead4126e0af7d52b064f2b4c2bf8de2",
+   "video_id": "il3d59QmsMU"
+  }
+ ],
  "channel": "oa",
  "created_at": "2026-12-24T02:47:06Z",
+ "endscreen": {
+  "title": "NASA Flew a Jet Around the World Just to Sniff the Air",
+  "video_id": "HsweCTSobmo",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-24T02:47:06Z",
@@ -61,6 +80,23 @@
    "branch": "pipeline-media/oa-20261224-01-v1",
    "confirm": true,
    "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-24T03:12:32Z",
+   "event": "preview_ready",
+   "video_id": "il3d59QmsMU"
+  },
+  {
+   "at": "2026-12-24T03:12:32Z",
+   "event": "endscreen_pick",
+   "video_id": "HsweCTSobmo"
+  },
+  {
+   "at": "2026-12-24T03:12:35Z",
+   "card_id": "card-e67ef7a9",
+   "event": "card",
+   "slot": "2026-12-25T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261224-01",
@@ -70,11 +106,18 @@
   "contains_synthetic_media": true,
   "made_for_kids": false
  },
- "preview": null,
+ "preview": {
+  "at": "2026-12-24T03:12:32Z",
+  "privacy": "private",
+  "url": "https://youtu.be/il3d59QmsMU",
+  "version": 1,
+  "version_hash": "c7ab4b62834db78f1b556302c7399f2edead4126e0af7d52b064f2b4c2bf8de2",
+  "video_id": "il3d59QmsMU"
+ },
  "production_day": "2026-12-24",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "preview_requested",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "HyspIRI preparatory airborne campaign, Hawaii, late Jan 2017, six weeks: ER-2 (20,000-70,000 ft, above 99% of atmosphere) from Marine Corps Base Hawaii; pilot Stu Broce in pressure suit; studied lava flows, thermal anomalies, gas plumes, volcanic gas effects on vegetation; precursor data for HyspIRI satellite concept (volcanoes, wildfires, drought). Kilauea Pu'u O'o eruption since 1983; 61g flow into sea since late July 2016; Kamokuna lava delta collapse Dec 31 2016. May 3 2018 fissures in Leilani Estates; 23 fissures by May 25 2018, new ocean entry. Live: SVS 12510 ER-2 B-roll + Kilauea lava B-roll (NASA/Mike Agnew). Animation: SVS 30977 Landsat 2018.",
@@ -105,7 +148,7 @@
   "status": "candidate",
   "title": "NASA Flew Above 99% of the Air to Watch a Volcano. Then It Broke Open."
  },
- "updated_at": "2026-12-24T03:10:03Z",
+ "updated_at": "2026-12-24T03:12:53Z",
  "versions": [
   {
    "captions_sha256": "a2abe3f8577caf40c7b05aa0ecf22487f43d928739159af1b740f73f6eb8f3b1",
