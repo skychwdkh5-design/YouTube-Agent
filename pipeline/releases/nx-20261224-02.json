@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-24T04:03:11Z"
+  },
+  "rendered": {
+   "at": "2026-12-24T04:03:11Z"
+  },
   "scripted": {
    "at": "2026-12-24T03:36:00Z",
    "script": "script.md"
@@ -12,9 +18,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-6a30dd22",
+   "code": "6A30DD22",
+   "expires_at": "2026-12-25T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdCxRi1k4GGiTc9gLwCuTAV6",
+   "release": "nx-20261224-02",
+   "shown_at": "2026-12-24T04:05:54Z",
+   "slot": "2026-12-25T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "f85ffb79dcfcacc9ebd193fea2b2520a4ee8ea5bf0c796787397ddbbb3a56521",
+   "video_id": "p8VDSWdDTTo"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-24T03:36:00Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-24T03:36:00Z",
@@ -31,15 +56,66 @@
    "at": "2026-12-24T03:36:05Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-24T04:03:11Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-24T04:03:11Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-24T04:03:12Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "f85ffb79dcfc"
+  },
+  {
+   "at": "2026-12-24T04:03:12Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261224-02.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-24T04:05:47Z",
+   "event": "preview_ready",
+   "video_id": "p8VDSWdDTTo"
+  },
+  {
+   "at": "2026-12-24T04:05:47Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
+  },
+  {
+   "at": "2026-12-24T04:05:54Z",
+   "card_id": "card-6a30dd22",
+   "event": "card",
+   "slot": "2026-12-25T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261224-02",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-24T04:05:47Z",
+  "privacy": "private",
+  "url": "https://youtu.be/p8VDSWdDTTo",
+  "version": 1,
+  "version_hash": "f85ffb79dcfcacc9ebd193fea2b2520a4ee8ea5bf0c796787397ddbbb3a56521",
+  "video_id": "p8VDSWdDTTo"
+ },
  "production_day": "2026-12-24",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Webb OTIS cryo-vacuum test in Chamber A at NASA Johnson, 2017: arrival in C-5 at Ellington May 2017 in STTARS, road move to JSC; door closed Jul 10; air removal ~1 week; cooling with liquid nitrogen + cold gaseous helium to ~-387 F (40 K), 260 F colder than any temperature recorded on Earth's surface; 18 mirror segments alignment check; Hurricane Harvey landfall Aug 25 Cat 4, up to 50 in of rain; team worked overnight shifts, test not interrupted; ~100 days, door unsealed Nov 18; rolled out Dec 1. Chamber A famous for Apollo. Footage: SVS 12757 door closing, 12812 rollout, 12818 timelapse, 12609 arrival + STTARS move.",
@@ -80,6 +156,36 @@
   "status": "candidate",
   "title": "NASA Froze Webb in a Giant Chamber. Then a Hurricane Hit Houston."
  },
- "updated_at": "2026-12-24T03:46:01Z",
- "versions": []
+ "updated_at": "2026-12-24T04:06:07Z",
+ "versions": [
+  {
+   "captions_sha256": "d8756c80f2e63f632678963d4fd2e963ad1f8a867180ac8620eab2dea39832d8",
+   "created_at": "2026-12-24T04:03:12Z",
+   "description": "In 2017 NASA sealed the James Webb Space Telescope inside Chamber A in Houston for a deep-freeze test. Then Hurricane Harvey hit, and the test kept running.\n\nIn May 2017 a C-5 cargo jet carried Webb's telescope and instruments, packed in the STTARS container, to Ellington Field in Houston; they then moved by road to NASA's Johnson Space Center and into Chamber A, the giant vacuum chamber once used to test Apollo hardware. On July 10 the door closed and pumps removed the air, which took about a week. Liquid nitrogen and cold helium then chilled the telescope toward about minus 387 degrees Fahrenheit (about 40 kelvin), its working temperature in space and 260 degrees colder than any temperature recorded on Earth's surface. One goal was to check that all 18 mirror segments worked as one mirror. On August 25 Hurricane Harvey made landfall in Texas as a Category 4 storm and dropped up to 50 inches of rain in and around Houston. The team worked through overnight shifts and the test was never interrupted. After about 100 days the chamber door was opened on November 18, and on December 1 Webb rolled out on the same rails.\n\nIn this episode:\n0:00 The 40-ton door\n0:15 Into Chamber A\n0:27 Colder than Earth\n0:42 Hurricane Harvey\n0:56 The door opens\n\nSources:\n- NASA, Webb completes final cryogenic testing (Nov 2017): https://www.nasa.gov/universe/nasas-james-webb-space-telescope-completes-final-cryogenic-testing/\n- NASA, Webb telescope's Houston highlights (Jan 2018): https://www.nasa.gov/universe/webb-telescopes-houston-highlights/\n- NASA, Webb's summertime deep freeze continues (Aug 2017): https://www.nasa.gov/universe/nasas-webb-telescope-summertime-deep-freeze-continues/\n- NASA SVS, Chamber A: https://science.nasa.gov/svs/nasa-upgrades-chamber-a-to-enable-testing-of-webb-telescope/\n\nFootage: NASA Goddard (SVS 12757, 12812, 12818, 12609), public domain; original audio not used. Map, temperature and rain charts are NEXORA graphics; the storm symbol is schematic. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#JamesWebb #NASA #HurricaneHarvey #Space",
+   "duration_s": 85.7,
+   "files": {
+    "captions": "/home/user/work/nx_chamber/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_chamber/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_chamber/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "James Webb Space Telescope",
+    "Webb",
+    "NASA",
+    "Chamber A",
+    "NASA Johnson",
+    "Johnson Space Center",
+    "Hurricane Harvey",
+    "Houston",
+    "cryogenic test",
+    "space telescope",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "c51545c7f7d5db73d11de1b24a62d9c87d42779b8ceb903c127c2ecec5aa002c",
+   "title": "NASA Froze Webb in a Giant Chamber. Then a Hurricane Hit Houston.",
+   "version_hash": "f85ffb79dcfcacc9ebd193fea2b2520a4ee8ea5bf0c796787397ddbbb3a56521",
+   "video_sha256": "5f2e117d1ad3fd231cbb7ae3723334c507f9b41bebf3c3b3301973cc8b5235a8"
+  }
+ ]
 }
