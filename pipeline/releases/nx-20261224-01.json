@@ -1,0 +1,78 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-24T03:01:21Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-24T03:01:25Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "0d35b4b32698accc2428f9bbe74ae06bf593556245c082061aa51b1abfb469a5"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-24T03:01:21Z",
+ "events": [
+  {
+   "at": "2026-12-24T03:01:21Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-24"
+  },
+  {
+   "at": "2026-12-24T03:01:21Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-24T03:01:25Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261224-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-24",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Black and Diffuse Aurora Science Surveyor (BADASS), PI Marilia Samara (NASA Goddard). Black auroras: dark patches/stripes inside aurora; Cluster research hinted electrons escaping upward; need to detect outgoing electrons ('otherwise ... just the lack of aurora'). Instruments built/tested at Goddard incl. vacuum chamber (SVS 14944); sounding rocket ~15-minute suborbital flight from Poker Flat near Fairbanks. 2025 window (opened Jan 21) - launch conditions favorable but no black aurora, stayed grounded. Launched Feb 9 2026 and placed instruments inside a black aurora (SVS 14954).",
+  "id": "nx-badass-black-aurora",
+  "media": [
+   {
+    "credit": "NASA/Lacey Young (SVS 14944)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/black-aurora-rocket-instrument-testing-at-nasa-goddard/"
+   },
+   {
+    "credit": "NASA/Lacey Young (SVS 14954)",
+    "kind": "video",
+    "licence": "NASA public domain (only the uncredited Feb 2026 launch shot; third-party credited aurora shots and Universal music not used)",
+    "url": "https://science.nasa.gov/svs/nasas-illuminate-series-2026-4/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 12598)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/sounding-rockets-highlights/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasa-rockets-flickering-vanishing-auroras/",
+   "https://science.nasa.gov/svs/black-aurora-rocket-instrument-testing-at-nasa-goddard/",
+   "https://science.nasa.gov/svs/nasas-illuminate-series-2026-4/"
+  ],
+  "source": "Daily pipeline 2026-12-24; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Waited a Year for a Hole in the Northern Lights. Then It Fired a Rocket Into It."
+ },
+ "updated_at": "2026-12-24T03:01:25Z",
+ "versions": []
+}

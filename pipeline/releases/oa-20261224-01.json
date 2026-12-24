@@ -1,0 +1,140 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-24T03:10:01Z",
+   "qc": "out/qc.json"
+  },
+  "rendered": {
+   "at": "2026-12-24T03:10:01Z",
+   "video": "out/final.mp4"
+  },
+  "scripted": {
+   "at": "2026-12-24T02:47:14Z",
+   "script": "script.md"
+  },
+  "voiced": {
+   "at": "2026-12-24T02:47:19Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "b2094ae0ecbd319f604dae8faf805e0b040890057cef9e96b4de652d224ebfb8"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-12-24T02:47:06Z",
+ "events": [
+  {
+   "at": "2026-12-24T02:47:06Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-24"
+  },
+  {
+   "at": "2026-12-24T02:47:14Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-24T02:47:19Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-24T03:10:01Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-24T03:10:01Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-24T03:10:02Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "c7ab4b62834d"
+  },
+  {
+   "at": "2026-12-24T03:10:03Z",
+   "branch": "pipeline-media/oa-20261224-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  }
+ ],
+ "id": "oa-20261224-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": null,
+ "production_day": "2026-12-24",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "preview_requested",
+ "test": false,
+ "topic": {
+  "angle": "HyspIRI preparatory airborne campaign, Hawaii, late Jan 2017, six weeks: ER-2 (20,000-70,000 ft, above 99% of atmosphere) from Marine Corps Base Hawaii; pilot Stu Broce in pressure suit; studied lava flows, thermal anomalies, gas plumes, volcanic gas effects on vegetation; precursor data for HyspIRI satellite concept (volcanoes, wildfires, drought). Kilauea Pu'u O'o eruption since 1983; 61g flow into sea since late July 2016; Kamokuna lava delta collapse Dec 31 2016. May 3 2018 fissures in Leilani Estates; 23 fissures by May 25 2018, new ocean entry. Live: SVS 12510 ER-2 B-roll + Kilauea lava B-roll (NASA/Mike Agnew). Animation: SVS 30977 Landsat 2018.",
+  "id": "oa-er2-kilauea-2017",
+  "media": [
+   {
+    "credit": "NASA/Mike Agnew (SVS 12510)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/hyspiri-resources/"
+   },
+   {
+    "credit": "NASA Earth Observatory, Landsat (SVS 30977)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/nighttime-views-of-the-2018-kilauea-eruption/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/news-release/nasa-armstrong-partners-with-aerospace-industry-to-achieve-aeronautics-and-space-milestones-in-2017/",
+   "https://www.nasa.gov/news-release/nasa-invites-media-behind-the-scenes-of-volcano-coral-reef-research/",
+   "https://www.nasa.gov/centers-and-facilities/armstrong/er-2-aircraft/",
+   "https://science.nasa.gov/earth/earth-observatory/kilaueas-lava-pours-into-the-pacific-89127/",
+   "https://science.nasa.gov/earth/earth-observatory/lava-delta-collapses-into-sea-89399/",
+   "https://science.nasa.gov/earth/earth-observatory/the-infrared-glow-of-kilaueas-lava-flows-92194/"
+  ],
+  "source": "Daily pipeline 2026-12-24; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Flew Above 99% of the Air to Watch a Volcano. Then It Broke Open."
+ },
+ "updated_at": "2026-12-24T03:10:03Z",
+ "versions": [
+  {
+   "captions_sha256": "a2abe3f8577caf40c7b05aa0ecf22487f43d928739159af1b740f73f6eb8f3b1",
+   "created_at": "2026-12-24T03:10:02Z",
+   "description": "In January 2017, NASA flew its ER-2 jet over Kilauea volcano in Hawaii. A year later, the Kilauea 2018 eruption broke open inside a neighborhood.\n\nThe ER-2 cruises as high as 70,000 feet, above 99 percent of Earth's atmosphere, so its pilot flies in a full pressure suit. In late January 2017, NASA, the USGS Hawaiian Volcano Observatory, Hawaii Volcanoes National Park and several universities began a six-week field campaign on the ground and from the ER-2, based at Marine Corps Base Hawaii. They studied lava flows, heat, volcanic gas plumes and how volcanic gas affects plants, collecting precursor data for HyspIRI, a satellite mission concept for ecosystems and hazards such as volcanoes, wildfires and drought. Kilauea had been erupting almost continuously since 1983; lava from the 61g flow had been entering the ocean since late July 2016, and on December 31, 2016, the Kamokuna lava delta collapsed into the sea. On May 3, 2018, fissures opened in the Leilani Estates neighborhood; by May 25, geologists were tracking 23 fissures, and lava reached the ocean at a new entry point.\n\nIn this episode:\n0:00 Suiting up for a volcano\n0:11 Above 99% of the air\n0:22 Kilauea below\n0:37 Six weeks of flights\n0:50 Kilauea breaks open\n\nSources:\n- NASA, Armstrong milestones in 2017 (HyspIRI Hawaii): https://www.nasa.gov/news-release/nasa-armstrong-partners-with-aerospace-industry-to-achieve-aeronautics-and-space-milestones-in-2017/\n- NASA, ER-2 High-Altitude Airborne Science Aircraft: https://www.nasa.gov/centers-and-facilities/armstrong/er-2-aircraft/\n- NASA Earth Observatory, Kilauea's Lava Pours Into the Pacific (Nov 2016): https://science.nasa.gov/earth/earth-observatory/kilaueas-lava-pours-into-the-pacific-89127/\n- NASA Earth Observatory, Lava Delta Collapses into Sea (Jan 2017): https://science.nasa.gov/earth/earth-observatory/lava-delta-collapses-into-sea-89399/\n- NASA Earth Observatory, The Infrared Glow of Kilauea's Lava Flow (May 2018): https://science.nasa.gov/earth/earth-observatory/the-infrared-glow-of-kilaueas-lava-flows-92194/\n\nFootage: NASA/Mike Agnew (SVS 12510) and NASA Earth Observatory Landsat visualization (SVS 30977), public domain; original audio not used. The 2018 Landsat views are labelled on screen. Graphics are Orbital Atlas illustrations. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#Kilauea #NASA #Volcano #Hawaii",
+   "duration_s": 89.5,
+   "files": {
+    "captions": "/home/user/work/oa_er2/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_er2/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_er2/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "Kilauea",
+    "Kilauea volcano",
+    "NASA ER-2",
+    "Hawaii volcano",
+    "Kilauea 2018 eruption",
+    "lava",
+    "pressure suit",
+    "HyspIRI",
+    "Leilani Estates",
+    "NASA",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "c8ac9f1e4e6b41eb40aad0da5a084059680264bc2151c71ac7f7a00271fdfd7f",
+   "title": "NASA Flew Above 99% of the Air to Watch a Volcano. Then It Broke Open.",
+   "version_hash": "c7ab4b62834db78f1b556302c7399f2edead4126e0af7d52b064f2b4c2bf8de2",
+   "video_sha256": "2eebfd63aa13a2023e48c9b632baf5d57f5c663146f4daaf0826d5dabc63ee31"
+  }
+ ]
+}
