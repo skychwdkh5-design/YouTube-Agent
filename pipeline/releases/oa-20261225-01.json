@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "80c3849c779742708c191d89ce342b6f",
+  "approved_at": "2026-12-25T03:15:58Z",
+  "card_code": "166A6B3A",
+  "card_id": "card-166a6b3a",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdShqWNzKvuHwvHBGzNtquT8",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "release": "oa-20261225-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "20c94ac95e00b1171526ce97d22e9a0649e54912d30ff2bbd13562111706c2f1",
+  "video_id": "_C7eEdeHVgY",
+  "video_sha256": "29e82ee2c0e5b7e7796dd29882298f99c6c337f0b36255e640145d31b3b31d35"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-25T03:13:54Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-166a6b3a",
    "code": "166A6B3A",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-25T03:15:58Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdShqWNzKvuHwvHBGzNtquT8",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-26T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdShqWNzKvuHwvHBGzNtquT8",
    "release": "oa-20261225-01",
    "shown_at": "2026-12-25T03:14:58Z",
    "slot": "2026-12-26T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "20c94ac95e00b1171526ce97d22e9a0649e54912d30ff2bbd13562111706c2f1",
    "video_id": "_C7eEdeHVgY"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-26T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "80c3849c779742708c191d89ce342b6f",
+   "at": "2026-12-25T03:15:58Z",
+   "card_id": "card-166a6b3a",
+   "event": "approved"
+  },
+  {
+   "approval_id": "80c3849c779742708c191d89ce342b6f",
+   "at": "2026-12-25T03:15:59Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261225-01"
+  },
+  {
+   "at": "2026-12-25T03:16:42Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-26T01:00:00Z",
+   "video_id": "_C7eEdeHVgY"
   }
  ],
  "id": "oa-20261225-01",
@@ -112,9 +156,15 @@
   "video_id": "_C7eEdeHVgY"
  },
  "production_day": "2026-12-25",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "url": "https://youtu.be/_C7eEdeHVgY",
+  "verified_at": "2026-12-25T03:16:42Z",
+  "video_id": "_C7eEdeHVgY"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Petermann Glacier, NW Greenland: floating tongue >40 mi, largest north of the equator (NASA SVS 2013); ice islands 2010 (~250 km2), 2012 (130 km2), Aug 4 2026 (~76 km2 / 29 sq mi, size of St. Thomas, largest Arctic calving since 2020); drifted ~3 km/day, hit Joe Island Aug 23, Landsat 9 Aug 23/24, survived intact; two more rifts (~94 and 84 km2) remain (NASA EO Sep 2026). Live footage: NASA Operation IceBridge Arctic 2010 B-roll (DC-8, Greenland; labelled as 2010, other glaciers).",
@@ -148,7 +198,7 @@
   "status": "candidate",
   "title": "Greenland's Biggest Floating Glacier Just Lost a Piece the Size of an Island"
  },
- "updated_at": "2026-12-25T03:15:15Z",
+ "updated_at": "2026-12-25T03:16:51Z",
  "versions": [
   {
    "captions_sha256": "084bcc6c0b76eda570c1467e4e76e857c759b22f0caf693fe03954ed968b117b",

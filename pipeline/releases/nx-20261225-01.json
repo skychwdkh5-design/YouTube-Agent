@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "7a5f907142424c579ff8e998b2ef49e1",
+  "approved_at": "2026-12-25T03:16:51Z",
+  "card_code": "62CC2B01",
+  "card_id": "card-62cc2b01",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdYG6cEnVTvjXJDjPnyYbFAK",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "release": "nx-20261225-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "3a2609bb55762b04d9b3a8c5c92b5027106e9b5da122e887212f2c6ce19a9881",
+  "video_id": "-hG9uCFHstg",
+  "video_sha256": "4905373d31af48662e50c53a673fc85b37467e147610ccbbf1cf916ac8da3146"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-25T02:59:29Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-62cc2b01",
    "code": "62CC2B01",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-25T03:16:51Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdYG6cEnVTvjXJDjPnyYbFAK",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-26T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdYG6cEnVTvjXJDjPnyYbFAK",
    "release": "nx-20261225-01",
    "shown_at": "2026-12-25T03:02:08Z",
    "slot": "2026-12-26T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "3a2609bb55762b04d9b3a8c5c92b5027106e9b5da122e887212f2c6ce19a9881",
    "video_id": "-hG9uCFHstg"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-26T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "7a5f907142424c579ff8e998b2ef49e1",
+   "at": "2026-12-25T03:16:51Z",
+   "card_id": "card-62cc2b01",
+   "event": "approved"
+  },
+  {
+   "approval_id": "7a5f907142424c579ff8e998b2ef49e1",
+   "at": "2026-12-25T03:16:52Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-25T03:18:58Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-26T01:00:00Z",
+   "video_id": "-hG9uCFHstg"
   }
  ],
  "id": "nx-20261225-01",
@@ -112,9 +156,15 @@
   "video_id": "-hG9uCFHstg"
  },
  "production_day": "2026-12-25",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-26T01:00:00Z",
+  "url": "https://youtu.be/-hG9uCFHstg",
+  "verified_at": "2026-12-25T03:18:58Z",
+  "video_id": "-hG9uCFHstg"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "MMS: four identical spacecraft stacked at NASA Goddard in 2014 for vibration testing (SVS 11524 time-lapse), spin test (SVS 11561), Bolden visit May 2014 with the full stack (SVS 11551); launched Mar 12 2015; magnetic reconnection, one event releases in a couple of hours as much energy as the US uses in a day; formations 5-100 miles, Guinness smallest formation 2.6 mi; Guinness highest GPS fix 44,000 mi, later 116,300 mi (halfway to the Moon); interest for Artemis lunar GPS; >1,500 papers; about a fourth of fuel left (NASA Mar 2025).",
@@ -149,7 +199,7 @@
   "status": "candidate",
   "title": "NASA Stacked 4 Satellites Into a Tower. Then They Used GPS Halfway to the Moon."
  },
- "updated_at": "2026-12-25T03:02:23Z",
+ "updated_at": "2026-12-25T03:18:58Z",
  "versions": [
   {
    "captions_sha256": "640db717cad4f3d005a37436fa6e8c2e5eb132f5d4f341f645cf05301a992d43",
