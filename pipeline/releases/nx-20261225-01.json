@@ -1,0 +1,184 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-25T02:59:29Z"
+  },
+  "rendered": {
+   "at": "2026-12-25T02:59:29Z"
+  },
+  "scripted": {
+   "at": "2026-12-25T02:44:37Z"
+  },
+  "voiced": {
+   "at": "2026-12-25T02:44:46Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "e3a13db431fcedb831e563cca8773d909930ffc925a625945bb0a45b882926ac"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-62cc2b01",
+   "code": "62CC2B01",
+   "expires_at": "2026-12-26T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdYG6cEnVTvjXJDjPnyYbFAK",
+   "release": "nx-20261225-01",
+   "shown_at": "2026-12-25T03:02:08Z",
+   "slot": "2026-12-26T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "3a2609bb55762b04d9b3a8c5c92b5027106e9b5da122e887212f2c6ce19a9881",
+   "video_id": "-hG9uCFHstg"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-25T02:44:37Z",
+ "endscreen": {
+  "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It.",
+  "video_id": "7ebyWCbkwtg",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-25T02:44:37Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-25"
+  },
+  {
+   "at": "2026-12-25T02:44:37Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-25T02:44:46Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-25T02:59:29Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-25T02:59:29Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-25T02:59:29Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "3a2609bb5576"
+  },
+  {
+   "at": "2026-12-25T02:59:30Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261225-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-25T03:02:05Z",
+   "event": "preview_ready",
+   "video_id": "-hG9uCFHstg"
+  },
+  {
+   "at": "2026-12-25T03:02:05Z",
+   "event": "endscreen_pick",
+   "video_id": "7ebyWCbkwtg"
+  },
+  {
+   "at": "2026-12-25T03:02:08Z",
+   "card_id": "card-62cc2b01",
+   "event": "card",
+   "slot": "2026-12-26T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261225-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-25T03:02:05Z",
+  "privacy": "private",
+  "url": "https://youtu.be/-hG9uCFHstg",
+  "version": 1,
+  "version_hash": "3a2609bb55762b04d9b3a8c5c92b5027106e9b5da122e887212f2c6ce19a9881",
+  "video_id": "-hG9uCFHstg"
+ },
+ "production_day": "2026-12-25",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "MMS: four identical spacecraft stacked at NASA Goddard in 2014 for vibration testing (SVS 11524 time-lapse), spin test (SVS 11561), Bolden visit May 2014 with the full stack (SVS 11551); launched Mar 12 2015; magnetic reconnection, one event releases in a couple of hours as much energy as the US uses in a day; formations 5-100 miles, Guinness smallest formation 2.6 mi; Guinness highest GPS fix 44,000 mi, later 116,300 mi (halfway to the Moon); interest for Artemis lunar GPS; >1,500 papers; about a fourth of fuel left (NASA Mar 2025).",
+  "id": "nx-mms-stack-gps-record",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 11524)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/3-days-in-1-minute-stacking-the-mms-spacecraft/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 11561)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/mms-spin-test/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 11551)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/nasa-administrator-and-media-to-see-mms-mission-progress/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/mms-mission-turns-10/",
+   "https://science.nasa.gov/svs/3-days-in-1-minute-stacking-the-mms-spacecraft/",
+   "https://science.nasa.gov/svs/mms-spin-test/",
+   "https://science.nasa.gov/svs/nasa-administrator-and-media-to-see-mms-mission-progress/"
+  ],
+  "source": "Daily pipeline 2026-12-25; SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Stacked 4 Satellites Into a Tower. Then They Used GPS Halfway to the Moon."
+ },
+ "updated_at": "2026-12-25T03:02:23Z",
+ "versions": [
+  {
+   "captions_sha256": "640db717cad4f3d005a37436fa6e8c2e5eb132f5d4f341f645cf05301a992d43",
+   "created_at": "2026-12-25T02:59:29Z",
+   "description": "NASA's MMS mission stacked four identical spacecraft into one tower for testing. Years later, MMS set a record for the highest GPS fix, 116,300 miles out, halfway to the Moon.\n\nMMS, the Magnetospheric Multiscale mission, was prepared at NASA's Goddard Space Flight Center: in 2014 the team stacked all four spacecraft for vibration testing, and each spacecraft also went through a spin test. The four launched together in March 2015 and fly in formation around Earth to study magnetic reconnection, when magnetic field lines tangle and explosively realign, flinging nearby particles away. Near Earth, a single reconnection event can release as much energy in a couple of hours as the entire United States uses in a day. The spacecraft have flown in lines and pyramid-shaped formations from 5 to 100 miles across, and MMS holds the Guinness World Record for the smallest satellite formation, just 2.6 miles between spacecraft. Months after launch it set a Guinness record for the highest GPS fix, at 44,000 miles, and later broke it at 116,300 miles. GPS signals are aimed down toward Earth, so this demonstration interested the developers of Artemis missions testing GPS at lunar distances. MMS data has led to more than 1,500 published papers, and the mission still has about a fourth of its launch fuel (NASA, March 2025).\n\nIn this episode:\n0:00 Four spacecraft in one tower\n0:21 Magnetic reconnection\n0:35 A 2.6-mile formation\n0:46 GPS halfway to the Moon\n1:01 Ten years later\n\nSources:\n- NASA Science, NASA's Record-Shattering, Theory-Breaking MMS Mission Turns 10 (Mar 2025): https://science.nasa.gov/science-research/heliophysics/mms-mission-turns-10/\n- NASA SVS 11524, 3 Days in 1 Minute: Stacking the MMS Spacecraft: https://science.nasa.gov/svs/3-days-in-1-minute-stacking-the-mms-spacecraft/\n- NASA SVS 11561, MMS Spin Test: https://science.nasa.gov/svs/mms-spin-test/\n- NASA SVS 11551, NASA Administrator and Media to See MMS Mission Progress: https://science.nasa.gov/svs/nasa-administrator-and-media-to-see-mms-mission-progress/\n\nFootage: NASA Goddard (SVS 11524, 11561, 11551), public domain; original audio not used; no launch footage used. Reconnection, energy, formation and GPS graphics are NEXORA illustrations. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#NASA #GPS #Space #MMS",
+   "duration_s": 91.4,
+   "files": {
+    "captions": "/home/user/work/nx_mms/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_mms/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_mms/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "NASA",
+    "MMS",
+    "Magnetospheric Multiscale",
+    "GPS",
+    "GPS record",
+    "magnetic reconnection",
+    "Guinness World Record",
+    "NASA Goddard",
+    "space weather",
+    "Artemis",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "adc9da03f5aac06535f09175ff05f4b1f61156f4523f4f3b80b4eae4d0764042",
+   "title": "NASA Stacked 4 Satellites Into a Tower. Then They Used GPS Halfway to the Moon.",
+   "version_hash": "3a2609bb55762b04d9b3a8c5c92b5027106e9b5da122e887212f2c6ce19a9881",
+   "video_sha256": "4905373d31af48662e50c53a673fc85b37467e147610ccbbf1cf916ac8da3146"
+  }
+ ]
+}

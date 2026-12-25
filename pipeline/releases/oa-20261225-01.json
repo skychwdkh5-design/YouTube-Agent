@@ -1,0 +1,77 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-25T02:52:06Z"
+  },
+  "voiced": {
+   "at": "2026-12-25T02:52:14Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "ad532f515c4d072f435f5e3d44154aa677411cdf2cd503c93544255529547722"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-12-25T02:52:06Z",
+ "events": [
+  {
+   "at": "2026-12-25T02:52:06Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-25"
+  },
+  {
+   "at": "2026-12-25T02:52:06Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-25T02:52:14Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "oa-20261225-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-25",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Petermann Glacier, NW Greenland: floating tongue >40 mi, largest north of the equator (NASA SVS 2013); ice islands 2010 (~250 km2), 2012 (130 km2), Aug 4 2026 (~76 km2 / 29 sq mi, size of St. Thomas, largest Arctic calving since 2020); drifted ~3 km/day, hit Joe Island Aug 23, Landsat 9 Aug 23/24, survived intact; two more rifts (~94 and 84 km2) remain (NASA EO Sep 2026). Live footage: NASA Operation IceBridge Arctic 2010 B-roll (DC-8, Greenland; labelled as 2010, other glaciers).",
+  "id": "oa-petermann-ice-island-2026",
+  "media": [
+   {
+    "credit": "NASA (SVS 10607)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-arctic-2010-b-roll/"
+   },
+   {
+    "credit": "NASA (SVS 10608)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-arctic-2010-b-roll-part-2/"
+   },
+   {
+    "credit": "NASA Earth Observatory/Lauren Dauphin, Landsat data USGS",
+    "kind": "image",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/earth/earth-observatory/iceberg-from-petermann-glacier-speeds-away/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/earth/earth-observatory/iceberg-from-petermann-glacier-speeds-away/",
+   "https://science.nasa.gov/svs/iceberg-maker/",
+   "https://www.nasa.gov/image-article/dc-8-flying-lab-kicks-off-second-year-of-icebridge-studies/"
+  ],
+  "source": "Daily pipeline 2026-12-25; SVS + EO research; vidIQ not used",
+  "status": "candidate",
+  "title": "Greenland's Biggest Floating Glacier Just Lost a Piece the Size of an Island"
+ },
+ "updated_at": "2026-12-25T02:52:14Z",
+ "versions": []
+}
