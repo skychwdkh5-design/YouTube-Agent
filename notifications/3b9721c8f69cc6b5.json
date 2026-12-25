@@ -1,0 +1,20 @@
+{
+ "key_id": "3b9721c8f69cc6b5",
+ "rid": "50a5629d878c",
+ "status": "sent",
+ "created_at": 1798168531,
+ "expires_at": 1798773331,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 166A6B3A (ледник Петерманн, слот 26.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 26.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/166A6B3A",
+  "link": "https://youtu.be/_C7eEdeHVgY"
+ },
+ "sent_at": 1798168531,
+ "message_id": 99
+}
