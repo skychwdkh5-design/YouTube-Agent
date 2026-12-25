@@ -1,0 +1,20 @@
+{
+ "key_id": "1465c599c31b658a",
+ "rid": "f966f16b5f4e",
+ "status": "sent",
+ "created_at": 1798167758,
+ "expires_at": 1798772558,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке 62CC2B01 (MMS: 4 спутника и рекорд GPS, слот 26.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 26.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/62CC2B01",
+  "link": "https://youtu.be/-hG9uCFHstg"
+ },
+ "sent_at": 1798167758,
+ "message_id": 98
+}
