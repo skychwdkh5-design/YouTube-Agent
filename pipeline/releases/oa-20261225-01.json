@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-25T03:13:54Z"
+  },
+  "rendered": {
+   "at": "2026-12-25T03:13:54Z"
+  },
   "scripted": {
    "at": "2026-12-25T02:52:06Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-166a6b3a",
+   "code": "166A6B3A",
+   "expires_at": "2026-12-26T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdShqWNzKvuHwvHBGzNtquT8",
+   "release": "oa-20261225-01",
+   "shown_at": "2026-12-25T03:14:58Z",
+   "slot": "2026-12-26T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "20c94ac95e00b1171526ce97d22e9a0649e54912d30ff2bbd13562111706c2f1",
+   "video_id": "_C7eEdeHVgY"
+  }
+ ],
  "channel": "oa",
  "created_at": "2026-12-25T02:52:06Z",
+ "endscreen": {
+  "title": "Louisiana Lost Land the Size of Rhode Island. One Corner Is Growing.",
+  "video_id": "QiAmU1QWeok",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-25T02:52:06Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-25T02:52:14Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-25T03:13:54Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-25T03:13:54Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-25T03:13:54Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "20c94ac95e00"
+  },
+  {
+   "at": "2026-12-25T03:13:54Z",
+   "branch": "pipeline-media/oa-20261225-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-25T03:14:55Z",
+   "event": "preview_ready",
+   "video_id": "_C7eEdeHVgY"
+  },
+  {
+   "at": "2026-12-25T03:14:56Z",
+   "event": "endscreen_pick",
+   "video_id": "QiAmU1QWeok"
+  },
+  {
+   "at": "2026-12-25T03:14:58Z",
+   "card_id": "card-166a6b3a",
+   "event": "card",
+   "slot": "2026-12-26T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "oa-20261225-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-25T03:14:55Z",
+  "privacy": "private",
+  "url": "https://youtu.be/_C7eEdeHVgY",
+  "version": 1,
+  "version_hash": "20c94ac95e00b1171526ce97d22e9a0649e54912d30ff2bbd13562111706c2f1",
+  "video_id": "_C7eEdeHVgY"
+ },
  "production_day": "2026-12-25",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Petermann Glacier, NW Greenland: floating tongue >40 mi, largest north of the equator (NASA SVS 2013); ice islands 2010 (~250 km2), 2012 (130 km2), Aug 4 2026 (~76 km2 / 29 sq mi, size of St. Thomas, largest Arctic calving since 2020); drifted ~3 km/day, hit Joe Island Aug 23, Landsat 9 Aug 23/24, survived intact; two more rifts (~94 and 84 km2) remain (NASA EO Sep 2026). Live footage: NASA Operation IceBridge Arctic 2010 B-roll (DC-8, Greenland; labelled as 2010, other glaciers).",
@@ -72,6 +148,36 @@
   "status": "candidate",
   "title": "Greenland's Biggest Floating Glacier Just Lost a Piece the Size of an Island"
  },
- "updated_at": "2026-12-25T02:52:14Z",
- "versions": []
+ "updated_at": "2026-12-25T03:15:15Z",
+ "versions": [
+  {
+   "captions_sha256": "084bcc6c0b76eda570c1467e4e76e857c759b22f0caf693fe03954ed968b117b",
+   "created_at": "2026-12-25T03:13:54Z",
+   "description": "Petermann Glacier in Greenland just lost an ice island about the size of St. Thomas, the biggest calving by any Arctic glacier since 2020. Landsat 9 then watched the iceberg hit a small island.\n\nPetermann Glacier, on Greenland's northwest coast, ends in a floating ice tongue that runs through its fjord for more than 40 miles, the largest of its kind north of the equator (NASA, 2013). In the spring of 2010, NASA's Operation IceBridge flew its DC-8 to Greenland to survey the ice sheet and its outlet glaciers; the footage in this video comes from those 2010 flights and is labelled as archive. That summer Petermann calved an ice island of just over 250 square kilometers (about 97 square miles), and in 2012 another of 130 square kilometers (about 50 square miles). On August 4, 2026, a researcher spotted a new calving in Sentinel-1 radar images: about 76 square kilometers (29 square miles). The ice island drifted about 3 kilometers (2 miles) a day down Petermann Fjord and on August 23 ran into Joe Island; Landsat 9 images from August 23 and 24 show it survived in one piece. Two more large rifts remain across the ice tongue (NASA Earth Observatory, 2026).\n\nIn this episode:\n0:00 Greenland from a NASA jet\n0:16 IceBridge, 2010\n0:28 A new ice island\n0:47 The collision\n0:58 What comes next\n\nSources:\n- NASA Earth Observatory, Ice Island Survives Run-In With Joe Island (2026): https://science.nasa.gov/earth/earth-observatory/iceberg-from-petermann-glacier-speeds-away/\n- NASA SVS, Iceberg Maker (2013): https://science.nasa.gov/svs/iceberg-maker/\n- NASA, DC-8 Flying Lab Kicks Off Second Year of IceBridge Studies (2010): https://www.nasa.gov/image-article/dc-8-flying-lab-kicks-off-second-year-of-icebridge-studies/\n\nFootage: NASA Operation IceBridge Arctic 2010 B-roll (SVS 10607, 10608), public domain, archive footage from 2010; original audio not used. Satellite images: NASA Earth Observatory / Landsat 9 (USGS). Map and charts are Orbital Atlas graphics. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#Greenland #Glacier #Iceberg #NASA #Landsat",
+   "duration_s": 85.0,
+   "files": {
+    "captions": "/home/user/work/oa_oib/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_oib/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_oib/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "Petermann Glacier",
+    "Greenland",
+    "iceberg",
+    "ice island",
+    "glacier calving",
+    "Landsat",
+    "NASA",
+    "Operation IceBridge",
+    "Arctic",
+    "Joe Island",
+    "Orbital Atlas"
+   ],
+   "thumbnail_sha256": "45216602a65523b91892bfc41b231493260b7cee26e217c1c7a5f624ce0d5506",
+   "title": "Greenland's Biggest Floating Glacier Just Lost a Piece the Size of an Island",
+   "version_hash": "20c94ac95e00b1171526ce97d22e9a0649e54912d30ff2bbd13562111706c2f1",
+   "video_sha256": "29e82ee2c0e5b7e7796dd29882298f99c6c337f0b36255e640145d31b3b31d35"
+  }
+ ]
 }
