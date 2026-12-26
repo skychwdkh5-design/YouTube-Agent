@@ -1,0 +1,71 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-26T02:49:38Z"
+  },
+  "voiced": {
+   "at": "2026-12-26T02:49:43Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "a5be5d77999b7f24620c422185107543f230f1a4d0491e49779dd1829a66d196"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "oa",
+ "created_at": "2026-12-26T02:49:31Z",
+ "events": [
+  {
+   "at": "2026-12-26T02:49:31Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-26"
+  },
+  {
+   "at": "2026-12-26T02:49:38Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-26T02:49:43Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "oa-20261226-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-26",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "NASA ARCSIX 2024 airborne campaign from Pituffik Space Base, NW Greenland (750 mi north of Arctic Circle, ~70-person team): P-3 Orion low/through clouds, Gulfstream III high (satellite-like view), Learjet 35; May-June + July-August deployments. Arctic sea ice minimum 7.54 M km2 (Sep 1980) -> 4.37 M km2 (Sep 2023), ~12%/decade; albedo feedback; aerosols sampled: smoke, dust, marine, pollution, volcanic; first good look at low thin clouds that may influence sea ice more than realized (Taylor). Sources NASA May 31 2024, Jul 26 2024, EO Aug 2024.",
+  "id": "oa-arcsix-arctic-sea-ice-2024",
+  "media": [
+   {
+    "credit": "NASA/Gary Banziger",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/07/nasa-arcsix-spring-campaign-highlights.mp4"
+   },
+   {
+    "credit": "NASA",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://www.nasa.gov/wp-content/uploads/2024/07/arcsix-flight-cockpit-view-p3-orion.mp4"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/earth/nasa-mission-flies-over-arctic-to-study-sea-ice-melt-causes/",
+   "https://www.nasa.gov/earth/nasa-returns-to-arctic-studying-summer-sea-ice-melt/",
+   "https://science.nasa.gov/earth/earth-observatory/arcsix-analyzes-arctic-sea-ice-loss-153113/"
+  ],
+  "source": "Daily pipeline 2026-12-26; nasa.gov + EO research; vidIQ not used",
+  "status": "candidate",
+  "title": "Arctic Summer Ice Shrank 42%. NASA Flew to the Top of the World to Find Out Why."
+ },
+ "updated_at": "2026-12-26T02:49:43Z",
+ "versions": []
+}

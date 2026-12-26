@@ -1,0 +1,169 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-26T02:56:06Z"
+  },
+  "rendered": {
+   "at": "2026-12-26T02:56:06Z"
+  },
+  "scripted": {
+   "at": "2026-12-26T02:42:59Z"
+  },
+  "voiced": {
+   "at": "2026-12-26T02:43:04Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "ef2c84f389934bb8b5f2af1010cecc2f8aca8660fea10e52872db44eda8d03e5"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-8509e86b",
+   "code": "8509E86B",
+   "expires_at": "2026-12-27T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDRoGh4jbXXqUmsc9VpnTak",
+   "release": "nx-20261226-01",
+   "shown_at": "2026-12-26T02:59:32Z",
+   "slot": "2026-12-27T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "79936df5473b529d86f12b9d5d54fe886f72db454c42939927cceb6a081e8338",
+   "video_id": "hN3QRlcdQBg"
+  }
+ ],
+ "channel": "nx",
+ "created_at": "2026-12-26T02:42:59Z",
+ "endscreen": {
+  "title": "NASA Kept Moon Dirt Frozen for 50 Years. Then They Opened It.",
+  "video_id": "7ebyWCbkwtg",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-26T02:42:59Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-26"
+  },
+  {
+   "at": "2026-12-26T02:42:59Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-26T02:43:04Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-26T02:56:06Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-26T02:56:06Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-26T02:56:06Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "79936df5473b"
+  },
+  {
+   "at": "2026-12-26T02:56:06Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261226-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-26T02:59:29Z",
+   "event": "preview_ready",
+   "video_id": "hN3QRlcdQBg"
+  },
+  {
+   "at": "2026-12-26T02:59:29Z",
+   "event": "endscreen_pick",
+   "video_id": "7ebyWCbkwtg"
+  },
+  {
+   "at": "2026-12-26T02:59:32Z",
+   "card_id": "card-8509e86b",
+   "event": "card",
+   "slot": "2026-12-27T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "nx-20261226-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-26T02:59:29Z",
+  "privacy": "private",
+  "url": "https://youtu.be/hN3QRlcdQBg",
+  "version": 1,
+  "version_hash": "79936df5473b529d86f12b9d5d54fe886f72db454c42939927cceb6a081e8338",
+  "video_id": "hN3QRlcdQBg"
+ },
+ "production_day": "2026-12-26",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "LRO: planned 3 years, nearly two decades at the Moon; 4 reaction wheels (30 lb, 18 in); momentum unloads with thrusters ~every 18 days, ~4 lb fuel/yr; from May 2023 reorients ~2x/day for 10-40 min so gravity and sunlight unwind wheels; Dec 17 2026 one year without fuel for unloads; 20 lb left, projected to ~2040 (NASA Science, Dec 21 2026). Footage: SVS 10425 LRO testing at Goddard (spin test, vacuum chamber, HGA deploy, laser ranging).",
+  "id": "nx-lro-reaction-wheels-fuel-2040",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 10425)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/testing-of-the-lunar-reconnaissance-orbiter-lro/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "https://science.nasa.gov/svs/testing-of-the-lunar-reconnaissance-orbiter-lro/"
+  ],
+  "source": "Daily pipeline 2026-12-26; NASA Science article Dec 21 2026; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's Moon Orbiter Was Built for 3 Years. Now Its Fuel Could Last Until 2040."
+ },
+ "updated_at": "2026-12-26T02:59:49Z",
+ "versions": [
+  {
+   "captions_sha256": "0f421eb447137e86c859eb31b4df5d6960bba2c6b30f8728fa91ab64c98c151a",
+   "created_at": "2026-12-26T02:56:06Z",
+   "description": "NASA's Lunar Reconnaissance Orbiter (LRO) was planned to study the Moon for three years. Nearly two decades later, a new way of flying it means its fuel could last until about 2040.\n\nLRO keeps pointed with four reaction wheels, each about 30 pounds and 18 inches across. Uneven gravity and the pressure of sunlight constantly twist the spacecraft, so the wheels spin faster to counter them. For years, about every 18 days, engineers fired thrusters for a momentum unload so the wheels could slow down, which used about 4 pounds of fuel a year. Starting in May 2023, the team instead has LRO reorient itself slightly, about twice a day on average, so the same forces help unwind the wheels; each turn lasts 10 to 40 minutes before the spacecraft returns to its scheduled work. On December 17, 2026, LRO marked one year without using fuel for this task. With about 20 pounds of fuel left, its fuel is projected to last until about 2040, though aging hardware could limit its life (NASA, December 2026).\n\nIn this episode:\n0:00 Built for three years\n0:12 Four reaction wheels\n0:26 The old way\n0:37 The new way\n0:47 Fuel to 2040\n\nSources:\n- NASA Science, NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel (Dec 2026): https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/\n- NASA SVS 10425, Testing of the Lunar Reconnaissance Orbiter: https://science.nasa.gov/svs/testing-of-the-lunar-reconnaissance-orbiter-lro/\n\nFootage: NASA Goddard (SVS 10425), LRO pre-launch testing, public domain; original audio not used; no launch footage used. Graphics are NEXORA illustrations. Narration: the channel creator's own voice. No NASA endorsement implied.\n\n#NASA #Moon #LRO #Space",
+   "duration_s": 78.8,
+   "files": {
+    "captions": "/home/user/work/nx_lro/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_lro/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_lro/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "Lunar Reconnaissance Orbiter",
+    "LRO",
+    "NASA",
+    "Moon",
+    "reaction wheels",
+    "spacecraft fuel",
+    "NASA Goddard",
+    "Artemis",
+    "space engineering",
+    "NEXORA"
+   ],
+   "thumbnail_sha256": "2c2734adf7095612b1774a953c77b377abf45d074e88b646bc72b966ac25f7d0",
+   "title": "NASA's Moon Orbiter Was Built for 3 Years. Now Its Fuel Could Last Until 2040.",
+   "version_hash": "79936df5473b529d86f12b9d5d54fe886f72db454c42939927cceb6a081e8338",
+   "video_sha256": "a7ca8936c600948667708fd05370372aeb2ab6e29f75934eba81afd92b8bbf1d"
+  }
+ ]
+}
