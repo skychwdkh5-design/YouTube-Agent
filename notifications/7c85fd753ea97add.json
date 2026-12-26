@@ -1,0 +1,21 @@
+{
+ "key_id": "7c85fd753ea97add",
+ "rid": "96cf1a48fb8f",
+ "status": "sent",
+ "created_at": 1798254003,
+ "expires_at": 1798858803,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "ОК на карточку 8509E86B: NEXORA LRO, слот 27.12 08:00 ICT",
+  "why_blocked": "Видео загружено закрытым превью; без ОК не ставлю в расписание",
+  "on_approve": "Ставлю private + publishAt 27.12 01:00Z и проверяю",
+  "on_reject": "Ничего не публикую, жду правок",
+  "dedup_key": "card/8509E86B",
+  "button_safe": false,
+  "link": "https://claude.ai/code/session_01L5UnMmJG7MLZSKiDMLhWAa"
+ },
+ "sent_at": 1798254003,
+ "message_id": 100
+}
