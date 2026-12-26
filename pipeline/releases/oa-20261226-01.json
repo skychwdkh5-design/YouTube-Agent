@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "c0fa3b0f6f5348eba64088de526290fa",
+  "approved_at": "2026-12-26T03:15:00Z",
+  "card_code": "2AAA51BA",
+  "card_id": "card-2aaa51ba",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdJXZp66MHWg3QCTfVRakt6e",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "release": "oa-20261226-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "9fe53ea8ee1c0ea85c3ea1de02b05f3dbabea37930bf76234a9419bcf8490b8c",
+  "video_id": "OwVDUgsf744",
+  "video_sha256": "195b032b40e9073f36f25b068eaa7422c0ce038a08e0e5d59b0bc5b981243e4f"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-26T03:08:57Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-2aaa51ba",
    "code": "2AAA51BA",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-26T03:15:00Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdJXZp66MHWg3QCTfVRakt6e",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-27T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdJXZp66MHWg3QCTfVRakt6e",
    "release": "oa-20261226-01",
    "shown_at": "2026-12-26T03:10:17Z",
    "slot": "2026-12-27T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "9fe53ea8ee1c0ea85c3ea1de02b05f3dbabea37930bf76234a9419bcf8490b8c",
    "video_id": "OwVDUgsf744"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-27T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "c0fa3b0f6f5348eba64088de526290fa",
+   "at": "2026-12-26T03:15:00Z",
+   "card_id": "card-2aaa51ba",
+   "event": "approved"
+  },
+  {
+   "approval_id": "c0fa3b0f6f5348eba64088de526290fa",
+   "at": "2026-12-26T03:15:00Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261226-01"
+  },
+  {
+   "at": "2026-12-26T03:15:23Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-27T01:00:00Z",
+   "video_id": "OwVDUgsf744"
   }
  ],
  "id": "oa-20261226-01",
@@ -112,9 +156,15 @@
   "video_id": "OwVDUgsf744"
  },
  "production_day": "2026-12-26",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "url": "https://youtu.be/OwVDUgsf744",
+  "verified_at": "2026-12-26T03:15:23Z",
+  "video_id": "OwVDUgsf744"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "NASA ARCSIX 2024 airborne campaign from Pituffik Space Base, NW Greenland (750 mi north of Arctic Circle, ~70-person team): P-3 Orion low/through clouds, Gulfstream III high (satellite-like view), Learjet 35; May-June + July-August deployments. Arctic sea ice minimum 7.54 M km2 (Sep 1980) -> 4.37 M km2 (Sep 2023), ~12%/decade; albedo feedback; aerosols sampled: smoke, dust, marine, pollution, volcanic; first good look at low thin clouds that may influence sea ice more than realized (Taylor). Sources NASA May 31 2024, Jul 26 2024, EO Aug 2024.",
@@ -142,7 +192,7 @@
   "status": "candidate",
   "title": "Arctic Summer Ice Shrank 42%. NASA Flew to the Top of the World to Find Out Why."
  },
- "updated_at": "2026-12-26T03:10:35Z",
+ "updated_at": "2026-12-26T03:15:31Z",
  "versions": [
   {
    "captions_sha256": "8864caf98bf6cbce0830b1b0e98dfba93611efeb30ff96890059631061b6fb99",

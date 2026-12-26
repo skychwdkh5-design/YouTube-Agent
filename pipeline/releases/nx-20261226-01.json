@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "f783d4766f424ba2bb0fbcdc5a0c3c8b",
+  "approved_at": "2026-12-26T03:15:31Z",
+  "card_code": "8509E86B",
+  "card_id": "card-8509e86b",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDRoGh4jbXXqUmsc9VpnTak",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "release": "nx-20261226-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "79936df5473b529d86f12b9d5d54fe886f72db454c42939927cceb6a081e8338",
+  "video_id": "hN3QRlcdQBg",
+  "video_sha256": "a7ca8936c600948667708fd05370372aeb2ab6e29f75934eba81afd92b8bbf1d"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-26T02:56:06Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-8509e86b",
    "code": "8509E86B",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-26T03:15:31Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDRoGh4jbXXqUmsc9VpnTak",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-27T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdDRoGh4jbXXqUmsc9VpnTak",
    "release": "nx-20261226-01",
    "shown_at": "2026-12-26T02:59:32Z",
    "slot": "2026-12-27T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "79936df5473b529d86f12b9d5d54fe886f72db454c42939927cceb6a081e8338",
    "video_id": "hN3QRlcdQBg"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-27T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "f783d4766f424ba2bb0fbcdc5a0c3c8b",
+   "at": "2026-12-26T03:15:31Z",
+   "card_id": "card-8509e86b",
+   "event": "approved"
+  },
+  {
+   "approval_id": "f783d4766f424ba2bb0fbcdc5a0c3c8b",
+   "at": "2026-12-26T03:15:31Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-26T03:17:37Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-27T01:00:00Z",
+   "video_id": "hN3QRlcdQBg"
   }
  ],
  "id": "nx-20261226-01",
@@ -112,9 +156,15 @@
   "video_id": "hN3QRlcdQBg"
  },
  "production_day": "2026-12-26",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-27T01:00:00Z",
+  "url": "https://youtu.be/hN3QRlcdQBg",
+  "verified_at": "2026-12-26T03:17:37Z",
+  "video_id": "hN3QRlcdQBg"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "LRO: planned 3 years, nearly two decades at the Moon; 4 reaction wheels (30 lb, 18 in); momentum unloads with thrusters ~every 18 days, ~4 lb fuel/yr; from May 2023 reorients ~2x/day for 10-40 min so gravity and sunlight unwind wheels; Dec 17 2026 one year without fuel for unloads; 20 lb left, projected to ~2040 (NASA Science, Dec 21 2026). Footage: SVS 10425 LRO testing at Goddard (spin test, vacuum chamber, HGA deploy, laser ranging).",
@@ -135,7 +185,7 @@
   "status": "candidate",
   "title": "NASA's Moon Orbiter Was Built for 3 Years. Now Its Fuel Could Last Until 2040."
  },
- "updated_at": "2026-12-26T02:59:49Z",
+ "updated_at": "2026-12-26T03:17:37Z",
  "versions": [
   {
    "captions_sha256": "0f421eb447137e86c859eb31b4df5d6960bba2c6b30f8728fa91ab64c98c151a",
