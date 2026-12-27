@@ -1,0 +1,21 @@
+{
+ "key_id": "8aa2ce5786e4dfd5",
+ "rid": "efe8edd8dfed",
+ "status": "sent",
+ "created_at": 1798340510,
+ "expires_at": 1798945310,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "Нажать ОК или На правку на карточке 430466CA (NASA Sent Two Planes and a Ship to Check One Satellite, слот 28.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 28.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/430466CA",
+  "button_safe": false,
+  "link": "https://youtu.be/aLiVc7poxCY"
+ },
+ "sent_at": 1798340510,
+ "message_id": 104
+}
