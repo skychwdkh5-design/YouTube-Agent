@@ -1,0 +1,21 @@
+{
+ "key_id": "fb21dc873f0a2769",
+ "rid": "001af6b6a5ef",
+ "status": "sent",
+ "created_at": 1798341193,
+ "expires_at": 1798945993,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "Нажать ОК или На правку на карточке E03A017B (NASA's New Telescope Photographed 300 Million Stars in Less Than a Day, слот 28.12 08:00)",
+  "why_blocked": "Без ОК ролик остаётся закрытым и не встанет в расписание",
+  "on_approve": "Ролик встанет на 28.12 08:00",
+  "on_reject": "Пришлю новую версию",
+  "dedup_key": "card/E03A017B",
+  "button_safe": false,
+  "link": "https://youtu.be/9bvbESl7MG4"
+ },
+ "sent_at": 1798341193,
+ "message_id": 105
+}
