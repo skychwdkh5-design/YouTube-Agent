@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "ff331ddc14d64c5bb5fe260e3beb9d8b",
+  "approved_at": "2026-12-27T14:25:48Z",
+  "card_code": "E03A017B",
+  "card_id": "card-e03a017b",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdA7fpFFpd2MruM34WwcCeqR",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "release": "nx-20261227-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "9dfe57032269c8a4bdea4010919f2cf5d1aa41253981f86bcf48f02d6014bd13",
+  "video_id": "9bvbESl7MG4",
+  "video_sha256": "5c3a6de261fca389452a22b1f79c16d88c687b3c3b803594acad844fe7dfaca1"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-27T03:09:26Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-e03a017b",
    "code": "E03A017B",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-27T14:25:48Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdA7fpFFpd2MruM34WwcCeqR",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-28T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdA7fpFFpd2MruM34WwcCeqR",
    "release": "nx-20261227-01",
    "shown_at": "2026-12-27T03:12:41Z",
    "slot": "2026-12-28T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "9dfe57032269c8a4bdea4010919f2cf5d1aa41253981f86bcf48f02d6014bd13",
    "video_id": "9bvbESl7MG4"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-28T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "ff331ddc14d64c5bb5fe260e3beb9d8b",
+   "at": "2026-12-27T14:25:48Z",
+   "card_id": "card-e03a017b",
+   "event": "approved"
+  },
+  {
+   "approval_id": "ff331ddc14d64c5bb5fe260e3beb9d8b",
+   "at": "2026-12-27T14:25:51Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-27T14:27:59Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-28T01:00:00Z",
+   "video_id": "9bvbESl7MG4"
   }
  ],
  "id": "nx-20261227-01",
@@ -112,9 +156,15 @@
   "video_id": "9bvbESl7MG4"
  },
  "production_day": "2026-12-27",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "url": "https://youtu.be/9bvbESl7MG4",
+  "verified_at": "2026-12-27T14:27:59Z",
+  "video_id": "9bvbESl7MG4"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Roman first science images released Dec 7 2026 (launch Aug 30 2026): Milky Way center mosaic, 10 gigapixels, >300 million stars, captured in under a day, 28 fields of view, taken before focus fully tuned; galactic center not originally planned, performance excellent out of the box; largest planned images need >500,000 4K TVs (45 city blocks) at full resolution; Galactic Bulge Time-Domain Survey 438 days over 5-year mission, every 12 minutes; microlensing planets incl. rogue planets; WFI 18 4Kx4K detectors; science ops weeks after mid-Dec. Live footage: Goddard hardware highlights Winter-Spring 2026 (SVS 14491) + live-shot b-roll cleanroom (SVS 15040, 15073).",
@@ -147,7 +197,7 @@
   "status": "candidate",
   "title": "NASA's New Telescope Photographed 300 Million Stars in Less Than a Day"
  },
- "updated_at": "2026-12-27T03:12:58Z",
+ "updated_at": "2026-12-27T14:27:59Z",
  "versions": [
   {
    "captions_sha256": "715cc9623fab3180587414c6fe2529d5ea20404cbc7c04875b78f5b9ae067559",
