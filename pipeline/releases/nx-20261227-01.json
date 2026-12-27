@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-27T03:09:26Z"
+  },
+  "rendered": {
+   "at": "2026-12-27T03:09:26Z"
+  },
   "scripted": {
    "at": "2026-12-27T02:56:44Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-e03a017b",
+   "code": "E03A017B",
+   "expires_at": "2026-12-28T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdA7fpFFpd2MruM34WwcCeqR",
+   "release": "nx-20261227-01",
+   "shown_at": "2026-12-27T03:12:41Z",
+   "slot": "2026-12-28T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "9dfe57032269c8a4bdea4010919f2cf5d1aa41253981f86bcf48f02d6014bd13",
+   "video_id": "9bvbESl7MG4"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-27T02:56:44Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-27T02:56:44Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-27T02:56:48Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-27T03:09:26Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-27T03:09:26Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-27T03:09:26Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "9dfe57032269"
+  },
+  {
+   "at": "2026-12-27T03:09:26Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261227-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-27T03:12:38Z",
+   "event": "preview_ready",
+   "video_id": "9bvbESl7MG4"
+  },
+  {
+   "at": "2026-12-27T03:12:38Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
+  },
+  {
+   "at": "2026-12-27T03:12:41Z",
+   "card_id": "card-e03a017b",
+   "event": "card",
+   "slot": "2026-12-28T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261227-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-27T03:12:38Z",
+  "privacy": "private",
+  "url": "https://youtu.be/9bvbESl7MG4",
+  "version": 1,
+  "version_hash": "9dfe57032269c8a4bdea4010919f2cf5d1aa41253981f86bcf48f02d6014bd13",
+  "video_id": "9bvbESl7MG4"
+ },
  "production_day": "2026-12-27",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Roman first science images released Dec 7 2026 (launch Aug 30 2026): Milky Way center mosaic, 10 gigapixels, >300 million stars, captured in under a day, 28 fields of view, taken before focus fully tuned; galactic center not originally planned, performance excellent out of the box; largest planned images need >500,000 4K TVs (45 city blocks) at full resolution; Galactic Bulge Time-Domain Survey 438 days over 5-year mission, every 12 minutes; microlensing planets incl. rogue planets; WFI 18 4Kx4K detectors; science ops weeks after mid-Dec. Live footage: Goddard hardware highlights Winter-Spring 2026 (SVS 14491) + live-shot b-roll cleanroom (SVS 15040, 15073).",
@@ -71,6 +147,37 @@
   "status": "candidate",
   "title": "NASA's New Telescope Photographed 300 Million Stars in Less Than a Day"
  },
- "updated_at": "2026-12-27T03:08:07Z",
- "versions": []
+ "updated_at": "2026-12-27T03:12:58Z",
+ "versions": [
+  {
+   "captions_sha256": "715cc9623fab3180587414c6fe2529d5ea20404cbc7c04875b78f5b9ae067559",
+   "created_at": "2026-12-27T03:09:26Z",
+   "description": "NASA's Roman Space Telescope photographed more than 300 million stars in the heart of the Milky Way in less than a day. Here is what its first images show and what comes next.\n\nRoman launched on Aug. 30, 2026, and NASA released its first science-quality images in December 2026. One is a 10-gigapixel mosaic of the center of our galaxy, stitched from 28 Roman fields of view, with more than 300 million stars, captured in under a day and before the telescope's focus was fully tuned. Imaging the galactic center was not originally planned for commissioning; Roman performed so well out of the box that the team added it. Roman's Wide Field Instrument uses 18 detectors of 4,000 x 4,000 pixels. Its largest planned images would need more than half a million 4K TVs to show at full resolution, enough to cover 45 city blocks. During its five-year primary mission, Roman's Galactic Bulge Time-Domain Survey will spend 438 days viewing the galaxy's center every 12 minutes, looking for microlensing flickers from planets, including rogue planets (NASA, Dec 2026).\n\nIn this episode:\n0:00 300 million stars in a day\n0:15 The heart of the Milky Way\n0:27 Roman's camera\n0:42 Half a million 4K TVs\n0:58 Hunting rogue planets\n\nSources:\nhttps://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/\nhttps://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/\n\nFootage: NASA Goddard (SVS 14491, 15040), public domain. Image: NASA, STScI, Caltech/IPAC. Graphics: NEXORA. No NASA endorsement implied. Launch footage not used.\n\n#NASA #RomanSpaceTelescope #MilkyWay",
+   "duration_s": 88.3,
+   "files": {
+    "captions": "/home/user/work/nx_roman2/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_roman2/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_roman2/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "roman space telescope",
+    "nasa",
+    "nasa telescope",
+    "milky way",
+    "galactic center",
+    "first images",
+    "exoplanets",
+    "rogue planets",
+    "goddard",
+    "astronomy",
+    "space telescope",
+    "nexora"
+   ],
+   "thumbnail_sha256": "2452b7017bddc3044e3b600788db2a08f9171f420567c314f8002c59b91f8254",
+   "title": "NASA's New Telescope Photographed 300 Million Stars in Less Than a Day",
+   "version_hash": "9dfe57032269c8a4bdea4010919f2cf5d1aa41253981f86bcf48f02d6014bd13",
+   "video_sha256": "5c3a6de261fca389452a22b1f79c16d88c687b3c3b803594acad844fe7dfaca1"
+  }
+ ]
 }
