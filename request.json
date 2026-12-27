@@ -1,0 +1,40 @@
+{
+ "op": "preview",
+ "release": "oa-20261227-01",
+ "channel": "oa",
+ "channel_id": "UC2QxQJhUe9Q5NMRNb6M9ddw",
+ "version": 1,
+ "version_hash": "d9836190a11804c68c939c89a96a8a50298d3f172316b68e9fd66903b4f7ebfe",
+ "video_sha256": "d6848f7f8dd6c31d2ecd5744e62eab960b29d607f9ee6cb1bad594ddce3a8680",
+ "title": "NASA Sent Two Planes and a Ship to Check One Satellite",
+ "description": "NASA sent two planes and a ship to check the work of one satellite: PACE, launched in 2024 to read ocean color and measure particles in the air. Here's how the check-up worked over California.\n\nNASA's PACE (Plankton, Aerosol, Cloud, ocean Ecosystem) satellite launched on Feb. 8, 2024. To make sure its data is right, scientists compare it with measurements made at the same place and time. PACE-PAX, the mission's largest validation campaign, ran through September 2024 from three California sites (Marina, Santa Barbara and NASA's Armstrong Flight Research Center at Edwards) with more than 100 people in the field. A Twin Otter operated by the Naval Postgraduate School flew at up to 10,000 feet, sampling cloud droplets and aerosols; NASA's ER-2 flew at about 70,000 feet, roughly twice as high as an airliner, carrying prototypes of PACE's polarimeters; and the NOAA research vessel Shearwater collected seawater to identify phytoplankton. All of them had to line up with PACE's overpasses. The team worked through about 25 combinations of land, air and sea conditions and chose California in September partly because drier weather makes wildfire smoke, a type of aerosol, more likely (NASA, Sep 4 2024; NASA SVS 14723).\n\nIn this episode:\n0:00 Two planes, a ship, one satellite\n0:22 PACE-PAX in California\n0:37 The ER-2 at 70,000 feet\n0:52 Timing is everything\n1:05 Why September\n\nSources:\nhttps://www.nasa.gov/earth/nasa-earth-scientists-take-flight-set-sail-to-verify-pace-satellite-data/\nhttps://science.nasa.gov/svs/pace-scientists-take-to-the-sea-and-air-and-really-high-air/\nhttps://science.nasa.gov/blogs/pace/2024/09/24/nasa-pilots-use-specialty-suits-to-validate-data/\n\nFootage: NASA Goddard PACE-PAX b-roll (SVS 14723), public domain. Map: U.S. state outline. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#NASA #Satellite #California",
+ "tags": [
+  "nasa",
+  "pace satellite",
+  "pace-pax",
+  "nasa satellite",
+  "er-2",
+  "twin otter",
+  "california coast",
+  "ocean color",
+  "aerosols",
+  "phytoplankton",
+  "earth science",
+  "nasa aircraft",
+  "orbital atlas"
+ ],
+ "thumbnail_sha256": "0ce51ce2b63093bbaf3be5481b2355668c413529b72cb6fb5ccf17c4e8ec9b78",
+ "captions_sha256": "61258ff44654a218cfc307ae81fba43a6c9f5fb5bc4c0a527803fe0ddaa2c8c6",
+ "files": {
+  "captions": "/home/user/work/oa_pax/captions/captions.srt",
+  "thumbnail": "/home/user/work/oa_pax/cover/cover_1280.jpg",
+  "video": "/home/user/work/oa_pax/out/final.mp4"
+ },
+ "category_id": "28",
+ "default_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": true,
+ "marker_tag": "pipeline-oa-20261227-01-v1",
+ "confirm": true,
+ "name": "preview-oa-20261227-01-v1"
+}
