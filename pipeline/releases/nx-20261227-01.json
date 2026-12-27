@@ -1,0 +1,76 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-27T02:56:44Z"
+  },
+  "voiced": {
+   "at": "2026-12-27T02:56:48Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "161a72ac861fb9d779d16f97ec2cb3fb717cff096431a71fc59c9756e781a314"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-27T02:56:44Z",
+ "events": [
+  {
+   "at": "2026-12-27T02:56:44Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-27"
+  },
+  {
+   "at": "2026-12-27T02:56:44Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-27T02:56:48Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261227-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-27",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Roman first science images released Dec 7 2026 (launch Aug 30 2026): Milky Way center mosaic, 10 gigapixels, >300 million stars, captured in under a day, 28 fields of view, taken before focus fully tuned; galactic center not originally planned, performance excellent out of the box; largest planned images need >500,000 4K TVs (45 city blocks) at full resolution; Galactic Bulge Time-Domain Survey 438 days over 5-year mission, every 12 minutes; microlensing planets incl. rogue planets; WFI 18 4Kx4K detectors; science ops weeks after mid-Dec. Live footage: Goddard hardware highlights Winter-Spring 2026 (SVS 14491) + live-shot b-roll cleanroom (SVS 15040, 15073).",
+  "id": "nx-roman-first-images-2026",
+  "media": [
+   {
+    "credit": "NASA's Goddard Space Flight Center",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/14491/"
+   },
+   {
+    "credit": "NASA's Goddard Space Flight Center",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/15040/"
+   },
+   {
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "kind": "image",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+  ],
+  "source": "Daily pipeline 2026-12-27; NASA Science + SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's New Telescope Photographed 300 Million Stars in Less Than a Day"
+ },
+ "updated_at": "2026-12-27T02:56:48Z",
+ "versions": []
+}
