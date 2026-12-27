@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "87e411722f594c80aef4eb9171db107a",
+  "approved_at": "2026-12-27T03:08:07Z",
+  "card_code": "430466CA",
+  "card_id": "card-430466ca",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1bc2cVyU5vQ8deuspBjPyo",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "release": "oa-20261227-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d9836190a11804c68c939c89a96a8a50298d3f172316b68e9fd66903b4f7ebfe",
+  "video_id": "aLiVc7poxCY",
+  "video_sha256": "d6848f7f8dd6c31d2ecd5744e62eab960b29d607f9ee6cb1bad594ddce3a8680"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-27T02:59:29Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-430466ca",
    "code": "430466CA",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-27T03:08:07Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1bc2cVyU5vQ8deuspBjPyo",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-28T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1bc2cVyU5vQ8deuspBjPyo",
    "release": "oa-20261227-01",
    "shown_at": "2026-12-27T03:01:20Z",
    "slot": "2026-12-28T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "d9836190a11804c68c939c89a96a8a50298d3f172316b68e9fd66903b4f7ebfe",
    "video_id": "aLiVc7poxCY"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-28T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "87e411722f594c80aef4eb9171db107a",
+   "at": "2026-12-27T03:08:07Z",
+   "card_id": "card-430466ca",
+   "event": "approved"
+  },
+  {
+   "approval_id": "87e411722f594c80aef4eb9171db107a",
+   "at": "2026-12-27T03:08:08Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261227-01"
+  },
+  {
+   "at": "2026-12-27T03:08:51Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-28T01:00:00Z",
+   "video_id": "aLiVc7poxCY"
   }
  ],
  "id": "oa-20261227-01",
@@ -112,9 +156,15 @@
   "video_id": "aLiVc7poxCY"
  },
  "production_day": "2026-12-27",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-28T01:00:00Z",
+  "url": "https://youtu.be/aLiVc7poxCY",
+  "verified_at": "2026-12-27T03:08:51Z",
+  "video_id": "aLiVc7poxCY"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "PACE-PAX, Sept 2024, PACE's largest validation campaign: >100 people, three California sites (Marina, Santa Barbara, NASA Armstrong/Edwards); Twin Otter (Naval Postgraduate School) up to 10,000 ft sampling cloud droplets and aerosols; NASA ER-2 ~70,000 ft (about twice an airliner) with prototypes of PACE polarimeters; NOAA R/V Shearwater water samples for phytoplankton; coordination with PACE overpasses; ~25 observation goals; California in September for drier conditions and smoke. PACE launched Feb 8, 2024. Sources nasa.gov Sep 4 2024, SVS 14723 film transcript, PACE blog Sep 24 2024.",
@@ -136,7 +186,7 @@
   "status": "candidate",
   "title": "NASA Sent Two Planes and a Ship to Check One Satellite"
  },
- "updated_at": "2026-12-27T03:01:36Z",
+ "updated_at": "2026-12-27T03:08:51Z",
  "versions": [
   {
    "captions_sha256": "61258ff44654a218cfc307ae81fba43a6c9f5fb5bc4c0a527803fe0ddaa2c8c6",
