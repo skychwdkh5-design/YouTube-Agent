@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "41cc0c790b804e13a30543cc9f26cac2",
+  "approved_at": "2026-12-28T03:16:40Z",
+  "card_code": "D7224DDC",
+  "card_id": "card-d7224ddc",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdP6Lk4ShX7dgGau3uneAea2",
+  "publish_at": "2026-12-29T01:00:00Z",
+  "release": "nx-20261228-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "6405e45ac471c77f2e1c4636cb566317e81374f0bfba1503587640c6850422fb",
+  "video_id": "3b9sD1ZJUOU",
+  "video_sha256": "5660f32844d3d21ffc48d531f802a4d294a1af5bde2657010f0576f48e4142a9"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-28T03:13:30Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-d7224ddc",
    "code": "D7224DDC",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-28T03:16:40Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdP6Lk4ShX7dgGau3uneAea2",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-29T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdP6Lk4ShX7dgGau3uneAea2",
    "release": "nx-20261228-01",
    "shown_at": "2026-12-28T03:15:40Z",
    "slot": "2026-12-29T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "6405e45ac471c77f2e1c4636cb566317e81374f0bfba1503587640c6850422fb",
    "video_id": "3b9sD1ZJUOU"
@@ -94,6 +120,24 @@
    "at": "2026-12-28T03:15:43Z",
    "event": "endscreen_pick",
    "video_id": "1SOPwwGUTV8"
+  },
+  {
+   "approval_id": "41cc0c790b804e13a30543cc9f26cac2",
+   "at": "2026-12-28T03:16:40Z",
+   "card_id": "card-d7224ddc",
+   "event": "approved"
+  },
+  {
+   "approval_id": "41cc0c790b804e13a30543cc9f26cac2",
+   "at": "2026-12-28T03:16:40Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-28T03:18:46Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-29T01:00:00Z",
+   "video_id": "3b9sD1ZJUOU"
   }
  ],
  "id": "nx-20261228-01",
@@ -112,9 +156,15 @@
   "video_id": "3b9sD1ZJUOU"
  },
  "production_day": "2026-12-28",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-29T01:00:00Z",
+  "url": "https://youtu.be/3b9sD1ZJUOU",
+  "verified_at": "2026-12-28T03:18:46Z",
+  "video_id": "3b9sD1ZJUOU"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Restore-L / OSAM-1: robotic arm to autonomously grapple Landsat 7 (not designed for servicing, moving 16,000 mph) at its marman ring and refuel it; RRM on ISS with Dextre tested tools (major test Jan 2013); satellite fuel valves triple-sealed and blanketed; hexapod robot 10x16 ft mimics satellite motion for grapple tests; NASA discontinued OSAM-1 on Mar 1 2024 (technical, cost, schedule challenges, no committed partner); Northrop Grumman licensed three technologies (Jan 2022). Sources: nasa.gov Mar 1 2024 and Jan 18 2022; SVS 10988, 12023, 12993.",
@@ -144,7 +194,7 @@
   "status": "candidate",
   "title": "NASA Built a Robot to Refuel an Old Satellite. Then It Cancelled It."
  },
- "updated_at": "2026-12-28T03:16:01Z",
+ "updated_at": "2026-12-28T03:18:46Z",
  "versions": [
   {
    "captions_sha256": "84e3cd02a4a17a177bc065d70071f823ba60067f63a16e7c950c440767333d6b",
