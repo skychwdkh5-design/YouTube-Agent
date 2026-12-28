@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-28T03:13:30Z"
+  },
+  "rendered": {
+   "at": "2026-12-28T03:13:30Z"
+  },
   "scripted": {
    "at": "2026-12-28T02:59:45Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-d7224ddc",
+   "code": "D7224DDC",
+   "expires_at": "2026-12-29T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdP6Lk4ShX7dgGau3uneAea2",
+   "release": "nx-20261228-01",
+   "shown_at": "2026-12-28T03:15:40Z",
+   "slot": "2026-12-29T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "6405e45ac471c77f2e1c4636cb566317e81374f0bfba1503587640c6850422fb",
+   "video_id": "3b9sD1ZJUOU"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-28T02:59:45Z",
+ "endscreen": {
+  "title": "The Humanoids Taxpayers Built: A Navy Firefighter and NASA's Robot in Space",
+  "video_id": "1SOPwwGUTV8",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-28T02:59:45Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-28T02:59:49Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-28T03:13:30Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-28T03:13:30Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-28T03:13:30Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "6405e45ac471"
+  },
+  {
+   "at": "2026-12-28T03:13:30Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261228-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-28T03:15:39Z",
+   "event": "preview_ready",
+   "video_id": "3b9sD1ZJUOU"
+  },
+  {
+   "at": "2026-12-28T03:15:40Z",
+   "card_id": "card-d7224ddc",
+   "event": "card",
+   "slot": "2026-12-29T01:00:00Z",
+   "version": 1
+  },
+  {
+   "at": "2026-12-28T03:15:43Z",
+   "event": "endscreen_pick",
+   "video_id": "1SOPwwGUTV8"
   }
  ],
  "id": "nx-20261228-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-28T03:15:39Z",
+  "privacy": "private",
+  "url": "https://youtu.be/3b9sD1ZJUOU",
+  "version": 1,
+  "version_hash": "6405e45ac471c77f2e1c4636cb566317e81374f0bfba1503587640c6850422fb",
+  "video_id": "3b9sD1ZJUOU"
+ },
  "production_day": "2026-12-28",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Restore-L / OSAM-1: robotic arm to autonomously grapple Landsat 7 (not designed for servicing, moving 16,000 mph) at its marman ring and refuel it; RRM on ISS with Dextre tested tools (major test Jan 2013); satellite fuel valves triple-sealed and blanketed; hexapod robot 10x16 ft mimics satellite motion for grapple tests; NASA discontinued OSAM-1 on Mar 1 2024 (technical, cost, schedule challenges, no committed partner); Northrop Grumman licensed three technologies (Jan 2022). Sources: nasa.gov Mar 1 2024 and Jan 18 2022; SVS 10988, 12023, 12993.",
@@ -68,6 +144,37 @@
   "status": "candidate",
   "title": "NASA Built a Robot to Refuel an Old Satellite. Then It Cancelled It."
  },
- "updated_at": "2026-12-28T02:59:49Z",
- "versions": []
+ "updated_at": "2026-12-28T03:16:01Z",
+ "versions": [
+  {
+   "captions_sha256": "84e3cd02a4a17a177bc065d70071f823ba60067f63a16e7c950c440767333d6b",
+   "created_at": "2026-12-28T03:13:30Z",
+   "description": "NASA built a robot arm to refuel a satellite in space, a satellite never designed to be refueled. This is the story of OSAM-1, the NASA robot that practiced for years at Goddard, and why NASA cancelled it in 2024.\n\nOSAM-1 (On-orbit Servicing, Assembly, and Manufacturing 1), first developed as Restore-L at NASA's Goddard Space Flight Center, was meant to grapple Landsat 7, a government satellite moving at about 16,000 miles per hour, at the ring that once attached it to its rocket, and then refuel it. Because of communication delays, the grapple had to happen autonomously. Satellite fuel valves are sealed and covered with a protective blanket before launch, never meant to be accessed again; NASA's Robotic Refueling Mission tested servicing tools on the International Space Station with the Dextre robot, including a major test in January 2013. At Goddard, engineers rehearsed the grab with a six-legged hexapod robot, 10 by 16 feet, that mimics how satellites move. On March 1, 2024, NASA discontinued OSAM-1, citing technical, cost and schedule challenges and the lack of a committed partner. Northrop Grumman had licensed three NASA technologies developed for satellite servicing (NASA, Jan 18 2022; NASA, Mar 1 2024; NASA SVS 10988, 12023, 12993).\n\nIn this episode:\n0:00 A robot to refuel a satellite\n0:16 Practice on the space station\n0:31 The six-legged rehearsal\n0:45 The plan\n0:58 What survived\n\nSources:\nhttps://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project/\nhttps://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-servicing-technologies-licensed-by-northrop-grumman/\nhttps://science.nasa.gov/svs/robotic-refueling-mission/\nhttps://science.nasa.gov/svs/restore-l-robotic-satellite-servicing-project/\nhttps://science.nasa.gov/svs/testing-robotic-satellite-servicing-capabilities/\n\nFootage: NASA Goddard Restore-L / OSAM-1 b-roll (SVS 12023), hexapod timelapse (SVS 12993), Robotic Refueling Mission control-room footage (SVS 10988), public domain. Graphics: NEXORA. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #Robotics #Satellite",
+   "duration_s": 84.2,
+   "files": {
+    "captions": "/home/user/work/nx_osam/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_osam/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_osam/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "nasa robot",
+    "satellite refueling",
+    "osam-1",
+    "restore-l",
+    "landsat 7",
+    "robotic arm",
+    "space robotics",
+    "nasa goddard",
+    "satellite servicing",
+    "dextre",
+    "nexora"
+   ],
+   "thumbnail_sha256": "edb02534454f9f020d1edd4bc76a2b8894f9821ac214b0ac178421546a202734",
+   "title": "NASA Built a Robot to Refuel an Old Satellite. Then It Cancelled It.",
+   "version_hash": "6405e45ac471c77f2e1c4636cb566317e81374f0bfba1503587640c6850422fb",
+   "video_sha256": "5660f32844d3d21ffc48d531f802a4d294a1af5bde2657010f0576f48e4142a9"
+  }
+ ]
 }
