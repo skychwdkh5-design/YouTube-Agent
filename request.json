@@ -1,0 +1,39 @@
+{
+ "op": "preview",
+ "release": "oa-20261228-01",
+ "channel": "oa",
+ "channel_id": "UC2QxQJhUe9Q5NMRNb6M9ddw",
+ "version": 1,
+ "version_hash": "171ce9756838a7480bbd02dee8e042a3d33a455c5afa07e226b371872dfb180c",
+ "video_sha256": "8fa72b6c00e80c7ada8fdf425f2c7c993ce41496bf6c87999432b899795307a7",
+ "title": "NASA Drove 466 Miles Around the South Pole to Check a Laser in Space",
+ "description": "NASA scientists drove two snow machines 466 miles around the South Pole in Antarctica to check ICESat-2, a satellite whose laser measures the height of Earth's ice. Here's how the 88-South traverse worked.\n\nICESat-2 (Ice, Cloud and land Elevation Satellite-2) launched on Sept. 15, 2018. Its laser fires 10,000 pulses a second, split into six beams, and is designed to detect ice height changes about the width of a pencil. To check that accuracy, a four-person team led by NASA scientists Kelly Brunt and Tom Neumann drove two PistenBully tracked vehicles towing 60-foot sleds on a 750 km (466 mile) loop from the South Pole, where the satellite's orbits converge at 88 degrees south. In 15 days (Dec 2017-Jan 2018) they collected 300 km (186 miles) of precise GPS elevation data along 88°S, averaging about 60 km (37 miles) a day at about 9 km/h, and set up four arrays of corner-cube reflectors on bamboo poles to bounce the satellite's laser. The South Pole is about 10,000 feet above sea level and temperatures can drop below -20°F. The team repeated the traverse in the 2018-19 season, the first time with ICESat-2 in orbit (NASA, Dec 15 2017; NASA Notes from the Field, Jan 12 2018 and Dec 19 2018).\n\nIn this episode:\n0:00 466 miles around the South Pole\n0:24 Why 88 degrees south\n0:36 On the road\n0:49 Tiny reflectors\n1:02 Round two\n\nSources:\nhttps://science.nasa.gov/science-research/earth-science/water-energy-cycle/cryosphere/nasa-scientists-embark-on-extreme-antarctic-trek/\nhttps://science.nasa.gov/blogs/notes-from-the-field/2018/01/12/a-successful-traverse-by-our-travelin-band/\nhttps://science.nasa.gov/blogs/notes-from-the-field/2018/12/19/time-to-conduct-another-88s-traverse/\nhttps://science.nasa.gov/svs/the-88-south-antarctic-traverse/\nhttps://science.nasa.gov/svs/88-south-antarctic-traverse-year-two/\nhttps://science.nasa.gov/svs/icesat-2-launch-live-interviews/\n\nFootage: NASA Goddard 88-South traverse selects (SVS 12905, 13206), ICESat-2 build and test footage (SVS 13044), public domain. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#NASA #Antarctica #ICESat2",
+ "tags": [
+  "nasa",
+  "icesat-2",
+  "antarctica",
+  "south pole",
+  "88 south traverse",
+  "pistenbully",
+  "satellite laser",
+  "ice sheet",
+  "sea level",
+  "earth science",
+  "polar expedition",
+  "orbital atlas"
+ ],
+ "thumbnail_sha256": "37cd4216217ba4705de6d65a9959e60be82b2918469d1252fa32328a9acb1e95",
+ "captions_sha256": "a8664d4d681f2b6d02db5804e6f56638c500483a8a560b8c6987495477c9667f",
+ "files": {
+  "captions": "/home/user/work/oa_ice/captions/captions.srt",
+  "thumbnail": "/home/user/work/oa_ice/cover/cover_1280.jpg",
+  "video": "/home/user/work/oa_ice/out/final.mp4"
+ },
+ "category_id": "28",
+ "default_language": "en",
+ "made_for_kids": false,
+ "contains_synthetic_media": true,
+ "marker_tag": "pipeline-oa-20261228-01-v1",
+ "confirm": true,
+ "name": "preview-oa-20261228-01-v1"
+}
