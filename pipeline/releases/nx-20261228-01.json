@@ -1,0 +1,73 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-28T02:59:45Z"
+  },
+  "voiced": {
+   "at": "2026-12-28T02:59:49Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "6b3ff934582b28ec6d0f16611308c0047e725ed887ee770aec735d7f35016d4f"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-28T02:59:45Z",
+ "events": [
+  {
+   "at": "2026-12-28T02:59:45Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-28"
+  },
+  {
+   "at": "2026-12-28T02:59:45Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-28T02:59:49Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261228-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-28",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Restore-L / OSAM-1: robotic arm to autonomously grapple Landsat 7 (not designed for servicing, moving 16,000 mph) at its marman ring and refuel it; RRM on ISS with Dextre tested tools (major test Jan 2013); satellite fuel valves triple-sealed and blanketed; hexapod robot 10x16 ft mimics satellite motion for grapple tests; NASA discontinued OSAM-1 on Mar 1 2024 (technical, cost, schedule challenges, no committed partner); Northrop Grumman licensed three technologies (Jan 2022). Sources: nasa.gov Mar 1 2024 and Jan 18 2022; SVS 10988, 12023, 12993.",
+  "id": "nx-osam1-refuel-robot",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 12023) Restore-L b-roll, videography Rob Andreoli",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/restore-l-robotic-satellite-servicing-project/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 12993) hexapod timelapse",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/testing-robotic-satellite-servicing-capabilities/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/missions/update-on-status-of-nasas-osam-1-project/",
+   "https://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-servicing-technologies-licensed-by-northrop-grumman/",
+   "https://science.nasa.gov/svs/robotic-refueling-mission/",
+   "https://science.nasa.gov/svs/restore-l-robotic-satellite-servicing-project/",
+   "https://science.nasa.gov/svs/testing-robotic-satellite-servicing-capabilities/"
+  ],
+  "source": "Daily pipeline 2026-12-28; SVS + nasa.gov research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Built a Robot to Refuel an Old Satellite. Then It Cancelled It."
+ },
+ "updated_at": "2026-12-28T02:59:49Z",
+ "versions": []
+}

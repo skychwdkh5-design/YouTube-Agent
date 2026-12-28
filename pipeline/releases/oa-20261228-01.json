@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-28T03:03:52Z"
+  },
+  "rendered": {
+   "at": "2026-12-28T03:03:52Z"
+  },
+  "scripted": {
+   "at": "2026-12-28T02:49:15Z"
+  },
+  "voiced": {
+   "at": "2026-12-28T02:49:19Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "e9601bb69a33b14387f09147b61307f3bd67db12a1c6993df8a1c6227ac848c5"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-b8dc5d33",
+   "code": "B8DC5D33",
+   "expires_at": "2026-12-29T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdAn4DdTe2chVk4JekMmRJAc",
+   "release": "oa-20261228-01",
+   "shown_at": "2026-12-28T03:05:28Z",
+   "slot": "2026-12-29T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "171ce9756838a7480bbd02dee8e042a3d33a455c5afa07e226b371872dfb180c",
+   "video_id": "jDgjmRzEhBM"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-28T02:49:05Z",
+ "endscreen": {
+  "title": "NASA Sent Two Planes and a Ship to Check One Satellite",
+  "video_id": "aLiVc7poxCY",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-28T02:49:05Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-28"
+  },
+  {
+   "at": "2026-12-28T02:49:15Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-28T02:49:19Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-28T03:03:52Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-28T03:03:52Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-28T03:03:52Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "171ce9756838"
+  },
+  {
+   "at": "2026-12-28T03:03:52Z",
+   "branch": "pipeline-media/oa-20261228-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-28T03:05:28Z",
+   "event": "preview_ready",
+   "video_id": "jDgjmRzEhBM"
+  },
+  {
+   "at": "2026-12-28T03:05:28Z",
+   "event": "endscreen_pick",
+   "video_id": "aLiVc7poxCY"
+  },
+  {
+   "at": "2026-12-28T03:05:28Z",
+   "card_id": "card-b8dc5d33",
+   "event": "card",
+   "slot": "2026-12-29T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261228-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-28T03:05:28Z",
+  "privacy": "private",
+  "url": "https://youtu.be/jDgjmRzEhBM",
+  "version": 1,
+  "version_hash": "171ce9756838a7480bbd02dee8e042a3d33a455c5afa07e226b371872dfb180c",
+  "video_id": "jDgjmRzEhBM"
+ },
+ "production_day": "2026-12-28",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "88S Antarctic Traverse for ICESat-2 cal/val: Dec 2017-Jan 2018, 4 people, 2 PistenBullys, 60-ft sleds, 750 km (466 mi), 15 days, ~60 km/day at ~9 km/h, 300 km (186 mi) along 88S, 4 corner-cube reflector arrays on bamboo poles; South Pole ~10,000 ft, temps below -20F; ICESat-2 launched Sep 15 2018, 10,000 pulses/s, precision about the width of a pencil; orbits converge at 88S; second traverse Dec 2018-Jan 2019, first coordinated with the satellite. Sources: NASA Dec 15 2017 article, Notes from the Field Jan 12 2018 and Dec 19 2018, SVS 12905/13206/13045.",
+  "id": "oa-icesat2-88s-traverse",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 12905) traverse selects: Rob Andreoli, Chad Seay, Kelly Brunt, Tom Neumann",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/the-88-south-antarctic-traverse/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 13206): Kelly Brunt, Rob Andreoli, John Caldwell",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/88-south-antarctic-traverse-year-two/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/earth-science/water-energy-cycle/cryosphere/nasa-scientists-embark-on-extreme-antarctic-trek/",
+   "https://science.nasa.gov/blogs/notes-from-the-field/2018/01/12/a-successful-traverse-by-our-travelin-band/",
+   "https://science.nasa.gov/blogs/notes-from-the-field/2018/12/19/time-to-conduct-another-88s-traverse/",
+   "https://science.nasa.gov/svs/the-88-south-antarctic-traverse/",
+   "https://science.nasa.gov/svs/88-south-antarctic-traverse-year-two/",
+   "https://science.nasa.gov/svs/icesat-2-launch-live-interviews/"
+  ],
+  "source": "Daily pipeline 2026-12-28; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Drove Around the South Pole to Check a Laser in Space"
+ },
+ "updated_at": "2026-12-28T03:05:43Z",
+ "versions": [
+  {
+   "captions_sha256": "a8664d4d681f2b6d02db5804e6f56638c500483a8a560b8c6987495477c9667f",
+   "created_at": "2026-12-28T03:03:52Z",
+   "description": "NASA scientists drove two snow machines 466 miles around the South Pole in Antarctica to check ICESat-2, a satellite whose laser measures the height of Earth's ice. Here's how the 88-South traverse worked.\n\nICESat-2 (Ice, Cloud and land Elevation Satellite-2) launched on Sept. 15, 2018. Its laser fires 10,000 pulses a second, split into six beams, and is designed to detect ice height changes about the width of a pencil. To check that accuracy, a four-person team led by NASA scientists Kelly Brunt and Tom Neumann drove two PistenBully tracked vehicles towing 60-foot sleds on a 750 km (466 mile) loop from the South Pole, where the satellite's orbits converge at 88 degrees south. In 15 days (Dec 2017-Jan 2018) they collected 300 km (186 miles) of precise GPS elevation data along 88°S, averaging about 60 km (37 miles) a day at about 9 km/h, and set up four arrays of corner-cube reflectors on bamboo poles to bounce the satellite's laser. The South Pole is about 10,000 feet above sea level and temperatures can drop below -20°F. The team repeated the traverse in the 2018-19 season, the first time with ICESat-2 in orbit (NASA, Dec 15 2017; NASA Notes from the Field, Jan 12 2018 and Dec 19 2018).\n\nIn this episode:\n0:00 466 miles around the South Pole\n0:24 Why 88 degrees south\n0:36 On the road\n0:49 Tiny reflectors\n1:02 Round two\n\nSources:\nhttps://science.nasa.gov/science-research/earth-science/water-energy-cycle/cryosphere/nasa-scientists-embark-on-extreme-antarctic-trek/\nhttps://science.nasa.gov/blogs/notes-from-the-field/2018/01/12/a-successful-traverse-by-our-travelin-band/\nhttps://science.nasa.gov/blogs/notes-from-the-field/2018/12/19/time-to-conduct-another-88s-traverse/\nhttps://science.nasa.gov/svs/the-88-south-antarctic-traverse/\nhttps://science.nasa.gov/svs/88-south-antarctic-traverse-year-two/\nhttps://science.nasa.gov/svs/icesat-2-launch-live-interviews/\n\nFootage: NASA Goddard 88-South traverse selects (SVS 12905, 13206), ICESat-2 build and test footage (SVS 13044), public domain. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#NASA #Antarctica #ICESat2",
+   "duration_s": 90.0,
+   "files": {
+    "captions": "/home/user/work/oa_ice/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_ice/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_ice/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "icesat-2",
+    "antarctica",
+    "south pole",
+    "88 south traverse",
+    "pistenbully",
+    "satellite laser",
+    "ice sheet",
+    "sea level",
+    "earth science",
+    "polar expedition",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "37cd4216217ba4705de6d65a9959e60be82b2918469d1252fa32328a9acb1e95",
+   "title": "NASA Drove 466 Miles Around the South Pole to Check a Laser in Space",
+   "version_hash": "171ce9756838a7480bbd02dee8e042a3d33a455c5afa07e226b371872dfb180c",
+   "video_sha256": "8fa72b6c00e80c7ada8fdf425f2c7c993ce41496bf6c87999432b899795307a7"
+  }
+ ]
+}
