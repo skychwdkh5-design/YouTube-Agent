@@ -1,0 +1,80 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-29T02:54:12Z"
+  },
+  "voiced": {
+   "at": "2026-12-29T02:54:21Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "6bb6e21c8da3863c7ee54b4ee8ce8f8037ca88ebbef2af0c8a8a9118efa5a4b6"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-29T02:54:00Z",
+ "events": [
+  {
+   "at": "2026-12-29T02:54:00Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-29"
+  },
+  {
+   "at": "2026-12-29T02:54:12Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-29T02:54:21Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261229-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-29",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "NICER on ISS: built/tested at Goddard, installed 2017, washing-machine size, 56 X-ray concentrators with nested mirrors; May 2023 light leak via damaged thermal shields saturating detectors in daytime; not designed for servicing; five wedge-shaped patches slide into sunshades, installed with T-handle tool; caddy prepared spring 2024; Hague and Pettit rehearsed in NBL (6.2 million gallons) May 16 2024; Jan 16 2025 spacewalk Hague + Williams installed patches; first NASA observatory repaired on-orbit since Hubble 2009; June 17 2025 motor problem paused ops; Nov 17 2026 NASA ended science ops after 6.5 years beyond its 18-month prime mission; Dec 15 2026 stowed for deorbit with Cygnus XL. Sources: NASA articles Apr 17 2024, Jan 8 2025, ISS blog Jan 16 2025, NICER status updates Nov 17 2026, ISS blog Dec 16 2026; SVS 12530/14603/14610/14678/14679/14680.",
+  "id": "nx-nicer-light-leak-patch",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 12530): Rich Melnick",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/nicer-mission-b-roll-footage/"
+   },
+   {
+    "credit": "NASA (SVS 14678) NBL training",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/astronauts-practice-nicer-repair/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 14610/14603/14679/14680): Sophia Roberts, Scott Wiessinger",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/machining-nicers-patches-2/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/missions/station/nicer-status-updates/",
+   "https://science.nasa.gov/missions/station/iss-research/nicer/astronauts-to-patch-up-nasas-nicer-telescope/",
+   "https://science.nasa.gov/missions/station/astronaut-set-to-patch-nasas-x-ray-telescope-aboard-space-station/",
+   "https://www.nasa.gov/blogs/spacestation/2025/01/16/spacewalkers-wrap-up-x-ray-telescope-repair-job-and-more/",
+   "https://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/",
+   "https://science.nasa.gov/svs/astronauts-practice-nicer-repair/"
+  ],
+  "source": "Daily pipeline 2026-12-29; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's X-Ray Telescope Sprang a Leak. Astronauts Patched It in Space."
+ },
+ "updated_at": "2026-12-29T02:54:21Z",
+ "versions": []
+}

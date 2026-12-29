@@ -1,0 +1,194 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-29T03:11:32Z"
+  },
+  "rendered": {
+   "at": "2026-12-29T03:11:32Z"
+  },
+  "scripted": {
+   "at": "2026-12-29T02:54:07Z"
+  },
+  "voiced": {
+   "at": "2026-12-29T02:54:20Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "d340b8517ea0cf79942ced85cf7903e868aa019c398f3545b89339e61f5cbb4b"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-2c55ee9e",
+   "code": "2C55EE9E",
+   "expires_at": "2026-12-30T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9SAaZ393a8bSVpGNH7goSZ",
+   "release": "oa-20261229-01",
+   "shown_at": "2026-12-29T03:13:03Z",
+   "slot": "2026-12-30T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "97b808a526c4759a611f45afdc95931b86a7ee2e36681b3b603dbaf46deeea9b",
+   "video_id": "NVGMrpDX5qM"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-29T02:53:47Z",
+ "endscreen": {
+  "title": "NASA Drove 466 Miles Around the South Pole to Check a Laser in Space",
+  "video_id": "jDgjmRzEhBM",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-29T02:53:47Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-29"
+  },
+  {
+   "at": "2026-12-29T02:54:07Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-29T02:54:20Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-29T03:11:32Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-29T03:11:32Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-29T03:11:32Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "97b808a526c4"
+  },
+  {
+   "at": "2026-12-29T03:11:33Z",
+   "branch": "pipeline-media/oa-20261229-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-29T03:12:59Z",
+   "event": "preview_ready",
+   "video_id": "NVGMrpDX5qM"
+  },
+  {
+   "at": "2026-12-29T03:12:59Z",
+   "event": "endscreen_pick",
+   "video_id": "jDgjmRzEhBM"
+  },
+  {
+   "at": "2026-12-29T03:13:03Z",
+   "card_id": "card-2c55ee9e",
+   "event": "card",
+   "slot": "2026-12-30T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261229-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-29T03:12:59Z",
+  "privacy": "private",
+  "url": "https://youtu.be/NVGMrpDX5qM",
+  "version": 1,
+  "version_hash": "97b808a526c4759a611f45afdc95931b86a7ee2e36681b3b603dbaf46deeea9b",
+  "video_id": "NVGMrpDX5qM"
+ },
+ "production_day": "2026-12-29",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Webb's trip from Northrop Grumman Redondo Beach to Kourou (2021): STTARS container 110 ft long, 18 ft high, 15 ft wide, ~168,000 lb; route surveyed with satellite imagery, potholes filled, traffic lights lifted; road speed 5-10 mph to Naval Weapons Station Seal Beach; air route rejected (Cayenne airport 40 mi from launch site, 7 bridges too heavy); MN Colibri built for rocket parts, ~15 knots (17 mph); left Sep 26 2021, ~5,800 mi via Panama Canal, arrived Port de Pariacabo on Kourou River Oct 12 (16 days); launched Dec 25 2021 (launch footage not used). Sources: NASA Oct 12 2021 article, SVS 13955/13956/13962/13963.",
+  "id": "oa-webb-sttars-sea-voyage",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 13962): Michael McClare, Sophia Roberts",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/the-webb-telescope-traveling-through-los-angeles-to-navy-yard-b-roll/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 13963): Michael McClare, Sophia Roberts, Michael P. Menzel",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/the-mn-colibri-leaving-the-navy-port-for-the-launch-site-b-roll/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 13956): Michael McClare",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/webb-journey-to-space-2-loading-and-departure/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 13955) ground shots only; Northrop Grumman drone shots not used",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/webb-journey-to-space-1-packing-and-transport/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/universe/how-to-ship-the-worlds-largest-space-telescope-5800-miles-across-the-ocean/",
+   "https://science.nasa.gov/svs/webb-journey-to-space-1-packing-and-transport/",
+   "https://science.nasa.gov/svs/webb-journey-to-space-2-loading-and-departure/",
+   "https://science.nasa.gov/svs/the-webb-telescope-traveling-through-los-angeles-to-navy-yard-b-roll/",
+   "https://science.nasa.gov/svs/the-mn-colibri-leaving-the-navy-port-for-the-launch-site-b-roll/",
+   "https://science.nasa.gov/blogs/webb/2021/12/24/favorable-weather-expected-for-dec-25-launch/"
+  ],
+  "source": "Daily pipeline 2026-12-29; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Had to Lift Traffic Lights to Move Its Biggest Telescope"
+ },
+ "updated_at": "2026-12-29T03:13:19Z",
+ "versions": [
+  {
+   "captions_sha256": "51d1cc4eee8e8733033069799ef9dc1a8f70f5b4887dc77040e13c072097de61",
+   "created_at": "2026-12-29T03:11:32Z",
+   "description": "To move the James Webb Space Telescope through Los Angeles, NASA had to lift traffic lights. Here's how the Webb telescope got from California to its launch site in French Guiana.\n\nIn 2021 the finished telescope was packed at Northrop Grumman in Redondo Beach, California, into STTARS (Space Telescope Transporter for Air, Road and Sea), a container about 110 feet (33.5 m) long, 18 feet high and 15 feet wide that weighs about 168,000 pounds (76,000 kg). Before the night drive to Naval Weapons Station Seal Beach, the team surveyed the route with satellite imagery, filled potholes and lifted traffic lights; the convoy moved at only 5-10 mph (8-16 km/h). Flying was ruled out because the 40-mile (65 km) road from Cayenne Airport to the launch site crosses seven bridges STTARS was too heavy for. The cargo ship MN Colibri, built to carry rocket parts, left California on Sept. 26, 2021, sailed about 5,800 miles (9,300 km) through the Panama Canal at around 15 knots, and reached Port de Pariacabo on the Kourou River on Oct. 12. Webb launched on Dec. 25, 2021 (NASA, Oct 12 2021; NASA Webb blog, Dec 24 2021).\n\nIn this episode:\n0:00 They lifted the traffic lights\n0:14 A 110-foot suitcase\n0:35 Why not fly?\n0:50 5,800 miles by sea\n1:04 Kourou\n\nSources:\nhttps://www.nasa.gov/universe/how-to-ship-the-worlds-largest-space-telescope-5800-miles-across-the-ocean/\nhttps://science.nasa.gov/svs/webb-journey-to-space-1-packing-and-transport/\nhttps://science.nasa.gov/svs/webb-journey-to-space-2-loading-and-departure/\nhttps://science.nasa.gov/svs/the-webb-telescope-traveling-through-los-angeles-to-navy-yard-b-roll/\nhttps://science.nasa.gov/svs/the-mn-colibri-leaving-the-navy-port-for-the-launch-site-b-roll/\nhttps://science.nasa.gov/blogs/webb/2021/12/24/favorable-weather-expected-for-dec-25-launch/\n\nFootage: NASA Goddard Webb transport footage (SVS 13955 ground shots, 13956, 13962, 13963), public domain; drone shots credited to Northrop Grumman and the launch are not used. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#NASA #JamesWebb #WebbTelescope",
+   "duration_s": 88.2,
+   "files": {
+    "captions": "/home/user/work/oa_webb/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_webb/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_webb/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "james webb space telescope",
+    "webb telescope",
+    "jwst",
+    "sttars",
+    "mn colibri",
+    "panama canal",
+    "french guiana",
+    "kourou",
+    "los angeles",
+    "space telescope transport",
+    "oversize load",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "53cabff37a29e5c2563f44891fac6a88c324735f4aae24960990f654f6153696",
+   "title": "NASA Had to Lift Traffic Lights to Move Its Biggest Telescope",
+   "version_hash": "97b808a526c4759a611f45afdc95931b86a7ee2e36681b3b603dbaf46deeea9b",
+   "video_sha256": "ff0da8c6e355aa7b736373cd2cbdc0e1a242e3058a0d771e5599c41916e2a5f8"
+  }
+ ]
+}
