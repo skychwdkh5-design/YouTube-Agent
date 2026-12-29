@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "79d5eccdc5da46388e86207a5cf2b475",
+  "approved_at": "2026-12-29T03:36:48Z",
+  "card_code": "8EFF16BA",
+  "card_id": "card-8eff16ba",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1tJfLb7mL5jiWF8rjjh1So",
+  "publish_at": "2026-12-30T01:00:00Z",
+  "release": "nx-20261229-02",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "e83d1e2bcca0b9d7ecf629cf3025e7087cee617dfc845bf24f7d9198686345c1",
+  "video_id": "HBIGogeuKnc",
+  "video_sha256": "d71e713dd582680a81be9d79c0945f2706c42b0e585a09b54c645b8ee7b7f729"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-29T03:33:24Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-8eff16ba",
    "code": "8EFF16BA",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-29T03:36:48Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1tJfLb7mL5jiWF8rjjh1So",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-30T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1tJfLb7mL5jiWF8rjjh1So",
    "release": "nx-20261229-02",
    "shown_at": "2026-12-29T03:35:58Z",
    "slot": "2026-12-30T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "e83d1e2bcca0b9d7ecf629cf3025e7087cee617dfc845bf24f7d9198686345c1",
    "video_id": "HBIGogeuKnc"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-30T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "79d5eccdc5da46388e86207a5cf2b475",
+   "at": "2026-12-29T03:36:48Z",
+   "card_id": "card-8eff16ba",
+   "event": "approved"
+  },
+  {
+   "approval_id": "79d5eccdc5da46388e86207a5cf2b475",
+   "at": "2026-12-29T03:36:49Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-29T03:38:54Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-30T01:00:00Z",
+   "video_id": "HBIGogeuKnc"
   }
  ],
  "id": "nx-20261229-02",
@@ -112,9 +156,15 @@
   "video_id": "HBIGogeuKnc"
  },
  "production_day": "2026-12-29",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-30T01:00:00Z",
+  "url": "https://youtu.be/HBIGogeuKnc",
+  "verified_at": "2026-12-29T03:38:54Z",
+  "video_id": "HBIGogeuKnc"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "OSIRIS-REx sample return capsule, Sep 24 2023, Utah Test and Training Range: drogue meant to deploy ~100,000 ft, main ~10,000 ft; signal cut drogue free while packed, drogue came out at 9,000 ft and was released; cause: inconsistent 'main' wiring label definitions (NASA Dec 5 2023); main chute worked, landed >1 min early; helicopter 100-ft cable to hangar clean room, six people inside (NASA Sep 24 2023); 2 of 35 TAGSAM fasteners stuck, new tools freed them Jan 10 2024 (NASA Jan 11 2024); 121.6 g, over twice the 60 g requirement (NASA Feb 15 2024). Asteroid itself not a repeat on NX; OA has Bennu topics.",
@@ -138,7 +188,7 @@
   "status": "candidate",
   "title": "One Word Mixed Up the Parachutes on NASA's Asteroid Capsule"
  },
- "updated_at": "2026-12-29T03:36:14Z",
+ "updated_at": "2026-12-29T03:38:54Z",
  "versions": [
   {
    "captions_sha256": "eafd1b05cf56d3e3fa79dd3efedb7fc1b268da621747a92d49fa03a5d1106792",
