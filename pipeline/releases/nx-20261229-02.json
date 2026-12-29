@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-29T03:33:24Z"
+  },
+  "rendered": {
+   "at": "2026-12-29T03:33:23Z"
+  },
   "scripted": {
    "at": "2026-12-29T03:23:45Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-8eff16ba",
+   "code": "8EFF16BA",
+   "expires_at": "2026-12-30T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd1tJfLb7mL5jiWF8rjjh1So",
+   "release": "nx-20261229-02",
+   "shown_at": "2026-12-29T03:35:58Z",
+   "slot": "2026-12-30T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "e83d1e2bcca0b9d7ecf629cf3025e7087cee617dfc845bf24f7d9198686345c1",
+   "video_id": "HBIGogeuKnc"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-29T03:23:45Z",
+ "endscreen": {
+  "title": "NASA Built a Robot to Refuel an Old Satellite. Then It Cancelled It.",
+  "video_id": "3b9sD1ZJUOU",
+  "why": "newest public video"
+ },
  "events": [
   {
    "at": "2026-12-29T03:23:45Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-29T03:23:50Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-29T03:33:23Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-29T03:33:24Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-29T03:33:24Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "e83d1e2bcca0"
+  },
+  {
+   "at": "2026-12-29T03:33:24Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261229-02.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-29T03:35:53Z",
+   "event": "preview_ready",
+   "video_id": "HBIGogeuKnc"
+  },
+  {
+   "at": "2026-12-29T03:35:58Z",
+   "event": "endscreen_pick",
+   "video_id": "3b9sD1ZJUOU"
+  },
+  {
+   "at": "2026-12-29T03:35:58Z",
+   "card_id": "card-8eff16ba",
+   "event": "card",
+   "slot": "2026-12-30T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261229-02",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-29T03:35:53Z",
+  "privacy": "private",
+  "url": "https://youtu.be/HBIGogeuKnc",
+  "version": 1,
+  "version_hash": "e83d1e2bcca0b9d7ecf629cf3025e7087cee617dfc845bf24f7d9198686345c1",
+  "video_id": "HBIGogeuKnc"
+ },
  "production_day": "2026-12-29",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "OSIRIS-REx sample return capsule, Sep 24 2023, Utah Test and Training Range: drogue meant to deploy ~100,000 ft, main ~10,000 ft; signal cut drogue free while packed, drogue came out at 9,000 ft and was released; cause: inconsistent 'main' wiring label definitions (NASA Dec 5 2023); main chute worked, landed >1 min early; helicopter 100-ft cable to hangar clean room, six people inside (NASA Sep 24 2023); 2 of 35 TAGSAM fasteners stuck, new tools freed them Jan 10 2024 (NASA Jan 11 2024); 121.6 g, over twice the 60 g requirement (NASA Feb 15 2024). Asteroid itself not a repeat on NX; OA has Bennu topics.",
@@ -62,6 +138,36 @@
   "status": "candidate",
   "title": "One Word Mixed Up the Parachutes on NASA's Asteroid Capsule"
  },
- "updated_at": "2026-12-29T03:26:55Z",
- "versions": []
+ "updated_at": "2026-12-29T03:36:14Z",
+ "versions": [
+  {
+   "captions_sha256": "eafd1b05cf56d3e3fa79dd3efedb7fc1b268da621747a92d49fa03a5d1106792",
+   "created_at": "2026-12-29T03:33:24Z",
+   "description": "NASA's OSIRIS-REx asteroid sample capsule landed in Utah, but one confusing word in the design plans mixed up its parachutes. Here's what went wrong with the NASA asteroid capsule, and what happened to the Bennu sample next.\n\nThe OSIRIS-REx sample return capsule landed on Sept. 24, 2023, at the Department of Defense's Utah Test and Training Range, carrying rocks and dust from asteroid Bennu. A small drogue parachute was supposed to deploy at about 100,000 feet and the main parachute at about 10,000 feet. Instead, at 100,000 feet the signal cut the drogue free while it was still packed; it came out at 9,000 feet and was released immediately. NASA found that the word \"main\" was used inconsistently in the design plans: on the signal side it meant the main parachute, on the receiver side the pyrotechnic that releases the drogue, and engineers connected the two. The main parachute stabilized and slowed the capsule, which landed safely more than a minute early. A helicopter carried it on a 100-foot cable to a hangar clean room where six people disassembled it. At NASA Johnson in Houston, two of 35 fasteners on the sampler head could not be removed with approved tools; new tools freed them on Jan. 10, 2024. The final sample mass was 121.6 grams, more than twice the 60-gram requirement (NASA, Sep 24 2023; Dec 5 2023; Jan 11 2024; Feb 15 2024).\n\nIn this episode:\n0:00 A capsule from an asteroid\n0:17 The parachute plan\n0:32 Two meanings of main\n0:45 Into the clean room\n0:56 Stuck fasteners\n\nSources:\nhttps://science.nasa.gov/blogs/osiris-rex/2023/12/05/nasa-finds-likely-cause-of-osiris-rex-parachute-deployment-sequence/\nhttps://science.nasa.gov/blogs/osiris-rex/2023/09/24/nasas-osiris-rex-capsule-secured-in-utah-clean-room/\nhttps://science.nasa.gov/blogs/osiris-rex/2024/01/11/nasas-osiris-rex-team-clears-hurdle-to-access-remaining-bennu-sample/\nhttps://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/\nhttps://science.nasa.gov/svs/osiris-rex-sample-return-broadcast-and-landing-highlights/\n\nFootage: NASA OSIRIS-REx sample return broadcast b-roll, Sept. 24, 2023 (SVS 14415), public domain. Graphics: NEXORA. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #OSIRISREx #Bennu",
+   "duration_s": 86.0,
+   "files": {
+    "captions": "/home/user/work/nx_orex/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_orex/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_orex/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "osiris-rex",
+    "bennu",
+    "asteroid sample",
+    "asteroid capsule",
+    "parachute",
+    "sample return",
+    "utah",
+    "engineering mistake",
+    "nasa johnson",
+    "nexora"
+   ],
+   "thumbnail_sha256": "1d99d38755e3e4f2a6ba8124c69785b0c5c48763a1e64356cc1d9b00e08400bf",
+   "title": "One Word Mixed Up the Parachutes on NASA's Asteroid Capsule",
+   "version_hash": "e83d1e2bcca0b9d7ecf629cf3025e7087cee617dfc845bf24f7d9198686345c1",
+   "video_sha256": "d71e713dd582680a81be9d79c0945f2706c42b0e585a09b54c645b8ee7b7f729"
+  }
+ ]
 }
