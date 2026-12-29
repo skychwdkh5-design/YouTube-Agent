@@ -1,0 +1,21 @@
+{
+ "key_id": "1ce8e79c935e2d43",
+ "rid": "3719a593878f",
+ "status": "sent",
+ "created_at": 1798515389,
+ "expires_at": 1799120189,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "ОК или «На правку» на карточке NEXORA 8EFF16BA (OSIRIS-REx parachutes) в чате Claude",
+  "why_blocked": "Слот 30.12 08:00 нельзя занять без одобрения владельца",
+  "on_approve": "Видео HBIGogeuKnc ставится private + publishAt 2026-12-30 08:00",
+  "on_reject": "Ничего не публикуется, ждём правки",
+  "dedup_key": "card/8EFF16BA",
+  "button_safe": false,
+  "link": "https://claude.ai/code/session_01L5UnMmJG7MLZSKiDMLhWAa"
+ },
+ "sent_at": 1798515389,
+ "message_id": 110
+}
