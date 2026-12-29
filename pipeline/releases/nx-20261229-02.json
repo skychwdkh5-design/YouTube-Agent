@@ -1,0 +1,67 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-29T03:23:45Z"
+  },
+  "voiced": {
+   "at": "2026-12-29T03:23:50Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "862eb4361afcfc88cc9229313c5c6cac4a871bfb2b03f1b253941aabaccd9846"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-29T03:23:45Z",
+ "events": [
+  {
+   "at": "2026-12-29T03:23:45Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-29"
+  },
+  {
+   "at": "2026-12-29T03:23:45Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-29T03:23:50Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261229-02",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-29",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "OSIRIS-REx sample return capsule, Sep 24 2023, Utah Test and Training Range: drogue meant to deploy ~100,000 ft, main ~10,000 ft; signal cut drogue free while packed, drogue came out at 9,000 ft and was released; cause: inconsistent 'main' wiring label definitions (NASA Dec 5 2023); main chute worked, landed >1 min early; helicopter 100-ft cable to hangar clean room, six people inside (NASA Sep 24 2023); 2 of 35 TAGSAM fasteners stuck, new tools freed them Jan 10 2024 (NASA Jan 11 2024); 121.6 g, over twice the 60 g requirement (NASA Feb 15 2024). Asteroid itself not a repeat on NX; OA has Bennu topics.",
+  "id": "nx-osirisrex-parachute-main-word",
+  "media": [
+   {
+    "credit": "NASA (SVS 14415) sample return broadcast b-roll, Sep 24 2023",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/osiris-rex-sample-return-broadcast-and-landing-highlights/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/blogs/osiris-rex/2023/12/05/nasa-finds-likely-cause-of-osiris-rex-parachute-deployment-sequence/",
+   "https://science.nasa.gov/blogs/osiris-rex/2023/09/24/nasas-osiris-rex-capsule-secured-in-utah-clean-room/",
+   "https://science.nasa.gov/blogs/osiris-rex/2024/01/11/nasas-osiris-rex-team-clears-hurdle-to-access-remaining-bennu-sample/",
+   "https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass/",
+   "https://science.nasa.gov/svs/osiris-rex-sample-return-broadcast-and-landing-highlights/"
+  ],
+  "source": "Daily pipeline 2026-12-29 (replacement for dropped NICER repeat); SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "One Word Mixed Up the Parachutes on NASA's Asteroid Capsule"
+ },
+ "updated_at": "2026-12-29T03:26:55Z",
+ "versions": []
+}

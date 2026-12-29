@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-29T03:16:27Z"
+  },
+  "rendered": {
+   "at": "2026-12-29T03:16:27Z"
+  },
   "scripted": {
    "at": "2026-12-29T02:54:12Z"
   },
@@ -14,6 +20,11 @@
  "cards": [],
  "channel": "nx",
  "created_at": "2026-12-29T02:54:00Z",
+ "endscreen": {
+  "title": "Astronauts Patched a Leaking Space Telescope. NASA Shut It Down Anyway.",
+  "video_id": "_ioat16Z6WA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-29T02:54:00Z",
@@ -30,15 +41,62 @@
    "at": "2026-12-29T02:54:21Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-29T03:16:27Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-29T03:16:27Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-29T03:16:27Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "e8144305914b"
+  },
+  {
+   "at": "2026-12-29T03:16:28Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261229-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-29T03:19:28Z",
+   "event": "preview_ready",
+   "video_id": "8yubIwqh9RY"
+  },
+  {
+   "at": "2026-12-29T03:19:33Z",
+   "event": "endscreen_pick",
+   "video_id": "_ioat16Z6WA"
   }
  ],
  "id": "nx-20261229-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "notes": [
+  "2026-12-29: dropped before card - NICER patch story is a repeat of NX _ioat16Z6WA; private preview 8yubIwqh9RY kept (delete only with owner's yes)"
+ ],
+ "preview": {
+  "at": "2026-12-29T03:19:28Z",
+  "privacy": "private",
+  "url": "https://youtu.be/8yubIwqh9RY",
+  "version": 1,
+  "version_hash": "e8144305914bc3df6fa15cb8ffdfe9764fa13959db640aa445a090296495cbaa",
+  "video_id": "8yubIwqh9RY"
+ },
  "production_day": "2026-12-29",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "dropped",
  "test": false,
  "topic": {
   "angle": "NICER on ISS: built/tested at Goddard, installed 2017, washing-machine size, 56 X-ray concentrators with nested mirrors; May 2023 light leak via damaged thermal shields saturating detectors in daytime; not designed for servicing; five wedge-shaped patches slide into sunshades, installed with T-handle tool; caddy prepared spring 2024; Hague and Pettit rehearsed in NBL (6.2 million gallons) May 16 2024; Jan 16 2025 spacewalk Hague + Williams installed patches; first NASA observatory repaired on-orbit since Hubble 2009; June 17 2025 motor problem paused ops; Nov 17 2026 NASA ended science ops after 6.5 years beyond its 18-month prime mission; Dec 15 2026 stowed for deorbit with Cygnus XL. Sources: NASA articles Apr 17 2024, Jan 8 2025, ISS blog Jan 16 2025, NICER status updates Nov 17 2026, ISS blog Dec 16 2026; SVS 12530/14603/14610/14678/14679/14680.",
@@ -75,6 +133,39 @@
   "status": "candidate",
   "title": "NASA's X-Ray Telescope Sprang a Leak. Astronauts Patched It in Space."
  },
- "updated_at": "2026-12-29T02:54:21Z",
- "versions": []
+ "updated_at": "2026-12-29T03:26:55Z",
+ "versions": [
+  {
+   "captions_sha256": "7f865e434135c7a664382654a7fd1fdaf7c4e5946e524f2bc927346abd14d4e6",
+   "created_at": "2026-12-29T03:16:27Z",
+   "description": "NASA's NICER X-ray telescope on the space station sprang a light leak, so astronauts trained underwater and patched it during a spacewalk. Here's the story of the NASA telescope repair, and why NICER has now ended science operations.\n\nNICER (Neutron star Interior Composition Explorer) was built and tested at NASA's Goddard Space Flight Center and installed on the International Space Station in 2017. About the size of a washing machine, it has 56 X-ray concentrators, each with nested mirrors that skip X-rays into a detector. In May 2023 it developed a \"light leak\": small damaged areas in its thin thermal shields let sunlight reach the detectors during the station's daytime. NICER was not designed for servicing, so the team designed five wedge-shaped patches that slide into the sunshades and lock in place with a T-handle tool astronauts already use. Nick Hague and Don Pettit rehearsed the repair on May 16, 2024, in NASA's Neutral Buoyancy Laboratory, a 6.2-million-gallon pool at Johnson Space Center. On Jan. 16, 2025, Hague installed the patches on a spacewalk with Suni Williams, the first repair of a NASA observatory in orbit since Hubble in 2009. In June 2025 a motor problem stopped NICER's tracking, and in November 2026 NASA ended its science operations after six and a half years beyond its prime mission (NASA, Apr 17 2024; Jan 8 2025; Jan 16 2025; Nov 17 2026).\n\nIn this episode:\n0:00 A leak in space\n0:16 56 X-ray mirrors\n0:32 Five patches\n0:47 Practice underwater\n1:04 The end of NICER\n\nSources:\nhttps://www.nasa.gov/missions/station/nicer-status-updates/\nhttps://science.nasa.gov/missions/station/iss-research/nicer/astronauts-to-patch-up-nasas-nicer-telescope/\nhttps://science.nasa.gov/missions/station/astronaut-set-to-patch-nasas-x-ray-telescope-aboard-space-station/\nhttps://www.nasa.gov/blogs/spacestation/2025/01/16/spacewalkers-wrap-up-x-ray-telescope-repair-job-and-more/\nhttps://www.nasa.gov/blogs/spacestation/2026/12/16/x-ray-telescope-ends-operations-crew-works-science-and-spacesuits/\nhttps://science.nasa.gov/svs/astronauts-practice-nicer-repair/\n\nFootage: NASA NICER b-roll (SVS 12530), NBL repair training (SVS 14678), patch kit, machining, caddy preparation and team meeting footage (SVS 14603, 14610, 14679, 14680), public domain. Graphics: NEXORA. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #NICER #SpaceStation",
+   "duration_s": 95.7,
+   "files": {
+    "captions": "/home/user/work/nx_nicer/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_nicer/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_nicer/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "nicer",
+    "nicer telescope",
+    "x-ray telescope",
+    "space station",
+    "iss",
+    "spacewalk",
+    "nick hague",
+    "suni williams",
+    "don pettit",
+    "neutral buoyancy laboratory",
+    "nasa goddard",
+    "neutron star",
+    "nexora"
+   ],
+   "thumbnail_sha256": "d41b8ea6bdbe5262edddb7628b58e4779156364a7da0b46d901bd63c04685283",
+   "title": "NASA's X-Ray Telescope Sprang a Leak. Astronauts Patched It in Space.",
+   "version_hash": "e8144305914bc3df6fa15cb8ffdfe9764fa13959db640aa445a090296495cbaa",
+   "video_sha256": "9b2d01c54e163df7fec406aa1867d8780f45af020df21b5242f838f7310a9932"
+  }
+ ]
 }

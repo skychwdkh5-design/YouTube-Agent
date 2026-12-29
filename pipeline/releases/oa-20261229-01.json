@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "3796e25c2c25455284293c979dbdfa0c",
+  "approved_at": "2026-12-29T03:26:55Z",
+  "card_code": "2C55EE9E",
+  "card_id": "card-2c55ee9e",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9SAaZ393a8bSVpGNH7goSZ",
+  "publish_at": "2026-12-30T01:00:00Z",
+  "release": "oa-20261229-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "97b808a526c4759a611f45afdc95931b86a7ee2e36681b3b603dbaf46deeea9b",
+  "video_id": "NVGMrpDX5qM",
+  "video_sha256": "ff0da8c6e355aa7b736373cd2cbdc0e1a242e3058a0d771e5599c41916e2a5f8"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-29T03:11:32Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-2c55ee9e",
    "code": "2C55EE9E",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-29T03:26:55Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9SAaZ393a8bSVpGNH7goSZ",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-30T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd9SAaZ393a8bSVpGNH7goSZ",
    "release": "oa-20261229-01",
    "shown_at": "2026-12-29T03:13:03Z",
    "slot": "2026-12-30T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "97b808a526c4759a611f45afdc95931b86a7ee2e36681b3b603dbaf46deeea9b",
    "video_id": "NVGMrpDX5qM"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-30T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "3796e25c2c25455284293c979dbdfa0c",
+   "at": "2026-12-29T03:26:55Z",
+   "card_id": "card-2c55ee9e",
+   "event": "approved"
+  },
+  {
+   "approval_id": "3796e25c2c25455284293c979dbdfa0c",
+   "at": "2026-12-29T03:26:56Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261229-01"
+  },
+  {
+   "at": "2026-12-29T03:28:17Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-30T01:00:00Z",
+   "video_id": "NVGMrpDX5qM"
   }
  ],
  "id": "oa-20261229-01",
@@ -112,9 +156,15 @@
   "video_id": "NVGMrpDX5qM"
  },
  "production_day": "2026-12-29",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-30T01:00:00Z",
+  "url": "https://youtu.be/NVGMrpDX5qM",
+  "verified_at": "2026-12-29T03:28:17Z",
+  "video_id": "NVGMrpDX5qM"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Webb's trip from Northrop Grumman Redondo Beach to Kourou (2021): STTARS container 110 ft long, 18 ft high, 15 ft wide, ~168,000 lb; route surveyed with satellite imagery, potholes filled, traffic lights lifted; road speed 5-10 mph to Naval Weapons Station Seal Beach; air route rejected (Cayenne airport 40 mi from launch site, 7 bridges too heavy); MN Colibri built for rocket parts, ~15 knots (17 mph); left Sep 26 2021, ~5,800 mi via Panama Canal, arrived Port de Pariacabo on Kourou River Oct 12 (16 days); launched Dec 25 2021 (launch footage not used). Sources: NASA Oct 12 2021 article, SVS 13955/13956/13962/13963.",
@@ -157,7 +207,7 @@
   "status": "candidate",
   "title": "NASA Had to Lift Traffic Lights to Move Its Biggest Telescope"
  },
- "updated_at": "2026-12-29T03:13:19Z",
+ "updated_at": "2026-12-29T03:28:17Z",
  "versions": [
   {
    "captions_sha256": "51d1cc4eee8e8733033069799ef9dc1a8f70f5b4887dc77040e13c072097de61",
