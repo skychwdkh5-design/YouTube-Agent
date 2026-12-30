@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-30T03:14:19Z"
+  },
+  "rendered": {
+   "at": "2026-12-30T03:14:19Z"
+  },
   "scripted": {
    "at": "2026-12-30T02:48:49Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-aec6b0b2",
+   "code": "AEC6B0B2",
+   "expires_at": "2026-12-31T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdUiLvUG5tpgwK6TGmEzNkK1",
+   "release": "nx-20261230-01",
+   "shown_at": "2026-12-30T03:17:58Z",
+   "slot": "2026-12-31T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "a17ceafe82620b43573b8feceab31d5b71babca2470bfc347b033ef97512587d",
+   "video_id": "3zffq0MiMy4"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-30T02:48:33Z",
+ "endscreen": {
+  "title": "NASA Used a Mars Rover to Watch the Sun for Artemis Astronauts",
+  "video_id": "vZeBzrsX5tk",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-30T02:48:33Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-30T02:48:53Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-30T03:14:19Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-30T03:14:19Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-30T03:14:19Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "a17ceafe8262"
+  },
+  {
+   "at": "2026-12-30T03:14:19Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261230-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-30T03:17:52Z",
+   "event": "preview_ready",
+   "video_id": "3zffq0MiMy4"
+  },
+  {
+   "at": "2026-12-30T03:17:58Z",
+   "event": "endscreen_pick",
+   "video_id": "vZeBzrsX5tk"
+  },
+  {
+   "at": "2026-12-30T03:17:58Z",
+   "card_id": "card-aec6b0b2",
+   "event": "card",
+   "slot": "2026-12-31T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261230-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-30T03:17:52Z",
+  "privacy": "private",
+  "url": "https://youtu.be/3zffq0MiMy4",
+  "version": 1,
+  "version_hash": "a17ceafe82620b43573b8feceab31d5b71babca2470bfc347b033ef97512587d",
+  "video_id": "3zffq0MiMy4"
+ },
  "production_day": "2026-12-30",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "SAM (Sample Analysis at Mars), built and tested at NASA Goddard, ~size of a microwave oven, 3 instruments (TLS, QMS, GC); microvalves so tight not even helium passes; Cumberland mudstone drilled May 19 2013 at Yellowknife Bay (ancient lake, Gale Crater), analyzed many times; amino-acid experiment heated twice, none found, but decane/undecane/dodecane (10/11/12 C) = largest organics on Mars (PNAS, NASA Mar 24 2025); lab test undecanoic acid in Mars-like clay -> decane; fatty acids can be made with or without life; need samples on Earth.",
@@ -61,6 +137,38 @@
   "status": "candidate",
   "title": "NASA's Mars Lab Was Looking for One Thing. It Found Something Bigger."
  },
- "updated_at": "2026-12-30T02:48:53Z",
- "versions": []
+ "updated_at": "2026-12-30T03:18:13Z",
+ "versions": [
+  {
+   "captions_sha256": "19b33c332bb4604bd29b0b9f2e1d550396baca8e029b48ef49c8ee790793aaf4",
+   "created_at": "2026-12-30T03:14:19Z",
+   "description": "Mars organic molecules: NASA's Curiosity rover found the largest yet, while its chemistry lab was looking for something else. Here's how the Curiosity rover's SAM lab found them, and what they might mean.\n\nSAM, the Sample Analysis at Mars instrument suite, was built and tested at NASA's Goddard Space Flight Center and is about the size of a microwave oven. It heats rock powder in an oven and measures the gases with three instruments: a gas chromatograph, a mass spectrometer and a laser spectrometer. In May 2013 Curiosity drilled a mudstone called Cumberland at Yellowknife Bay in Gale Crater, the site of an ancient lake. SAM has analyzed that sample many times. In an experiment looking for amino acids, the team heated the sample twice and found none, but detected decane, undecane and dodecane, chains of 10, 11 and 12 carbon atoms. NASA announced them in March 2025 as the largest organic molecules found on Mars to date. A lab test with undecanoic acid in Mars-like clay released decane, so the molecules are likely fragments of fatty acids. Fatty acids can be made by life or by non-biological processes; NASA says settling the question needs Mars samples in labs on Earth (NASA, Mar 24 2025; NASA Photojournal PIA16100).\n\nIn this episode:\n0:00 A lab on Mars\n0:14 How SAM works\n0:24 The Cumberland sample\n0:35 Looking for amino acids\n0:48 The largest yet\n1:04 Life or rock?\n\nSources:\nhttps://science.nasa.gov/missions/mars-science-laboratory/nasas-curiosity-rover-detects-largest-organic-molecules-found-on-mars/\nhttps://science.nasa.gov/photojournal/sample-analysis-at-mars-instrument-side-panels-off/\nhttps://science.nasa.gov/svs/sample-analysis-at-mars-sam/\n\nFootage: NASA Goddard SAM b-roll (SVS 10206), archive footage from before launch, public domain. Graphics: NEXORA. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #Mars #Curiosity",
+   "duration_s": 93.0,
+   "files": {
+    "captions": "/home/user/work/nx_sam/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_sam/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_sam/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "mars",
+    "curiosity rover",
+    "mars organic molecules",
+    "sample analysis at mars",
+    "sam instrument",
+    "nasa goddard",
+    "gale crater",
+    "decane",
+    "fatty acids",
+    "life on mars",
+    "mars sample return",
+    "nexora"
+   ],
+   "thumbnail_sha256": "d6c27e229150ded6366cfd8d320a2561353e840a9af99c4c3cba5945b2821cfe",
+   "title": "NASA's Mars Lab Looked for One Thing. It Found Something Else.",
+   "version_hash": "a17ceafe82620b43573b8feceab31d5b71babca2470bfc347b033ef97512587d",
+   "video_sha256": "b8a9d5cc30f3ec3df8882bd51ba002a7a58ed02e9ab9b997560a197dfb5e86ce"
+  }
+ ]
 }
