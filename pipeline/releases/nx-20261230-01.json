@@ -1,0 +1,66 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-30T02:48:49Z"
+  },
+  "voiced": {
+   "at": "2026-12-30T02:48:53Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "d3da81648ddf8767735396ba1808e832c8b19b8fc453e6bc4cb3b3c26999553f"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-30T02:48:33Z",
+ "events": [
+  {
+   "at": "2026-12-30T02:48:33Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-30"
+  },
+  {
+   "at": "2026-12-30T02:48:49Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-30T02:48:53Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261230-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-30",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "SAM (Sample Analysis at Mars), built and tested at NASA Goddard, ~size of a microwave oven, 3 instruments (TLS, QMS, GC); microvalves so tight not even helium passes; Cumberland mudstone drilled May 19 2013 at Yellowknife Bay (ancient lake, Gale Crater), analyzed many times; amino-acid experiment heated twice, none found, but decane/undecane/dodecane (10/11/12 C) = largest organics on Mars (PNAS, NASA Mar 24 2025); lab test undecanoic acid in Mars-like clay -> decane; fatty acids can be made with or without life; need samples on Earth.",
+  "id": "nx-sam-largest-organics-2025",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 10206): Rob Andreoli, Chris Smith, Dan Gallagher",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/sample-analysis-at-mars-sam/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/missions/mars-science-laboratory/nasas-curiosity-rover-detects-largest-organic-molecules-found-on-mars/",
+   "https://science.nasa.gov/svs/sample-analysis-at-mars-sam/",
+   "https://science.nasa.gov/photojournal/sample-analysis-at-mars-instrument-side-panels-off/",
+   "https://science.nasa.gov/svs/largest-organics-yet-discovered-on-mars/"
+  ],
+  "source": "Daily pipeline 2026-12-30; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's Mars Lab Was Looking for One Thing. It Found Something Bigger."
+ },
+ "updated_at": "2026-12-30T02:48:53Z",
+ "versions": []
+}

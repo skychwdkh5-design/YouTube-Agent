@@ -1,0 +1,181 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-30T03:03:54Z"
+  },
+  "rendered": {
+   "at": "2026-12-30T03:03:54Z"
+  },
+  "scripted": {
+   "at": "2026-12-30T02:48:44Z"
+  },
+  "voiced": {
+   "at": "2026-12-30T02:48:49Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "1f8176d93f889081e13bff96774880a8211fb7f928dd34f76c758e9bd0b56c22"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-e966b602",
+   "code": "E966B602",
+   "expires_at": "2026-12-31T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd4z47sxXKXpRHjzLH5pgzu5",
+   "release": "oa-20261230-01",
+   "shown_at": "2026-12-30T03:04:37Z",
+   "slot": "2026-12-31T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "91c16f35e209ca2ffbe2e99570947bb0efab8f73692b6916acadf5c3556ccd5e",
+   "video_id": "Xa133XcnNDU"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-30T02:48:33Z",
+ "endscreen": {
+  "title": "Greenland's Biggest Floating Glacier Just Lost a Piece the Size of an Island",
+  "video_id": "_C7eEdeHVgY",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-30T02:48:33Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-30"
+  },
+  {
+   "at": "2026-12-30T02:48:44Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-30T02:48:49Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-30T03:03:54Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-30T03:03:54Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-30T03:03:54Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "91c16f35e209"
+  },
+  {
+   "at": "2026-12-30T03:03:55Z",
+   "branch": "pipeline-media/oa-20261230-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-30T03:04:33Z",
+   "event": "preview_ready",
+   "video_id": "Xa133XcnNDU"
+  },
+  {
+   "at": "2026-12-30T03:04:37Z",
+   "event": "endscreen_pick",
+   "video_id": "_C7eEdeHVgY"
+  },
+  {
+   "at": "2026-12-30T03:04:37Z",
+   "card_id": "card-e966b602",
+   "event": "card",
+   "slot": "2026-12-31T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261230-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-30T03:04:33Z",
+  "privacy": "private",
+  "url": "https://youtu.be/Xa133XcnNDU",
+  "version": 1,
+  "version_hash": "91c16f35e209ca2ffbe2e99570947bb0efab8f73692b6916acadf5c3556ccd5e",
+  "video_id": "Xa133XcnNDU"
+ },
+ "production_day": "2026-12-30",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Jakobshavn Isbrae (Sermeq Kujalleq) drains ~7% of Greenland's ice sheet; accelerated after losing ice shelf early 2000s; thinned 500 ft (152 m) 2003-2016; from 2016 slowed, thickened, advanced; OMG found cold water: current cooled >1.5 C (2.7 F) in 2016, fjord coldest since mid-1980s; NAO flips every 5-20 years; thickened 20-30 m/yr 2016-2019; expected to speed up again when NAO flips. Sources: NASA/JPL Mar 25 2019, NASA Oct 21 2019, EO Jun 18 2019; footage IceBridge 2019 SVS 13469/13452 (Jefferson Beck).",
+  "id": "oa-jakobshavn-cold-water-2019",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 13469): Jefferson Beck",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-greenland-glaciers/"
+   },
+   {
+    "credit": "NASA Goddard (SVS 13452)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-inspecting-p3-aircraft/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/earth-science/water-energy-cycle/cryosphere/cold-water-currently-slowing-fastest-greenland-glacier/",
+   "https://science.nasa.gov/earth/climate-change/why-a-growing-greenland-glacier-doesnt-mean-good-news-for-global-warming/",
+   "https://science.nasa.gov/earth/earth-observatory/major-greenland-glacier-is-growing-145185/",
+   "https://science.nasa.gov/svs/operation-icebridge-greenland-glaciers/",
+   "https://science.nasa.gov/svs/operation-icebridge-inspecting-p3-aircraft/"
+  ],
+  "source": "Daily pipeline 2026-12-30; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "Greenland's Fastest Glacier Started Growing. NASA Found Out Why."
+ },
+ "updated_at": "2026-12-30T03:04:50Z",
+ "versions": [
+  {
+   "captions_sha256": "12ce03d354f1f9f911e695c330480e5305a9ee489dc81354f6f7d7b43ddc2eba",
+   "created_at": "2026-12-30T03:03:54Z",
+   "description": "Jakobshavn Glacier, Greenland's fastest glacier, spent 20 years thinning. Then NASA saw it start to grow. Here's why the Greenland glacier turned around, and why NASA says it is only a break.\n\nJakobshavn Isbrae, called Sermeq Kujalleq in Greenlandic, drains about 7% of Greenland's ice sheet. After losing its floating ice shelf in the early 2000s it sped up every year, and between 2003 and 2016 it thinned by about 500 feet (152 meters). Then NASA's Oceans Melting Greenland (OMG) mission found it slowing, thickening and advancing. In 2016 an ocean current flowing north along Greenland's west coast cooled by more than 1.5 degrees Celsius (2.7 F), and water near the glacier became the coldest since the mid-1980s. The cooling was traced to the North Atlantic, more than 600 miles (966 km) to the south, and linked to the North Atlantic Oscillation, which switches between warm and cold phases every 5 to 20 years. From 2016 to 2019 the glacier grew 20 to 30 meters thicker each year. NASA expects it to speed up and thin again when the pattern flips (NASA/JPL, Mar 25 2019; NASA, Oct 21 2019; NASA Earth Observatory, Jun 18 2019).\n\nIn this episode:\n0:00 Greenland's fastest glacier\n0:15 Twenty years of thinning\n0:28 The ocean did it\n0:40 Thicker every year\n0:53 A break, not a recovery\n\nSources:\nhttps://science.nasa.gov/science-research/earth-science/water-energy-cycle/cryosphere/cold-water-currently-slowing-fastest-greenland-glacier/\nhttps://science.nasa.gov/earth/climate-change/why-a-growing-greenland-glacier-doesnt-mean-good-news-for-global-warming/\nhttps://science.nasa.gov/earth/earth-observatory/major-greenland-glacier-is-growing-145185/\nhttps://science.nasa.gov/svs/operation-icebridge-greenland-glaciers/\n\nFootage: NASA Goddard Operation IceBridge 2019 flight over Jakobshavn Glacier (SVS 13469, Jefferson Beck), public domain. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#Greenland #Glacier #NASA",
+   "duration_s": 90.0,
+   "files": {
+    "captions": "/home/user/work/oa_jak/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_jak/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_jak/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "greenland",
+    "jakobshavn glacier",
+    "greenland glacier",
+    "sermeq kujalleq",
+    "ilulissat",
+    "glacier",
+    "nasa",
+    "oceans melting greenland",
+    "operation icebridge",
+    "north atlantic oscillation",
+    "sea level rise",
+    "climate",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "c14865becf0a5aab0efc772af1e2db4f6b74302152678628e07245b12be8727c",
+   "title": "Greenland's Fastest Glacier Suddenly Started Growing. NASA Found Out Why.",
+   "version_hash": "91c16f35e209ca2ffbe2e99570947bb0efab8f73692b6916acadf5c3556ccd5e",
+   "video_sha256": "c868e009c1bdce0e99da55d9a97ce930edb2311d1c5ca5d02a8b7583ec31d047"
+  }
+ ]
+}
