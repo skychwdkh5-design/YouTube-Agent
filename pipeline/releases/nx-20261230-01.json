@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "874ffdd6ab534c82af3fee3064c32ff0",
+  "approved_at": "2026-12-30T03:18:49Z",
+  "card_code": "AEC6B0B2",
+  "card_id": "card-aec6b0b2",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdUiLvUG5tpgwK6TGmEzNkK1",
+  "publish_at": "2026-12-31T01:00:00Z",
+  "release": "nx-20261230-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "a17ceafe82620b43573b8feceab31d5b71babca2470bfc347b033ef97512587d",
+  "video_id": "3zffq0MiMy4",
+  "video_sha256": "b8a9d5cc30f3ec3df8882bd51ba002a7a58ed02e9ab9b997560a197dfb5e86ce"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-30T03:14:19Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-aec6b0b2",
    "code": "AEC6B0B2",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-30T03:18:49Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdUiLvUG5tpgwK6TGmEzNkK1",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-31T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdUiLvUG5tpgwK6TGmEzNkK1",
    "release": "nx-20261230-01",
    "shown_at": "2026-12-30T03:17:58Z",
    "slot": "2026-12-31T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "a17ceafe82620b43573b8feceab31d5b71babca2470bfc347b033ef97512587d",
    "video_id": "3zffq0MiMy4"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-31T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "874ffdd6ab534c82af3fee3064c32ff0",
+   "at": "2026-12-30T03:18:49Z",
+   "card_id": "card-aec6b0b2",
+   "event": "approved"
+  },
+  {
+   "approval_id": "874ffdd6ab534c82af3fee3064c32ff0",
+   "at": "2026-12-30T03:18:50Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-30T03:20:35Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-31T01:00:00Z",
+   "video_id": "3zffq0MiMy4"
   }
  ],
  "id": "nx-20261230-01",
@@ -112,9 +156,15 @@
   "video_id": "3zffq0MiMy4"
  },
  "production_day": "2026-12-30",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-31T01:00:00Z",
+  "url": "https://youtu.be/3zffq0MiMy4",
+  "verified_at": "2026-12-30T03:20:35Z",
+  "video_id": "3zffq0MiMy4"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "SAM (Sample Analysis at Mars), built and tested at NASA Goddard, ~size of a microwave oven, 3 instruments (TLS, QMS, GC); microvalves so tight not even helium passes; Cumberland mudstone drilled May 19 2013 at Yellowknife Bay (ancient lake, Gale Crater), analyzed many times; amino-acid experiment heated twice, none found, but decane/undecane/dodecane (10/11/12 C) = largest organics on Mars (PNAS, NASA Mar 24 2025); lab test undecanoic acid in Mars-like clay -> decane; fatty acids can be made with or without life; need samples on Earth.",
@@ -137,7 +187,7 @@
   "status": "candidate",
   "title": "NASA's Mars Lab Was Looking for One Thing. It Found Something Bigger."
  },
- "updated_at": "2026-12-30T03:18:13Z",
+ "updated_at": "2026-12-30T03:20:35Z",
  "versions": [
   {
    "captions_sha256": "19b33c332bb4604bd29b0b9f2e1d550396baca8e029b48ef49c8ee790793aaf4",
