@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "e044600ae35b4efc86d9393af1dae963",
+  "approved_at": "2026-12-30T04:41:50Z",
+  "card_code": "E966B602",
+  "card_id": "card-e966b602",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd4z47sxXKXpRHjzLH5pgzu5",
+  "publish_at": "2026-12-31T01:00:00Z",
+  "release": "oa-20261230-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "91c16f35e209ca2ffbe2e99570947bb0efab8f73692b6916acadf5c3556ccd5e",
+  "video_id": "Xa133XcnNDU",
+  "video_sha256": "c868e009c1bdce0e99da55d9a97ce930edb2311d1c5ca5d02a8b7583ec31d047"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-30T03:03:54Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-e966b602",
    "code": "E966B602",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-30T04:41:50Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd4z47sxXKXpRHjzLH5pgzu5",
+    "source": "decision_card"
+   },
    "expires_at": "2026-12-31T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd4z47sxXKXpRHjzLH5pgzu5",
    "release": "oa-20261230-01",
    "shown_at": "2026-12-30T03:04:37Z",
    "slot": "2026-12-31T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "91c16f35e209ca2ffbe2e99570947bb0efab8f73692b6916acadf5c3556ccd5e",
    "video_id": "Xa133XcnNDU"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2026-12-31T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "e044600ae35b4efc86d9393af1dae963",
+   "at": "2026-12-30T04:41:50Z",
+   "card_id": "card-e966b602",
+   "event": "approved"
+  },
+  {
+   "approval_id": "e044600ae35b4efc86d9393af1dae963",
+   "at": "2026-12-30T04:41:50Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261230-01"
+  },
+  {
+   "at": "2026-12-30T04:42:13Z",
+   "event": "scheduled",
+   "publish_at": "2026-12-31T01:00:00Z",
+   "video_id": "Xa133XcnNDU"
   }
  ],
  "id": "oa-20261230-01",
@@ -112,9 +156,15 @@
   "video_id": "Xa133XcnNDU"
  },
  "production_day": "2026-12-30",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2026-12-31T01:00:00Z",
+  "url": "https://youtu.be/Xa133XcnNDU",
+  "verified_at": "2026-12-30T04:42:13Z",
+  "video_id": "Xa133XcnNDU"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Jakobshavn Isbrae (Sermeq Kujalleq) drains ~7% of Greenland's ice sheet; accelerated after losing ice shelf early 2000s; thinned 500 ft (152 m) 2003-2016; from 2016 slowed, thickened, advanced; OMG found cold water: current cooled >1.5 C (2.7 F) in 2016, fjord coldest since mid-1980s; NAO flips every 5-20 years; thickened 20-30 m/yr 2016-2019; expected to speed up again when NAO flips. Sources: NASA/JPL Mar 25 2019, NASA Oct 21 2019, EO Jun 18 2019; footage IceBridge 2019 SVS 13469/13452 (Jefferson Beck).",
@@ -144,7 +194,7 @@
   "status": "candidate",
   "title": "Greenland's Fastest Glacier Started Growing. NASA Found Out Why."
  },
- "updated_at": "2026-12-30T03:18:49Z",
+ "updated_at": "2026-12-30T04:42:13Z",
  "versions": [
   {
    "captions_sha256": "12ce03d354f1f9f911e695c330480e5305a9ee489dc81354f6f7d7b43ddc2eba",
