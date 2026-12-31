@@ -1,0 +1,21 @@
+{
+ "key_id": "3225468f4cdb9d36",
+ "rid": "c3bfe68b613a",
+ "status": "sent",
+ "created_at": 1798687327,
+ "expires_at": 1799292127,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "OrbitalAtlas",
+  "need": "ОК на выпуск Orbital Atlas «These Arctic Islands Melted 5 Times Faster Than Normal. In One Day.» на 01.01 08:00 (карточка 84B6707B)",
+  "why_blocked": "Публикация ставится только после ОК в чате Claude",
+  "on_approve": "Ставлю приватно с publishAt 01.01 08:00 и проверяю статус",
+  "on_reject": "Не ставлю, жду правки",
+  "dedup_key": "card/84B6707B",
+  "button_safe": false,
+  "link": "https://youtu.be/4A_Y4q_CiWs"
+ },
+ "sent_at": 1798687327,
+ "message_id": 114
+}
