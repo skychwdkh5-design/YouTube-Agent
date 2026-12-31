@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "21eed6749e9147eeb2c59e30c6c25d7e",
+  "approved_at": "2026-12-31T03:46:55Z",
+  "card_code": "84B6707B",
+  "card_id": "card-84b6707b",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKQU6kjkGWEbnHs5CFPHKdE",
+  "publish_at": "2027-01-01T01:00:00Z",
+  "release": "oa-20261231-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "386df251e67d481784b235641bc4d119de3b02b16da50fff777530a695eddc2a",
+  "video_id": "4A_Y4q_CiWs",
+  "video_sha256": "91e12b1fa97b6bfcaea1a434243bdaec778f081cf0551d6ab1d0c569f4ef4f1d"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2026-12-31T03:19:41Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-84b6707b",
    "code": "84B6707B",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2026-12-31T03:46:55Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKQU6kjkGWEbnHs5CFPHKdE",
+    "source": "decision_card"
+   },
    "expires_at": "2027-01-01T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKQU6kjkGWEbnHs5CFPHKdE",
    "release": "oa-20261231-01",
    "shown_at": "2026-12-31T03:21:37Z",
    "slot": "2027-01-01T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "386df251e67d481784b235641bc4d119de3b02b16da50fff777530a695eddc2a",
    "video_id": "4A_Y4q_CiWs"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2027-01-01T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "21eed6749e9147eeb2c59e30c6c25d7e",
+   "at": "2026-12-31T03:46:55Z",
+   "card_id": "card-84b6707b",
+   "event": "approved"
+  },
+  {
+   "approval_id": "21eed6749e9147eeb2c59e30c6c25d7e",
+   "at": "2026-12-31T03:46:55Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20261231-01"
+  },
+  {
+   "at": "2026-12-31T03:48:43Z",
+   "event": "scheduled",
+   "publish_at": "2027-01-01T01:00:00Z",
+   "video_id": "4A_Y4q_CiWs"
   }
  ],
  "id": "oa-20261231-01",
@@ -112,9 +156,15 @@
   "video_id": "4A_Y4q_CiWs"
  },
  "production_day": "2026-12-31",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2027-01-01T01:00:00Z",
+  "url": "https://youtu.be/4A_Y4q_CiWs",
+  "verified_at": "2026-12-31T03:48:43Z",
+  "video_id": "4A_Y4q_CiWs"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Svalbard (between mainland Norway and the North Pole), >half land ice, ~6% of glaciated area outside Greenland/Antarctica, one of fastest-warming places; late Jul-early Aug 2024 ~4 C (7 F) above average; Jul 23 2024 all-time daily surface melt record ~55 mm w.e., 5x normal (Fettweis, Univ. of Liege); Landsat 8 OLI Aug 9 2024 sediment swirls off Nordaustlandet; Longyearbyen 20.2 C (68 F) Aug 11, highest August temperature on record; Arctic warmed nearly 4x faster than globe since 1979. Source: NASA Earth Observatory 'Svalbard Melts' Aug 15 2024. Footage: NASA IceBridge Svalbard 2017 SVS 13435 (Jefferson Beck), labelled 2017.",
@@ -141,7 +191,7 @@
   "status": "candidate",
   "title": "These Arctic Islands Melted 5 Times Faster Than Normal. In One Day."
  },
- "updated_at": "2026-12-31T03:21:54Z",
+ "updated_at": "2026-12-31T03:48:43Z",
  "versions": [
   {
    "captions_sha256": "0ce7657c9bdf30e72d4dd72cc57af212d5021083de5c4945f712a7177a87d6ca",
