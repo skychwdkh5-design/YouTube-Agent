@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-31T03:27:39Z"
+  },
+  "rendered": {
+   "at": "2026-12-31T03:27:39Z"
+  },
   "scripted": {
    "at": "2026-12-31T02:48:17Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-e6fda83a",
+   "code": "E6FDA83A",
+   "expires_at": "2027-01-01T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdSpZ5u9nihFsX8Y98i99oJv",
+   "release": "nx-20261231-01",
+   "shown_at": "2026-12-31T03:30:58Z",
+   "slot": "2027-01-01T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "eac8aacda79d8e397b5bf9833891d2320d95a9ac66519464ff977fb059a31d35",
+   "video_id": "LMUnmoetAUA"
+  }
+ ],
  "channel": "nx",
  "created_at": "2026-12-31T02:48:04Z",
+ "endscreen": {
+  "title": "NASA's Mars Lab Looked for One Thing. It Found Something Else.",
+  "video_id": "3zffq0MiMy4",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2026-12-31T02:48:04Z",
@@ -30,15 +55,66 @@
    "at": "2026-12-31T02:48:21Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2026-12-31T03:27:39Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-31T03:27:39Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-31T03:27:39Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "eac8aacda79d"
+  },
+  {
+   "at": "2026-12-31T03:27:40Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20261231-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2026-12-31T03:30:54Z",
+   "event": "preview_ready",
+   "video_id": "LMUnmoetAUA"
+  },
+  {
+   "at": "2026-12-31T03:30:58Z",
+   "event": "endscreen_pick",
+   "video_id": "3zffq0MiMy4"
+  },
+  {
+   "at": "2026-12-31T03:30:58Z",
+   "card_id": "card-e6fda83a",
+   "event": "card",
+   "slot": "2027-01-01T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20261231-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-31T03:30:54Z",
+  "privacy": "private",
+  "url": "https://youtu.be/LMUnmoetAUA",
+  "version": 1,
+  "version_hash": "eac8aacda79d8e397b5bf9833891d2320d95a9ac66519464ff977fb059a31d35",
+  "video_id": "LMUnmoetAUA"
+ },
  "production_day": "2026-12-31",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "IMAP arrived at NASA Marshall Mar 18 2025 for 28-day thermal vacuum test (as cold as -148 F per NASA video); launched 2025; reached L1 (~1 million miles toward Sun) Jan 10 2026; ENAs travel in straight lines; energy range 15x larger, up to 100x sensitivity/resolution; first 6 months: 'filament' wispy structure, scalloped changing edge; 'belt' is a collection of distinct structures; ribbon narrower; heliosphere sits where G-cloud and Local Interstellar Cloud overlap (NASA Dec 8 2026, AGU). Launch footage not used.",
@@ -61,6 +137,37 @@
   "status": "candidate",
   "title": "NASA's New Probe Mapped the Edge of the Solar System. It Found Something New."
  },
- "updated_at": "2026-12-31T02:48:21Z",
- "versions": []
+ "updated_at": "2026-12-31T03:31:17Z",
+ "versions": [
+  {
+   "captions_sha256": "34bad21736f9559ddef4ccf09245eda57640430f519242c04bfd0b7dbef3aceb",
+   "created_at": "2026-12-31T03:27:39Z",
+   "description": "NASA's IMAP probe has mapped the edge of our solar system, and its first results show a structure no one had seen before. Here's what IMAP found at the edge of the heliosphere.\n\nIMAP, the Interstellar Mapping and Acceleration Probe, arrived at NASA's Marshall Space Flight Center in Huntsville, Alabama, on March 18, 2025, for a 28-day thermal vacuum test at temperatures as cold as minus 148 degrees Fahrenheit. It launched in 2025 and entered its final orbit at Lagrange point 1, about a million miles from Earth toward the Sun, on January 10, 2026. IMAP charts the heliosphere, the bubble created by the Sun that protects our solar system from radiation, by catching energetic neutral atoms, which travel in straight lines. Its instruments cover an energy range 15 times larger than before, with up to 100 times higher sensitivity and resolution. Results from its first six months, presented at AGU on December 7-8, 2026, revealed a wispy structure called the filament, suggesting the edge of the heliosphere is scalloped and changes over time; showed that the 'belt' seen by Cassini is a collection of distinct structures; found the ribbon is narrower than thought; and placed the solar system where the G-cloud and the Local Interstellar Cloud overlap (NASA, Dec 8 2026; NASA SVS 14816, 14957).\n\nIn this episode:\n0:00 The edge of our solar system\n0:15 Frozen before launch\n0:25 The Sun's bubble\n0:35 A million miles out\n0:57 The filament\n1:07 The belt and two clouds\n\nSources:\nhttps://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/\nhttps://science.nasa.gov/svs/imap-testing-and-integration-at-nasas-marshall-space-flight-center/\nhttps://science.nasa.gov/blogs/imap/2025/05/07/nasas-imap-completes-thermal-vacuum-testing-campaign/\nhttps://science.nasa.gov/svs/imap-arrives-at-l1/\n\nFootage: NASA Marshall IMAP testing footage (SVS 14816), public domain. Graphics: NEXORA illustrations, not data. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #IMAP #Space",
+   "duration_s": 95.8,
+   "files": {
+    "captions": "/home/user/work/nx_imap/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_imap/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_imap/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa",
+    "imap",
+    "nasa imap",
+    "heliosphere",
+    "edge of the solar system",
+    "interstellar mapping and acceleration probe",
+    "solar system",
+    "filament",
+    "interstellar clouds",
+    "lagrange point 1",
+    "space",
+    "nexora"
+   ],
+   "thumbnail_sha256": "1c5243e9456117bb3043d168071b847fe8cebcac15930683e1f266abb26a609e",
+   "title": "NASA's New Probe Mapped the Edge of Our Solar System. It Found Something New.",
+   "version_hash": "eac8aacda79d8e397b5bf9833891d2320d95a9ac66519464ff977fb059a31d35",
+   "video_sha256": "19de02075c68e1cb3aa2f5e1c774c86deb1c4773b95f7ece3fcb45f343a96ef9"
+  }
+ ]
 }
