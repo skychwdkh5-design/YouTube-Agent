@@ -1,0 +1,21 @@
+{
+ "key_id": "845d893c3434474d",
+ "rid": "4df556cb6d3d",
+ "status": "sent",
+ "created_at": 1798687893,
+ "expires_at": 1799292693,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "ОК на выпуск NEXORA «NASA's New Probe Mapped the Edge of Our Solar System. It Found Something New.» на 01.01 08:00 (карточка E6FDA83A)",
+  "why_blocked": "Публикация ставится только после ОК в чате Claude",
+  "on_approve": "Ставлю приватно с publishAt 01.01 08:00 и проверяю статус",
+  "on_reject": "Не ставлю, жду правки",
+  "dedup_key": "card/E6FDA83A",
+  "button_safe": false,
+  "link": "https://youtu.be/LMUnmoetAUA"
+ },
+ "sent_at": 1798687893,
+ "message_id": 115
+}
