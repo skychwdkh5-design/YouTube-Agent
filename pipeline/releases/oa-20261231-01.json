@@ -1,0 +1,178 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2026-12-31T03:19:41Z"
+  },
+  "rendered": {
+   "at": "2026-12-31T03:19:41Z"
+  },
+  "scripted": {
+   "at": "2026-12-31T02:48:13Z"
+  },
+  "voiced": {
+   "at": "2026-12-31T02:48:17Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "5b269ce392f4fdfada96abb9a0c2c84cfcabc104842df336120d4dae1e15143c"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-84b6707b",
+   "code": "84B6707B",
+   "expires_at": "2027-01-01T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdKQU6kjkGWEbnHs5CFPHKdE",
+   "release": "oa-20261231-01",
+   "shown_at": "2026-12-31T03:21:37Z",
+   "slot": "2027-01-01T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "386df251e67d481784b235641bc4d119de3b02b16da50fff777530a695eddc2a",
+   "video_id": "4A_Y4q_CiWs"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2026-12-31T02:48:04Z",
+ "endscreen": {
+  "title": "Arctic Summer Ice Shrank 42%. NASA Flew to the Top of the World to Find Out Why.",
+  "video_id": "OwVDUgsf744",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2026-12-31T02:48:04Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2026-12-31"
+  },
+  {
+   "at": "2026-12-31T02:48:13Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-31T02:48:17Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2026-12-31T03:19:41Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2026-12-31T03:19:41Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2026-12-31T03:19:41Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "386df251e67d"
+  },
+  {
+   "at": "2026-12-31T03:19:42Z",
+   "branch": "pipeline-media/oa-20261231-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2026-12-31T03:21:33Z",
+   "event": "preview_ready",
+   "video_id": "4A_Y4q_CiWs"
+  },
+  {
+   "at": "2026-12-31T03:21:33Z",
+   "event": "endscreen_pick",
+   "video_id": "OwVDUgsf744"
+  },
+  {
+   "at": "2026-12-31T03:21:37Z",
+   "card_id": "card-84b6707b",
+   "event": "card",
+   "slot": "2027-01-01T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20261231-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2026-12-31T03:21:33Z",
+  "privacy": "private",
+  "url": "https://youtu.be/4A_Y4q_CiWs",
+  "version": 1,
+  "version_hash": "386df251e67d481784b235641bc4d119de3b02b16da50fff777530a695eddc2a",
+  "video_id": "4A_Y4q_CiWs"
+ },
+ "production_day": "2026-12-31",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Svalbard (between mainland Norway and the North Pole), >half land ice, ~6% of glaciated area outside Greenland/Antarctica, one of fastest-warming places; late Jul-early Aug 2024 ~4 C (7 F) above average; Jul 23 2024 all-time daily surface melt record ~55 mm w.e., 5x normal (Fettweis, Univ. of Liege); Landsat 8 OLI Aug 9 2024 sediment swirls off Nordaustlandet; Longyearbyen 20.2 C (68 F) Aug 11, highest August temperature on record; Arctic warmed nearly 4x faster than globe since 1979. Source: NASA Earth Observatory 'Svalbard Melts' Aug 15 2024. Footage: NASA IceBridge Svalbard 2017 SVS 13435 (Jefferson Beck), labelled 2017.",
+  "id": "oa-svalbard-record-melt-2024",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 13435): Jefferson Beck",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-svalbard-norway-landscape/"
+   },
+   {
+    "credit": "NASA Earth Observatory / Landsat 8 OLI (USGS data)",
+    "kind": "image",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/earth/earth-observatory/svalbard-melts-153189/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/earth/earth-observatory/svalbard-melts-153189/",
+   "https://science.nasa.gov/svs/operation-icebridge-svalbard-norway-landscape/"
+  ],
+  "source": "Daily pipeline 2026-12-31; NASA EO + SVS research; vidIQ not used",
+  "status": "candidate",
+  "title": "These Arctic Islands Melted 5 Times Faster Than Normal. In One Day."
+ },
+ "updated_at": "2026-12-31T03:21:54Z",
+ "versions": [
+  {
+   "captions_sha256": "0ce7657c9bdf30e72d4dd72cc57af212d5021083de5c4945f712a7177a87d6ca",
+   "created_at": "2026-12-31T03:19:41Z",
+   "description": "Svalbard melt record: on July 23, 2024, the ice caps on Norway's Svalbard islands melted five times faster than normal in a single day. Here's what NASA saw from orbit.\n\nSvalbard sits between mainland Norway and the North Pole, and more than half of its land is covered by ice, about 6% of the world's glaciated area outside Greenland and Antarctica. It is one of the fastest-warming places on Earth. In late July and early August 2024, temperatures ran about 4 degrees Celsius (7 F) above average. On July 23 the ice caps set an all-time daily surface melt record of about 55 millimeters of water equivalent, roughly five times the normal rate, according to Xavier Fettweis of the University of Liège. On August 9, Landsat 8 photographed swirls of meltwater and sediment off Nordaustlandet. On August 11, Longyearbyen reached 20.2 degrees Celsius (68 F), its highest August temperature on record. Since 1979 the Arctic has warmed nearly four times faster than the globe (NASA Earth Observatory, Aug 15 2024).\n\nIn this episode:\n0:00 Five times faster, in one day\n0:15 Svalbard's ice\n0:30 The record day\n0:40 Seen from orbit\n0:56 Not a one-off\n\nSources:\nhttps://science.nasa.gov/earth/earth-observatory/svalbard-melts-153189/\nhttps://science.nasa.gov/svs/operation-icebridge-svalbard-norway-landscape/\n\nFootage: NASA Goddard Operation IceBridge 2017 footage of Svalbard (SVS 13435, Jefferson Beck), public domain; filmed in 2017, not during the 2024 melt. Satellite image: NASA Earth Observatory, Landsat 8 data from the U.S. Geological Survey. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#Svalbard #Arctic #NASA",
+   "duration_s": 82.7,
+   "files": {
+    "captions": "/home/user/work/oa_svb/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_svb/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_svb/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "svalbard",
+    "svalbard melt record",
+    "arctic",
+    "arctic warming",
+    "longyearbyen",
+    "norway",
+    "glacier melt",
+    "ice caps",
+    "landsat 8",
+    "nasa earth observatory",
+    "climate",
+    "nordaustlandet",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "c361ceca8bb7c417c23bcca1f115ff53c26b65520bfc3f900e319fd8fafee65e",
+   "title": "These Arctic Islands Melted 5 Times Faster Than Normal. In One Day.",
+   "version_hash": "386df251e67d481784b235641bc4d119de3b02b16da50fff777530a695eddc2a",
+   "video_sha256": "91e12b1fa97b6bfcaea1a434243bdaec778f081cf0551d6ab1d0c569f4ef4f1d"
+  }
+ ]
+}

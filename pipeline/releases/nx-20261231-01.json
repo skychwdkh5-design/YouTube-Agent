@@ -1,0 +1,66 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2026-12-31T02:48:17Z"
+  },
+  "voiced": {
+   "at": "2026-12-31T02:48:21Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "459cb520c4e2fbb374ada9837e7e36d7c9f06402ba49c58965ca94569f20d82c"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2026-12-31T02:48:04Z",
+ "events": [
+  {
+   "at": "2026-12-31T02:48:04Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2026-12-31"
+  },
+  {
+   "at": "2026-12-31T02:48:17Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2026-12-31T02:48:21Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20261231-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2026-12-31",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "IMAP arrived at NASA Marshall Mar 18 2025 for 28-day thermal vacuum test (as cold as -148 F per NASA video); launched 2025; reached L1 (~1 million miles toward Sun) Jan 10 2026; ENAs travel in straight lines; energy range 15x larger, up to 100x sensitivity/resolution; first 6 months: 'filament' wispy structure, scalloped changing edge; 'belt' is a collection of distinct structures; ribbon narrower; heliosphere sits where G-cloud and Local Interstellar Cloud overlap (NASA Dec 8 2026, AGU). Launch footage not used.",
+  "id": "nx-imap-first-results-filament-2026",
+  "media": [
+   {
+    "credit": "NASA Marshall (SVS 14816): Lacey Young, Tyson Eason",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/imap-testing-and-integration-at-nasas-marshall-space-flight-center/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "https://science.nasa.gov/svs/imap-testing-and-integration-at-nasas-marshall-space-flight-center/",
+   "https://science.nasa.gov/blogs/imap/2025/05/07/nasas-imap-completes-thermal-vacuum-testing-campaign/",
+   "https://science.nasa.gov/svs/imap-arrives-at-l1/"
+  ],
+  "source": "Daily pipeline 2026-12-31; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's New Probe Mapped the Edge of the Solar System. It Found Something New."
+ },
+ "updated_at": "2026-12-31T02:48:21Z",
+ "versions": []
+}
