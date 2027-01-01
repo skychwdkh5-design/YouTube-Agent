@@ -1,7 +1,7 @@
 {
  "key_id": "275549e61b1f4b6f",
  "rid": "1e9f35a41474",
- "status": "sent",
+ "status": "resolved",
  "created_at": 1798772898,
  "expires_at": 1799377698,
  "attempts": 1,
@@ -17,5 +17,7 @@
   "link": "https://claude.ai/code/session_01L5UnMmJG7MLZSKiDMLhWAa"
  },
  "sent_at": 1798772898,
- "message_id": 116
+ "message_id": 116,
+ "closed_at": 1798773329,
+ "resolved_by": "auto:resolve"
 }
