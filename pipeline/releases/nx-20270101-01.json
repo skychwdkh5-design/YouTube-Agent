@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2027-01-01T03:19:04Z"
+  },
+  "rendered": {
+   "at": "2027-01-01T03:19:04Z"
+  },
   "scripted": {
    "at": "2027-01-01T02:56:43Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-8eb91b96",
+   "code": "8EB91B96",
+   "expires_at": "2027-01-02T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd65w1tR985riTvoZPKsijep",
+   "release": "nx-20270101-01",
+   "shown_at": "2027-01-01T03:22:38Z",
+   "slot": "2027-01-02T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "3dbc09bdc641c9108114f68d6cffebc134e88cc57f1d3798407b957b51a314fb",
+   "video_id": "QP-V-MEpyp4"
+  }
+ ],
  "channel": "nx",
  "created_at": "2027-01-01T02:56:28Z",
+ "endscreen": {
+  "title": "NASA Sent Twin Satellites Through the Holes in Earth's Magnetic Shield",
+  "video_id": "glCILx48eis",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2027-01-01T02:56:28Z",
@@ -30,15 +55,66 @@
    "at": "2027-01-01T02:56:43Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2027-01-01T03:19:04Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2027-01-01T03:19:04Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2027-01-01T03:19:05Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "3dbc09bdc641"
+  },
+  {
+   "at": "2027-01-01T03:19:05Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20270101-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2027-01-01T03:22:31Z",
+   "event": "preview_ready",
+   "video_id": "QP-V-MEpyp4"
+  },
+  {
+   "at": "2027-01-01T03:22:34Z",
+   "event": "endscreen_pick",
+   "video_id": "glCILx48eis"
+  },
+  {
+   "at": "2027-01-01T03:22:38Z",
+   "card_id": "card-8eb91b96",
+   "event": "card",
+   "slot": "2027-01-02T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20270101-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2027-01-01T03:22:31Z",
+  "privacy": "private",
+  "url": "https://youtu.be/QP-V-MEpyp4",
+  "version": 1,
+  "version_hash": "3dbc09bdc641c9108114f68d6cffebc134e88cc57f1d3798407b957b51a314fb",
+  "video_id": "QP-V-MEpyp4"
+ },
  "production_day": "2027-01-01",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "May 2024 LCRD/ILLUMA-T demo: pet imagery (astronauts Bresnik, Koch, Lindgren pets; cats, dogs, birds, chickens, cows, snakes, pigs) sent Las Cruces NM MOC -> optical ground stations CA (OCTL Table Mountain) + HI -> LCRD in GEO 22,000 mi -> ILLUMA-T on ISS at 1.2 Gbps, faster than most home internet; inspired by Taters the cat (DSOC, 19 million miles). Infrared packs more data; 10-100x more data than RF (SVS 20285). ILLUMA-T optical module microwave-size (NASA Oct 2023). Launch footage (SpaceX) not used; NASA pets video has burned captions -> not used.",
@@ -66,6 +142,38 @@
   "status": "candidate",
   "title": "NASA Sent Pet Photos to the Space Station. By Laser."
  },
- "updated_at": "2027-01-01T03:14:14Z",
- "versions": []
+ "updated_at": "2027-01-01T03:23:06Z",
+ "versions": [
+  {
+   "captions_sha256": "246f2d80a562a39af50e1686a3744c52ae279b304fe88aa02b79e7277df2d6b3",
+   "created_at": "2027-01-01T03:19:05Z",
+   "description": "NASA laser communications, explained with pet photos: in a 2024 test, NASA sent pictures of cats, dogs, birds, chickens and snakes to the International Space Station by laser, not radio.\n\nThe pet imagery, including pets of NASA astronauts, started at the LCRD mission operations center in Las Cruces, New Mexico, and went to optical ground stations in California and Hawaii. From there, a laser carried it about 22,000 miles up to NASA's Laser Communications Relay Demonstration (LCRD) satellite, which relayed it to the ILLUMA-T terminal on the space station. The link ran at 1.2 gigabits per second, faster than most home internet (NASA, June 2024). Infrared light packs data into much tighter waves than radio, and NASA says laser systems can send 10 to 100 times more data than current radio systems (NASA SVS 20285). ILLUMA-T's optical module is about the size of a microwave oven (NASA, 2023). The test was inspired by Taters the cat, whose video was sent across 19 million miles in a 2023 laser test.\n\nIn this episode:\n0:00 Pet photos by laser\n0:13 The route\n0:33 How fast\n0:44 Why lasers\n0:57 The cat that started it\n\nSources:\nhttps://www.nasa.gov/technology/space-comms/nasas-laser-relay-system-sends-pet-imagery-to-from-space-station/\nhttps://science.nasa.gov/svs/laser-communications-relay-demonstration-lcrd-overview-video-and-resources/\nhttps://www.nasa.gov/technology/space-comms/illuma-t/\n\nFootage: NASA/JPL OCTL facility footage (SVS 20285) and NASA Goddard LCRD B-roll (SVS 13867), archive, public domain. Graphics: NEXORA schematics. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #Space #Lasers",
+   "duration_s": 89.3,
+   "files": {
+    "captions": "/home/user/work/nx_lcrd/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_lcrd/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_lcrd/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa laser communications",
+    "pet photos space station",
+    "lcrd illuma-t",
+    "nasa",
+    "laser communications",
+    "lcrd",
+    "illuma-t",
+    "international space station",
+    "taters the cat",
+    "optical communications",
+    "table mountain",
+    "space internet",
+    "nexora"
+   ],
+   "thumbnail_sha256": "0ce66f8792e35bc51ad4c3d99b9760383df6e43f524dc13f73c9084062713063",
+   "title": "NASA Sent Pet Photos to the Space Station. By Laser.",
+   "version_hash": "3dbc09bdc641c9108114f68d6cffebc134e88cc57f1d3798407b957b51a314fb",
+   "video_sha256": "fce7a07619f01a391d4700e1d00b38ca03ad349fd1d560eca4adc6af24188fe5"
+  }
+ ]
 }
