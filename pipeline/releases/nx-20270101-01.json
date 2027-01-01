@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "efa422d25ea24b32801afa87554f4792",
+  "approved_at": "2027-01-01T03:23:45Z",
+  "card_code": "8EB91B96",
+  "card_id": "card-8eb91b96",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd65w1tR985riTvoZPKsijep",
+  "publish_at": "2027-01-02T01:00:00Z",
+  "release": "nx-20270101-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "3dbc09bdc641c9108114f68d6cffebc134e88cc57f1d3798407b957b51a314fb",
+  "video_id": "QP-V-MEpyp4",
+  "video_sha256": "fce7a07619f01a391d4700e1d00b38ca03ad349fd1d560eca4adc6af24188fe5"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2027-01-01T03:19:04Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-8eb91b96",
    "code": "8EB91B96",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2027-01-01T03:23:45Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd65w1tR985riTvoZPKsijep",
+    "source": "decision_card"
+   },
    "expires_at": "2027-01-02T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXd65w1tR985riTvoZPKsijep",
    "release": "nx-20270101-01",
    "shown_at": "2027-01-01T03:22:38Z",
    "slot": "2027-01-02T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "3dbc09bdc641c9108114f68d6cffebc134e88cc57f1d3798407b957b51a314fb",
    "video_id": "QP-V-MEpyp4"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2027-01-02T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "efa422d25ea24b32801afa87554f4792",
+   "at": "2027-01-01T03:23:45Z",
+   "card_id": "card-8eb91b96",
+   "event": "approved"
+  },
+  {
+   "approval_id": "efa422d25ea24b32801afa87554f4792",
+   "at": "2027-01-01T03:23:46Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2027-01-01T03:26:31Z",
+   "event": "scheduled",
+   "publish_at": "2027-01-02T01:00:00Z",
+   "video_id": "QP-V-MEpyp4"
   }
  ],
  "id": "nx-20270101-01",
@@ -112,9 +156,15 @@
   "video_id": "QP-V-MEpyp4"
  },
  "production_day": "2027-01-01",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2027-01-02T01:00:00Z",
+  "url": "https://youtu.be/QP-V-MEpyp4",
+  "verified_at": "2027-01-01T03:26:31Z",
+  "video_id": "QP-V-MEpyp4"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "May 2024 LCRD/ILLUMA-T demo: pet imagery (astronauts Bresnik, Koch, Lindgren pets; cats, dogs, birds, chickens, cows, snakes, pigs) sent Las Cruces NM MOC -> optical ground stations CA (OCTL Table Mountain) + HI -> LCRD in GEO 22,000 mi -> ILLUMA-T on ISS at 1.2 Gbps, faster than most home internet; inspired by Taters the cat (DSOC, 19 million miles). Infrared packs more data; 10-100x more data than RF (SVS 20285). ILLUMA-T optical module microwave-size (NASA Oct 2023). Launch footage (SpaceX) not used; NASA pets video has burned captions -> not used.",
@@ -142,7 +192,7 @@
   "status": "candidate",
   "title": "NASA Sent Pet Photos to the Space Station. By Laser."
  },
- "updated_at": "2027-01-01T03:23:06Z",
+ "updated_at": "2027-01-01T03:26:31Z",
  "versions": [
   {
    "captions_sha256": "246f2d80a562a39af50e1686a3744c52ae279b304fe88aa02b79e7277df2d6b3",
