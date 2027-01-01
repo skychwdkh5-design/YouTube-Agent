@@ -1,0 +1,71 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2027-01-01T02:56:43Z"
+  },
+  "voiced": {
+   "at": "2027-01-01T02:56:43Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "49ac249064e56232f547892b9d479e07eef60aaa095276a121e5b5253940c515"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2027-01-01T02:56:28Z",
+ "events": [
+  {
+   "at": "2027-01-01T02:56:28Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2027-01-01"
+  },
+  {
+   "at": "2027-01-01T02:56:43Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2027-01-01T02:56:43Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20270101-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2027-01-01",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "May 2024 LCRD/ILLUMA-T demo: pet imagery (astronauts Bresnik, Koch, Lindgren pets; cats, dogs, birds, chickens, cows, snakes, pigs) sent Las Cruces NM MOC -> optical ground stations CA (OCTL Table Mountain) + HI -> LCRD in GEO 22,000 mi -> ILLUMA-T on ISS at 1.2 Gbps, faster than most home internet; inspired by Taters the cat (DSOC, 19 million miles). Infrared packs more data; 10-100x more data than RF (SVS 20285). ILLUMA-T optical module microwave-size (NASA Oct 2023). Launch footage (SpaceX) not used; NASA pets video has burned captions -> not used.",
+  "id": "nx-lcrd-illuma-t-pet-imagery-2024",
+  "media": [
+   {
+    "credit": "NASA/JPL OCTL facility footage (SVS 20285)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/laser-communications-relay-demonstration-lcrd-overview-video-and-resources/"
+   },
+   {
+    "credit": "NASA Goddard LCRD B-roll package (SVS 13867)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/laser-communication-relay-demonstration/"
+   }
+  ],
+  "primary_sources": [
+   "https://www.nasa.gov/technology/space-comms/nasas-laser-relay-system-sends-pet-imagery-to-from-space-station/",
+   "https://science.nasa.gov/svs/laser-communications-relay-demonstration-lcrd-overview-video-and-resources/",
+   "https://www.nasa.gov/technology/space-comms/illuma-t/"
+  ],
+  "source": "Daily pipeline 2027-01-01; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA Sent Pet Photos to the Space Station. By Laser."
+ },
+ "updated_at": "2027-01-01T03:14:14Z",
+ "versions": []
+}

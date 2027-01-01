@@ -1,0 +1,224 @@
+{
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "20681284cc7a44a0b92fdcfdab23e026",
+  "approved_at": "2027-01-01T03:14:14Z",
+  "card_code": "DA19A956",
+  "card_id": "card-da19a956",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdY9XHwfUXYHZxjAG6kdx3QK",
+  "publish_at": "2027-01-02T01:00:00Z",
+  "release": "oa-20270101-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "d0770f6ae2f6ef59305ffede3fb34bbf4ac104c906479a6186095bb327a60cf2",
+  "video_id": "S4XpPW9Y7sk",
+  "video_sha256": "d57d01052e2d8975c35692d1cd39c928d39c50572450f9c8d8e324be7989d010"
+ },
+ "artifacts": {
+  "qc_passed": {
+   "at": "2027-01-01T03:05:44Z"
+  },
+  "rendered": {
+   "at": "2027-01-01T03:05:44Z"
+  },
+  "scripted": {
+   "at": "2027-01-01T02:47:24Z"
+  },
+  "voiced": {
+   "at": "2027-01-01T02:47:29Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "589f627fbdc4ea70c9ab0dc814f718d54fd6c28e842145899d081e9b65f5dfab"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-da19a956",
+   "code": "DA19A956",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2027-01-01T03:14:14Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdY9XHwfUXYHZxjAG6kdx3QK",
+    "source": "decision_card"
+   },
+   "expires_at": "2027-01-02T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdY9XHwfUXYHZxjAG6kdx3QK",
+   "release": "oa-20270101-01",
+   "shown_at": "2027-01-01T03:07:48Z",
+   "slot": "2027-01-02T01:00:00Z",
+   "status": "decided",
+   "version": 1,
+   "version_hash": "d0770f6ae2f6ef59305ffede3fb34bbf4ac104c906479a6186095bb327a60cf2",
+   "video_id": "S4XpPW9Y7sk"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2027-01-01T02:47:24Z",
+ "endscreen": {
+  "title": "Arctic Summer Ice Shrank 42%. NASA Flew to the Top of the World to Find Out Why.",
+  "video_id": "OwVDUgsf744",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2027-01-01T02:47:24Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2027-01-01"
+  },
+  {
+   "at": "2027-01-01T02:47:24Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2027-01-01T02:47:29Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2027-01-01T03:05:44Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2027-01-01T03:05:44Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2027-01-01T03:05:45Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "d0770f6ae2f6"
+  },
+  {
+   "at": "2027-01-01T03:05:45Z",
+   "branch": "pipeline-media/oa-20270101-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2027-01-01T03:07:44Z",
+   "event": "preview_ready",
+   "video_id": "S4XpPW9Y7sk"
+  },
+  {
+   "at": "2027-01-01T03:07:44Z",
+   "event": "endscreen_pick",
+   "video_id": "OwVDUgsf744"
+  },
+  {
+   "at": "2027-01-01T03:07:48Z",
+   "card_id": "card-da19a956",
+   "event": "card",
+   "slot": "2027-01-02T01:00:00Z",
+   "version": 1
+  },
+  {
+   "approval_id": "20681284cc7a44a0b92fdcfdab23e026",
+   "at": "2027-01-01T03:14:14Z",
+   "card_id": "card-da19a956",
+   "event": "approved"
+  },
+  {
+   "approval_id": "20681284cc7a44a0b92fdcfdab23e026",
+   "at": "2027-01-01T03:14:15Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20270101-01"
+  },
+  {
+   "at": "2027-01-01T03:14:51Z",
+   "event": "scheduled",
+   "publish_at": "2027-01-02T01:00:00Z",
+   "video_id": "S4XpPW9Y7sk"
+  }
+ ],
+ "id": "oa-20270101-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2027-01-01T03:07:44Z",
+  "privacy": "private",
+  "url": "https://youtu.be/S4XpPW9Y7sk",
+  "version": 1,
+  "version_hash": "d0770f6ae2f6ef59305ffede3fb34bbf4ac104c906479a6186095bb327a60cf2",
+  "video_id": "S4XpPW9Y7sk"
+ },
+ "production_day": "2027-01-01",
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2027-01-02T01:00:00Z",
+  "url": "https://youtu.be/S4XpPW9Y7sk",
+  "verified_at": "2027-01-01T03:14:51Z",
+  "video_id": "S4XpPW9Y7sk"
+ },
+ "schema": "pipeline-release/1",
+ "stage": "scheduled",
+ "test": false,
+ "topic": {
+  "angle": "ORACLES (Observations of Aerosols above Clouds and their Interactions): 2016 based at Walvis Bay, Namibia with P-3 and ER-2 (Aug-Sep 2016); southern Africa produces almost a third of the world's vegetative burning; dry-season crop burning; plume from Mozambique over the South Atlantic, sometimes past Ascension Island toward Brazil, persists Aug-Oct; stratocumulus deck below; smoke over dark ocean looks lighter (cooling), over clouds darker (warming) (Redemann); 100+ scientists; first P-3 science flight Aug 31 2016; 2017 campaign from Sao Tome and Principe; aim: dataset for climate models. Sources SVS 12372, NASA Notes from the Field Sep 6 2016, NASA Aug 10 2017.",
+  "id": "oa-oracles-african-smoke-atlantic-2016",
+  "media": [
+   {
+    "credit": "NASA Goddard (SVS 12372): Matthew Radcliff, Jane Peterson, Jefferson Beck",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/oracles-b-roll/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/svs/oracles-b-roll/",
+   "https://science.nasa.gov/blogs/notes-from-the-field/2016/09/06/studying-african-fires-from-the-skies/",
+   "https://science.nasa.gov/science-research/earth-science/climate-science/nasa-airborne-mission-returns-to-africa-to-study-smoke-clouds/"
+  ],
+  "source": "Daily pipeline 2027-01-01; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "Africa's Smoke Crosses an Ocean. NASA Flew Into It."
+ },
+ "updated_at": "2027-01-01T03:14:51Z",
+ "versions": [
+  {
+   "captions_sha256": "d214e38b4503aa4da7d8dab42aed619293ac81d2aba117ff751b91c9380a0c87",
+   "created_at": "2027-01-01T03:05:45Z",
+   "description": "African smoke over the Atlantic: every year, smoke from fires in southern Africa drifts far out over the ocean, sometimes past Ascension Island toward Brazil. In 2016, NASA flew into it with the ORACLES mission.\n\nSouthern Africa produces almost a third of the world's vegetation burning, much of it from dry-season burning of old crops on farm fields. From August to October the smoke plume can persist over the southeast Atlantic almost unbroken, right above a vast deck of low clouds. That matters for climate: over dark ocean the smoke looks lighter and reflects sunlight, a cooling effect, but over bright clouds it looks darker and absorbs sunlight, a warming effect. In August and September 2016, more than 100 scientists worked from Namibia while NASA's P-3 flew low over the water and through the clouds and NASA's ER-2 flew high above, based at Walvis Bay. In 2017 the P-3 returned, flying from São Tomé and Príncipe. The goal is a dataset climate models can use to represent smoke-cloud interactions (NASA SVS 12372; NASA Notes from the Field, Sep 6 2016; NASA, Aug 10 2017).\n\nIn this episode:\n0:00 A river of smoke\n0:16 Where the smoke comes from\n0:33 Same smoke, opposite effect\n0:44 Flying into it\n\nSources:\nhttps://science.nasa.gov/svs/oracles-b-roll/\nhttps://science.nasa.gov/blogs/notes-from-the-field/2016/09/06/studying-african-fires-from-the-skies/\nhttps://science.nasa.gov/science-research/earth-science/climate-science/nasa-airborne-mission-returns-to-africa-to-study-smoke-clouds/\n\nFootage: NASA Goddard ORACLES 2016 b-roll (SVS 12372), public domain. Map: Natural Earth outlines. Graphics: Orbital Atlas. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#NASA #Africa #Climate",
+   "duration_s": 81.8,
+   "files": {
+    "captions": "/home/user/work/oa_orac/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_orac/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_orac/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "african smoke over the atlantic",
+    "african smoke",
+    "atlantic ocean",
+    "nasa",
+    "oracles",
+    "nasa p-3",
+    "er-2",
+    "namibia",
+    "walvis bay",
+    "ascension island",
+    "smoke and clouds",
+    "aerosols",
+    "climate",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "6bbcde6e742fc583198cfeaee1599990d31e0accabf8ceb26d3d4acf4ad8eec7",
+   "title": "Every Year, Africa's Smoke Floats Out Over an Ocean. NASA Flew Into It.",
+   "version_hash": "d0770f6ae2f6ef59305ffede3fb34bbf4ac104c906479a6186095bb327a60cf2",
+   "video_sha256": "d57d01052e2d8975c35692d1cd39c928d39c50572450f9c8d8e324be7989d010"
+  }
+ ]
+}
