@@ -1,0 +1,21 @@
+{
+ "key_id": "c2aad64353ecaaab",
+ "rid": "93ab26968253",
+ "status": "sent",
+ "created_at": 1798773797,
+ "expires_at": 1799378597,
+ "attempts": 1,
+ "request": {
+  "kind": "APPROVAL_REQUIRED",
+  "project": "NEXORA",
+  "need": "ОК на ролик NEXORA 'NASA Sent Pet Photos to the Space Station. By Laser.' на 02.01 08:00",
+  "why_blocked": "Без ОК ролик не ставится в расписание",
+  "on_approve": "Ставлю приватно с публикацией 02.01 08:00 и проверяю",
+  "on_reject": "Ничего не ставлю, жду правок",
+  "dedup_key": "card/8EB91B96",
+  "button_safe": false,
+  "link": "https://claude.ai/code/session_01L5UnMmJG7MLZSKiDMLhWAa"
+ },
+ "sent_at": 1798773797,
+ "message_id": 117
+}
