@@ -1,6 +1,12 @@
 {
  "approval": null,
  "artifacts": {
+  "qc_passed": {
+   "at": "2027-01-02T03:16:35Z"
+  },
+  "rendered": {
+   "at": "2027-01-02T03:16:35Z"
+  },
   "scripted": {
    "at": "2027-01-02T02:56:09Z"
   },
@@ -11,9 +17,28 @@
   }
  },
  "blocker": null,
- "cards": [],
+ "cards": [
+  {
+   "card_id": "card-d7bb435c",
+   "code": "D7BB435C",
+   "expires_at": "2027-01-03T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdX2QwUqEoS72xZYF3XyX6kj",
+   "release": "nx-20270102-01",
+   "shown_at": "2027-01-02T03:19:52Z",
+   "slot": "2027-01-03T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "b36bd1d74dae6466dc89ea7ba70b01fb7a90abbbc5f17f76e45ad7b79af95d1c",
+   "video_id": "YNz7htSDV8g"
+  }
+ ],
  "channel": "nx",
  "created_at": "2027-01-02T02:55:27Z",
+ "endscreen": {
+  "title": "NASA's New Probe Mapped the Edge of Our Solar System. It Found Something New.",
+  "video_id": "LMUnmoetAUA",
+  "why": "related topic"
+ },
  "events": [
   {
    "at": "2027-01-02T02:55:27Z",
@@ -30,15 +55,66 @@
    "at": "2027-01-02T02:56:09Z",
    "event": "stage_done",
    "stage": "voiced"
+  },
+  {
+   "at": "2027-01-02T03:16:35Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2027-01-02T03:16:35Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2027-01-02T03:16:35Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "b36bd1d74dae"
+  },
+  {
+   "at": "2027-01-02T03:16:36Z",
+   "event": "preview_requested",
+   "request": "/home/user/nxops/publish/requests/nx-20270102-01.json",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2027-01-02T03:19:47Z",
+   "event": "preview_ready",
+   "video_id": "YNz7htSDV8g"
+  },
+  {
+   "at": "2027-01-02T03:19:51Z",
+   "event": "endscreen_pick",
+   "video_id": "LMUnmoetAUA"
+  },
+  {
+   "at": "2027-01-02T03:19:52Z",
+   "card_id": "card-d7bb435c",
+   "event": "card",
+   "slot": "2027-01-03T01:00:00Z",
+   "version": 1
   }
  ],
  "id": "nx-20270102-01",
  "kind": "long",
- "preview": null,
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2027-01-02T03:19:47Z",
+  "privacy": "private",
+  "url": "https://youtu.be/YNz7htSDV8g",
+  "version": 1,
+  "version_hash": "b36bd1d74dae6466dc89ea7ba70b01fb7a90abbbc5f17f76e45ad7b79af95d1c",
+  "video_id": "YNz7htSDV8g"
+ },
  "production_day": "2027-01-02",
  "schedule": null,
  "schema": "pipeline-release/1",
- "stage": "voiced",
+ "stage": "card_shown",
  "test": false,
  "topic": {
   "angle": "Parker Solar Probe perihelion Dec 24 2024: 3.8 million miles from the Sun's surface, 430,000 mph fastest human-made object; corona over a million degrees F, heat shield keeps spacecraft at room temperature (NASA SVS 14722); out of contact during the pass; beacon tone late Dec 26 confirmed safe, operating normally; first of more passes at this distance (NASA SVS 14741, Dec 27 2024). Scale: Sun-Earth 1 m -> Parker 4 cm (NASA graphic in SVS 14741 film). Footage: NASA-filmed mission ops room at Johns Hopkins APL Dec 26 2024 (eMITS videographers). APL-filmed integration shots and Delta IV launch not used.",
@@ -59,6 +135,37 @@
   "status": "candidate",
   "title": "NASA's Probe Flew Closer to the Sun Than Anything Ever. Then It Went Quiet."
  },
- "updated_at": "2027-01-02T03:13:29Z",
- "versions": []
+ "updated_at": "2027-01-02T03:20:09Z",
+ "versions": [
+  {
+   "captions_sha256": "9fe54051e2c294d1b9698b768f8d7ad61b40c678fd53688502b9b9936c8a1375",
+   "created_at": "2027-01-02T03:16:35Z",
+   "description": "NASA Parker Solar Probe closest approach: on Dec. 24, 2024, Parker Solar Probe flew just 3.8 million miles from the Sun's surface at 430,000 miles per hour, faster than any human-made object has ever moved. Then the mission team waited for a signal.\n\nParker dove through the corona, the Sun's upper atmosphere, where temperatures top a million degrees Fahrenheit, while its heat shield kept the spacecraft behind it at about room temperature (NASA SVS 14722). Launched in 2018, it used seven flybys of Venus to get this close. A beacon tone received late on Dec. 26 confirmed it had made it through safely and was operating normally. It was the first of more passes at this distance, with measurements that could change our understanding of the Sun (NASA, Dec. 27, 2024). Scale: if the Sun and Earth were 1 meter apart, Parker was 4 centimeters from the Sun (NASA SVS 14741).\n\nIn this episode:\n0:00 The wait\n0:12 How close\n0:24 Through the corona\n0:35 The signal\n\nSources:\nhttps://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/\nhttps://science.nasa.gov/svs/parker-solar-probe-humanitys-closest-encounter-with-the-sun/\nhttps://science.nasa.gov/svs/nasa-interview-opportunity-nasa-spacecraft-days-away-from-historic-close-approach-to-the-sun/\n\nFootage: NASA, Parker Solar Probe mission operations, Dec 26, 2024 (SVS 14741), public domain; NASA illustration (SVS 14722). Graphics: NEXORA schematics. Narration: NEXORA. No NASA endorsement implied.\n\n#NASA #Sun #Space",
+   "duration_s": 73.0,
+   "files": {
+    "captions": "/home/user/work/nx_psp/captions/captions.srt",
+    "thumbnail": "/home/user/work/nx_psp/cover/cover_1280.jpg",
+    "video": "/home/user/work/nx_psp/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "nasa parker solar probe closest approach",
+    "parker solar probe",
+    "fastest spacecraft",
+    "nasa",
+    "sun",
+    "corona",
+    "heat shield",
+    "solar probe",
+    "430000 mph",
+    "venus flyby",
+    "space",
+    "nexora"
+   ],
+   "thumbnail_sha256": "9ebe6f65494b5d23068df215c180d00eb6ba2d50339e739f9ca7c81986025405",
+   "title": "This Room Waited Days to Hear If NASA's Probe Survived the Sun",
+   "version_hash": "b36bd1d74dae6466dc89ea7ba70b01fb7a90abbbc5f17f76e45ad7b79af95d1c",
+   "video_sha256": "4ab6f790ebce0de86007a3b3200f19ec0a7344f88bee1b5804b30e5abc1232ee"
+  }
+ ]
 }
