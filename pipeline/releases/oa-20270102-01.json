@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "8d2dde492e4f45f09db23d7f1808b646",
+  "approved_at": "2027-01-02T03:13:29Z",
+  "card_code": "5647F637",
+  "card_id": "card-5647f637",
+  "channel": "oa",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNXTBD7caTXct6s4iHPLcVW",
+  "publish_at": "2027-01-03T01:00:00Z",
+  "release": "oa-20270102-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "7b6544ec7820769de5d764b23ad2c4cf769b927e487d5cb326def139b50e8f3c",
+  "video_id": "nEQerDSt0rs",
+  "video_sha256": "bb762dbecc84705469d6593c873edca736df5333b181f7b7c30aae57ca3c81a6"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2027-01-02T03:11:14Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-5647f637",
    "code": "5647F637",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2027-01-02T03:13:29Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNXTBD7caTXct6s4iHPLcVW",
+    "source": "decision_card"
+   },
    "expires_at": "2027-01-03T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNXTBD7caTXct6s4iHPLcVW",
    "release": "oa-20270102-01",
    "shown_at": "2027-01-02T03:11:59Z",
    "slot": "2027-01-03T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "7b6544ec7820769de5d764b23ad2c4cf769b927e487d5cb326def139b50e8f3c",
    "video_id": "nEQerDSt0rs"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2027-01-03T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "8d2dde492e4f45f09db23d7f1808b646",
+   "at": "2027-01-02T03:13:29Z",
+   "card_id": "card-5647f637",
+   "event": "approved"
+  },
+  {
+   "approval_id": "8d2dde492e4f45f09db23d7f1808b646",
+   "at": "2027-01-02T03:13:29Z",
+   "event": "schedule_requested",
+   "request": "schedule-oa-20270102-01"
+  },
+  {
+   "at": "2027-01-02T03:14:32Z",
+   "event": "scheduled",
+   "publish_at": "2027-01-03T01:00:00Z",
+   "video_id": "nEQerDSt0rs"
   }
  ],
  "id": "oa-20270102-01",
@@ -112,9 +156,15 @@
   "video_id": "nEQerDSt0rs"
  },
  "production_day": "2027-01-02",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2027-01-03T01:00:00Z",
+  "url": "https://youtu.be/nEQerDSt0rs",
+  "verified_at": "2027-01-02T03:14:32Z",
+  "video_id": "nEQerDSt0rs"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Hiawatha impact crater under Hiawatha Glacier, NW Greenland: spotted July 2015 in bed topography map largely from NASA Operation IceBridge radar; MacGregor found circular surface pattern in Terra/Aqua imagery; AWI plane May 2016 dense radar survey (rim, central uplift); >19 mi diameter, ~1,000 ft deep, among 25 largest; iron meteorite >0.5 mi wide; area slightly larger than inside DC Capital Beltway; under >half a mile of ice (NASA Nov 14 2018, EO Dec 2018). Possible second crater 22 mi wide, 114 mi away (NASA SVS 13146, Feb 2019). Dated ~58 million years (Kenny et al., Science Advances, Mar 2022). Discovery film footage (Univ. Copenhagen/AWI) not used.",
@@ -149,7 +199,7 @@
   "status": "candidate",
   "title": "There's a Crater Bigger Than Washington, D.C. Under Greenland's Ice"
  },
- "updated_at": "2027-01-02T03:12:15Z",
+ "updated_at": "2027-01-02T03:14:32Z",
  "versions": [
   {
    "captions_sha256": "0a44fa028a2ca773e807e6ba60d83689ea9bf452f1c84176ee1cdab70cc2cda9",
