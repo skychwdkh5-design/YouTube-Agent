@@ -1,0 +1,186 @@
+{
+ "approval": null,
+ "artifacts": {
+  "qc_passed": {
+   "at": "2027-01-02T03:11:14Z"
+  },
+  "rendered": {
+   "at": "2027-01-02T03:11:14Z"
+  },
+  "scripted": {
+   "at": "2027-01-02T02:47:36Z"
+  },
+  "voiced": {
+   "at": "2027-01-02T02:47:36Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "44c1e409872f1e0090a2ccae663e7b06992660b0234a6dd69ccf377fb824ca2c"
+  }
+ },
+ "blocker": null,
+ "cards": [
+  {
+   "card_id": "card-5647f637",
+   "code": "5647F637",
+   "expires_at": "2027-01-03T00:30:00Z",
+   "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdNXTBD7caTXct6s4iHPLcVW",
+   "release": "oa-20270102-01",
+   "shown_at": "2027-01-02T03:11:59Z",
+   "slot": "2027-01-03T01:00:00Z",
+   "status": "open",
+   "version": 1,
+   "version_hash": "7b6544ec7820769de5d764b23ad2c4cf769b927e487d5cb326def139b50e8f3c",
+   "video_id": "nEQerDSt0rs"
+  }
+ ],
+ "channel": "oa",
+ "created_at": "2027-01-02T02:47:16Z",
+ "endscreen": {
+  "title": "Greenland's Fastest Glacier Suddenly Started Growing. NASA Found Out Why.",
+  "video_id": "Xa133XcnNDU",
+  "why": "related topic"
+ },
+ "events": [
+  {
+   "at": "2027-01-02T02:47:16Z",
+   "channel": "oa",
+   "event": "created",
+   "production_day": "2027-01-02"
+  },
+  {
+   "at": "2027-01-02T02:47:36Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2027-01-02T02:47:36Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  },
+  {
+   "at": "2027-01-02T03:11:14Z",
+   "event": "stage_done",
+   "stage": "rendered"
+  },
+  {
+   "at": "2027-01-02T03:11:14Z",
+   "event": "stage_done",
+   "stage": "qc_passed"
+  },
+  {
+   "at": "2027-01-02T03:11:14Z",
+   "event": "version",
+   "n": 1,
+   "version_hash": "7b6544ec7820"
+  },
+  {
+   "at": "2027-01-02T03:11:14Z",
+   "branch": "pipeline-media/oa-20270102-01-v1",
+   "confirm": true,
+   "event": "preview_requested"
+  },
+  {
+   "at": "2027-01-02T03:11:59Z",
+   "event": "preview_ready",
+   "video_id": "nEQerDSt0rs"
+  },
+  {
+   "at": "2027-01-02T03:11:59Z",
+   "event": "endscreen_pick",
+   "video_id": "Xa133XcnNDU"
+  },
+  {
+   "at": "2027-01-02T03:11:59Z",
+   "card_id": "card-5647f637",
+   "event": "card",
+   "slot": "2027-01-03T01:00:00Z",
+   "version": 1
+  }
+ ],
+ "id": "oa-20270102-01",
+ "kind": "long",
+ "meta": {
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "made_for_kids": false
+ },
+ "preview": {
+  "at": "2027-01-02T03:11:59Z",
+  "privacy": "private",
+  "url": "https://youtu.be/nEQerDSt0rs",
+  "version": 1,
+  "version_hash": "7b6544ec7820769de5d764b23ad2c4cf769b927e487d5cb326def139b50e8f3c",
+  "video_id": "nEQerDSt0rs"
+ },
+ "production_day": "2027-01-02",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "card_shown",
+ "test": false,
+ "topic": {
+  "angle": "Hiawatha impact crater under Hiawatha Glacier, NW Greenland: spotted July 2015 in bed topography map largely from NASA Operation IceBridge radar; MacGregor found circular surface pattern in Terra/Aqua imagery; AWI plane May 2016 dense radar survey (rim, central uplift); >19 mi diameter, ~1,000 ft deep, among 25 largest; iron meteorite >0.5 mi wide; area slightly larger than inside DC Capital Beltway; under >half a mile of ice (NASA Nov 14 2018, EO Dec 2018). Possible second crater 22 mi wide, 114 mi away (NASA SVS 13146, Feb 2019). Dated ~58 million years (Kenny et al., Science Advances, Mar 2022). Discovery film footage (Univ. Copenhagen/AWI) not used.",
+  "id": "oa-hiawatha-crater-greenland",
+  "media": [
+   {
+    "credit": "NASA Operation IceBridge, Thule 2018 (SVS 13478; Jefferson Beck)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-thule-ice-sheet-scenics/"
+   },
+   {
+    "credit": "NASA Operation IceBridge, northern Greenland 2016-2017 (SVS 13472; Jefferson Beck)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/operation-icebridge-northern-greenland/"
+   },
+   {
+    "credit": "NASA SVS 4572 Hiawatha visualizations",
+    "kind": "animation",
+    "licence": "NASA public domain",
+    "url": "https://svs.gsfc.nasa.gov/4572"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/svs/massive-crater-discovered-under-greenland-ice/",
+   "https://science.nasa.gov/earth/earth-observatory/crater-lurks-beneath-the-ice-144279/",
+   "https://science.nasa.gov/svs/nasa-finds-second-massive-greenland-crater/",
+   "https://www.science.org/doi/10.1126/sciadv.abm2434"
+  ],
+  "source": "Daily pipeline 2027-01-02; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "There's a Crater Bigger Than Washington, D.C. Under Greenland's Ice"
+ },
+ "updated_at": "2027-01-02T03:12:15Z",
+ "versions": [
+  {
+   "captions_sha256": "0a44fa028a2ca773e807e6ba60d83689ea9bf452f1c84176ee1cdab70cc2cda9",
+   "created_at": "2027-01-02T03:11:14Z",
+   "description": "Crater under Greenland's ice: the Hiawatha impact crater, more than 19 miles across, hides beneath more than half a mile of ice in northwest Greenland. Its area is slightly larger than the land inside Washington, D.C.'s Capital Beltway.\n\nIt was spotted in July 2015 in a new map of the bedrock beneath Greenland's ice, built largely from radar data from NASA's Operation IceBridge and other airborne missions. NASA glaciologist Joe MacGregor then found a matching circular pattern on the ice surface in images from NASA's Terra and Aqua satellites. In May 2016, a research plane from Germany's Alfred Wegener Institute flew a dense radar survey that showed a circular rim and a central uplift. The crater is about 1,000 feet deep, one of the 25 largest impact craters on Earth, and was made by an iron meteorite more than half a mile wide (NASA, Nov 14, 2018). In 2019, NASA scientists reported a possible second crater, 22 miles wide, 114 miles away (NASA SVS 13146). A 2022 dating study put Hiawatha at about 58 million years old (Kenny et al., Science Advances, 2022).\n\nIn this episode:\n0:00 The hidden crater\n0:11 How it was found\n0:21 Seen from space\n0:37 How big it is\n0:49 A second crater?\n\nSources:\nhttps://science.nasa.gov/svs/massive-crater-discovered-under-greenland-ice/\nhttps://science.nasa.gov/earth/earth-observatory/crater-lurks-beneath-the-ice-144279/\nhttps://science.nasa.gov/svs/nasa-finds-second-massive-greenland-crater/\nhttps://www.science.org/doi/10.1126/sciadv.abm2434\n\nFootage: NASA Operation IceBridge, Greenland 2016-2018 (SVS 13472, 13478; Jefferson Beck), public domain, labelled with place and year. Crater visuals: NASA SVS 4572. Map: Natural Earth outlines. Narration: Orbital Atlas. No NASA endorsement implied.\n\n#Greenland #NASA #Crater",
+   "duration_s": 86.3,
+   "files": {
+    "captions": "/home/user/work/oa_hia/captions/captions.srt",
+    "thumbnail": "/home/user/work/oa_hia/cover/cover_1280.jpg",
+    "video": "/home/user/work/oa_hia/out/final.mp4"
+   },
+   "n": 1,
+   "tags": [
+    "crater under greenland ice",
+    "hiawatha crater",
+    "greenland impact crater",
+    "hiawatha glacier",
+    "greenland",
+    "impact crater",
+    "meteorite",
+    "nasa",
+    "operation icebridge",
+    "ice sheet",
+    "second crater",
+    "denmark",
+    "orbital atlas"
+   ],
+   "thumbnail_sha256": "4bbf54241bf350ac7a9138a37d0ade1cc9d07c9c51c49b08b3d46f5f64a688ae",
+   "title": "There's a Crater Bigger Than Washington, D.C. Under Greenland's Ice",
+   "version_hash": "7b6544ec7820769de5d764b23ad2c4cf769b927e487d5cb326def139b50e8f3c",
+   "video_sha256": "bb762dbecc84705469d6593c873edca736df5333b181f7b7c30aae57ca3c81a6"
+  }
+ ]
+}

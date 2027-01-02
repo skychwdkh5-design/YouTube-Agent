@@ -1,0 +1,64 @@
+{
+ "approval": null,
+ "artifacts": {
+  "scripted": {
+   "at": "2027-01-02T02:56:09Z"
+  },
+  "voiced": {
+   "at": "2027-01-02T02:56:09Z",
+   "voice": "voice/narration.wav",
+   "voice_sha256": "cf73ea0dc776769a8c3af54f27f12567cc001ad9812a9e2263966251f15be291"
+  }
+ },
+ "blocker": null,
+ "cards": [],
+ "channel": "nx",
+ "created_at": "2027-01-02T02:55:27Z",
+ "events": [
+  {
+   "at": "2027-01-02T02:55:27Z",
+   "channel": "nx",
+   "event": "created",
+   "production_day": "2027-01-02"
+  },
+  {
+   "at": "2027-01-02T02:56:09Z",
+   "event": "stage_done",
+   "stage": "scripted"
+  },
+  {
+   "at": "2027-01-02T02:56:09Z",
+   "event": "stage_done",
+   "stage": "voiced"
+  }
+ ],
+ "id": "nx-20270102-01",
+ "kind": "long",
+ "preview": null,
+ "production_day": "2027-01-02",
+ "schedule": null,
+ "schema": "pipeline-release/1",
+ "stage": "voiced",
+ "test": false,
+ "topic": {
+  "angle": "Parker Solar Probe perihelion Dec 24 2024: 3.8 million miles from the Sun's surface, 430,000 mph fastest human-made object; corona over a million degrees F, heat shield keeps spacecraft at room temperature (NASA SVS 14722); out of contact during the pass; beacon tone late Dec 26 confirmed safe, operating normally; first of more passes at this distance (NASA SVS 14741, Dec 27 2024). Scale: Sun-Earth 1 m -> Parker 4 cm (NASA graphic in SVS 14741 film). Footage: NASA-filmed mission ops room at Johns Hopkins APL Dec 26 2024 (eMITS videographers). APL-filmed integration shots and Delta IV launch not used.",
+  "id": "nx-parker-closest-approach-beacon-2024",
+  "media": [
+   {
+    "credit": "NASA (SVS 14741; videographers Beth Anthony, Lacey Young, Joy Ng, eMITS)",
+    "kind": "video",
+    "licence": "NASA public domain",
+    "url": "https://science.nasa.gov/svs/parker-solar-probe-humanitys-closest-encounter-with-the-sun/"
+   }
+  ],
+  "primary_sources": [
+   "https://science.nasa.gov/svs/parker-solar-probe-humanitys-closest-encounter-with-the-sun/",
+   "https://science.nasa.gov/svs/nasa-interview-opportunity-nasa-spacecraft-days-away-from-historic-close-approach-to-the-sun/"
+  ],
+  "source": "Daily pipeline 2027-01-02; SVS + NASA research; vidIQ not used",
+  "status": "candidate",
+  "title": "NASA's Probe Flew Closer to the Sun Than Anything Ever. Then It Went Quiet."
+ },
+ "updated_at": "2027-01-02T02:56:09Z",
+ "versions": []
+}
