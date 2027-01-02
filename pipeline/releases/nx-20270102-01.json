@@ -1,5 +1,23 @@
 {
- "approval": null,
+ "approval": {
+  "actor": "principal:Егор",
+  "approval_id": "872e274a23534341accde1516b96f91d",
+  "approved_at": "2027-01-02T09:10:31Z",
+  "card_code": "D7BB435C",
+  "card_id": "card-d7bb435c",
+  "channel": "nx",
+  "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdX2QwUqEoS72xZYF3XyX6kj",
+  "publish_at": "2027-01-03T01:00:00Z",
+  "release": "nx-20270102-01",
+  "single_use": true,
+  "source": "decision_card",
+  "status": "used",
+  "test": false,
+  "version": 1,
+  "version_hash": "b36bd1d74dae6466dc89ea7ba70b01fb7a90abbbc5f17f76e45ad7b79af95d1c",
+  "video_id": "YNz7htSDV8g",
+  "video_sha256": "4ab6f790ebce0de86007a3b3200f19ec0a7344f88bee1b5804b30e5abc1232ee"
+ },
  "artifacts": {
   "qc_passed": {
    "at": "2027-01-02T03:16:35Z"
@@ -21,12 +39,20 @@
   {
    "card_id": "card-d7bb435c",
    "code": "D7BB435C",
+   "decision": {
+    "actor": "principal:Егор",
+    "at": "2027-01-02T09:10:31Z",
+    "choice": "ok",
+    "comment": null,
+    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdX2QwUqEoS72xZYF3XyX6kj",
+    "source": "decision_card"
+   },
    "expires_at": "2027-01-03T00:30:00Z",
    "message_id": "cmsg_01QhtUfoHU7wu72RMFAtkFXdX2QwUqEoS72xZYF3XyX6kj",
    "release": "nx-20270102-01",
    "shown_at": "2027-01-02T03:19:52Z",
    "slot": "2027-01-03T01:00:00Z",
-   "status": "open",
+   "status": "decided",
    "version": 1,
    "version_hash": "b36bd1d74dae6466dc89ea7ba70b01fb7a90abbbc5f17f76e45ad7b79af95d1c",
    "video_id": "YNz7htSDV8g"
@@ -94,6 +120,24 @@
    "event": "card",
    "slot": "2027-01-03T01:00:00Z",
    "version": 1
+  },
+  {
+   "approval_id": "872e274a23534341accde1516b96f91d",
+   "at": "2027-01-02T09:10:31Z",
+   "card_id": "card-d7bb435c",
+   "event": "approved"
+  },
+  {
+   "approval_id": "872e274a23534341accde1516b96f91d",
+   "at": "2027-01-02T09:10:32Z",
+   "event": "schedule_requested",
+   "target": "NEXORA youtube-ops"
+  },
+  {
+   "at": "2027-01-02T09:13:12Z",
+   "event": "scheduled",
+   "publish_at": "2027-01-03T01:00:00Z",
+   "video_id": "YNz7htSDV8g"
   }
  ],
  "id": "nx-20270102-01",
@@ -112,9 +156,15 @@
   "video_id": "YNz7htSDV8g"
  },
  "production_day": "2027-01-02",
- "schedule": null,
+ "schedule": {
+  "privacy": "private",
+  "publish_at": "2027-01-03T01:00:00Z",
+  "url": "https://youtu.be/YNz7htSDV8g",
+  "verified_at": "2027-01-02T09:13:12Z",
+  "video_id": "YNz7htSDV8g"
+ },
  "schema": "pipeline-release/1",
- "stage": "card_shown",
+ "stage": "scheduled",
  "test": false,
  "topic": {
   "angle": "Parker Solar Probe perihelion Dec 24 2024: 3.8 million miles from the Sun's surface, 430,000 mph fastest human-made object; corona over a million degrees F, heat shield keeps spacecraft at room temperature (NASA SVS 14722); out of contact during the pass; beacon tone late Dec 26 confirmed safe, operating normally; first of more passes at this distance (NASA SVS 14741, Dec 27 2024). Scale: Sun-Earth 1 m -> Parker 4 cm (NASA graphic in SVS 14741 film). Footage: NASA-filmed mission ops room at Johns Hopkins APL Dec 26 2024 (eMITS videographers). APL-filmed integration shots and Delta IV launch not used.",
@@ -135,7 +185,7 @@
   "status": "candidate",
   "title": "NASA's Probe Flew Closer to the Sun Than Anything Ever. Then It Went Quiet."
  },
- "updated_at": "2027-01-02T03:20:09Z",
+ "updated_at": "2027-01-02T09:13:12Z",
  "versions": [
   {
    "captions_sha256": "9fe54051e2c294d1b9698b768f8d7ad61b40c678fd53688502b9b9936c8a1375",
